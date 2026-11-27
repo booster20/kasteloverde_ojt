@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Book an appointment · Hey Fina Beauty Lounge at Kastelo Verde</title>
+<meta name="description" content="Book nails, lashes, brows, facials, spa, gluta and laser services at Hey Fina Beauty Lounge, Kastelo Verde, Capas, Tarlac.">
+<meta name="theme-color" content="#B9787A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Marcellus&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>
+/* Practice mode: open with ?practice=1 to try the form. Nothing is sent, saved or emailed. */
+(function(){
+  try{
+    const q=new URLSearchParams(location.search);
+    if(q.get("practice")==="1") sessionStorage.setItem("practice","1");
+    if(q.get("practice")==="0") sessionStorage.removeItem("practice");
+    if(sessionStorage.getItem("practice")!=="1") return;
+  }catch(e){ return; }
+  window.PRACTICE=true;
+  const real=window.fetch.bind(window);
+  window.fetch=async function(url,opt){
+    try{ if(opt&&String(opt.method||"").toUpperCase()==="POST"){ const b=JSON.parse(opt.body||"{}");
+      if(b.action==="finaReserve"){ await new Promise(r=>setTimeout(r,700)); return new Response(JSON.stringify({ok:true,ref:"HF-PRACTICE"}),{status:200,headers:{"Content-Type":"application/json"}}); } } }catch(e){}
+    return real(url,opt);
+  };
+  addEventListener("DOMContentLoaded",()=>{ const bar=document.createElement("div"); bar.setAttribute("role","status"); bar.id="practiceBar";
+    bar.style.cssText="position:fixed;left:0;right:0;top:0;z-index:400;background:#C2412D;color:#fff;font:700 12px system-ui,sans-serif;padding:5px 12px;display:flex;gap:10px;align-items:center;justify-content:center";
+    bar.innerHTML='🎓 PRACTICE MODE · nothing is sent or saved <a href="?practice=0" style="color:#fff;text-decoration:underline;font-weight:500">Exit</a>'; document.body.appendChild(bar); });
+})();
+</script>
+<style>
+:root{
+  --rose:#B9787A; --rose-d:#9E5E61; --rose-dd:#7E4649; --blush:#F3E4E0; --blush2:#EBD3CE; --cream:#FFFBF8; --paper:#FFFFFF;
+  --ink:#4A2E2F; --muted:#86696A; --line:#EBD7D2; --gold:#C9A27E; --bad:#A3412F; --ok:#5D7A5A;
+  --script:'Allura',cursive; --serif:'Marcellus',Georgia,serif; --sans:'Montserrat',system-ui,sans-serif;
+  --inf:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='70' viewBox='0 0 90 70'%3E%3Cpath d='M45 35C39 27 28 27 28 35S39 43 45 35 51 27 62 35 51 43 45 35' fill='none' stroke='%23FFFFFF' stroke-width='1.6' opacity='.16'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.rosy{background:var(--inf),var(--inf) 45px 35px,var(--rose)}
+
+/* ---------- Opening ---------- */
+#welcome{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:transform .8s cubic-bezier(.7,0,.3,1),opacity .8s;color:#fff;text-align:center}
+#welcome.out{transform:translateY(-100%);opacity:.6;pointer-events:none}
+#welcome .bg{position:absolute;inset:-20px;background:url(assets/heyfina.jpg) center/cover;filter:saturate(.7);animation:slowzoom 14s ease-out both}
+#welcome .wash{position:absolute;inset:0;background:linear-gradient(180deg,rgba(185,120,122,.86),rgba(158,94,97,.9))}
+@keyframes slowzoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.w-in{position:relative;padding:40px 26px;max-width:560px;display:flex;flex-direction:column;align-items:center}
+.fade{animation:fadeup .9s ease-out both}
+@keyframes fadeup{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+.w-inf{width:54px;height:30px;margin-bottom:18px;animation-delay:.1s}
+.w-welcome{font-family:var(--sans);font-size:13px;letter-spacing:.4em;text-transform:uppercase;opacity:.92;animation-delay:.25s}
+.logo{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo .hey{font-family:var(--script);font-size:74px;margin-bottom:-18px;position:relative;z-index:1;letter-spacing:.02em}
+.logo .fina{font-family:var(--serif);font-size:132px;letter-spacing:.01em;line-height:.95}
+.logo .bl{font-family:var(--sans);font-size:15px;letter-spacing:.42em;margin-top:6px;font-weight:500}
+.w-logo{margin:10px 0 6px;animation-delay:.4s}
+.w-svc{font-size:11.5px;letter-spacing:.18em;opacity:.9;margin:10px 0 26px;line-height:1.8;animation-delay:.55s}
+.w-btns{display:flex;flex-direction:column;gap:12px;width:100%;max-width:320px;animation-delay:.7s}
+.btn{border:0;border-radius:999px;padding:15px 26px;font-weight:600;font-size:14.5px;letter-spacing:.04em;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.98)}
+.btn-white{background:#fff;color:var(--rose-d)}
+.btn-white:hover{background:var(--blush)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.btn-rose{background:var(--rose-d);color:#fff}
+.btn-rose:hover{background:var(--rose-dd)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.w-foot{margin-top:24px;font-size:12px;letter-spacing:.08em;opacity:.85;animation-delay:.85s}
+
+/* ---------- Header & hero ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,251,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;height:64px}
+header .back{font-size:13px;font-weight:600;color:var(--muted);text-decoration:none}
+header .mini{flex:1;display:flex;justify-content:center;text-decoration:none;color:var(--rose-d)}
+header .mini .hey{font-size:26px;margin-bottom:-6px}
+header .mini .fina{font-size:30px}
+header .mini .bl{display:none}
+header .menu{font-size:12.5px;font-weight:600;color:var(--rose-d);text-decoration:none;border:1.5px solid var(--blush2);border-radius:999px;padding:7px 14px}
+.hero{position:relative;min-height:330px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(126,70,73,.2),rgba(126,70,73,.88)),linear-gradient(90deg,rgba(126,70,73,.5),transparent 70%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:30px;width:100%}
+.hero .kick{font-family:var(--script);font-size:34px;line-height:1}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(36px,6.5vw,56px);line-height:1.05;margin:4px 0 10px}
+.hero p{margin:0;max-width:540px;line-height:1.6;font-size:14.5px;opacity:.95}
+.chips-info{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips-info span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600}
+
+/* ---------- Form ---------- */
+main{padding:28px 0 60px;background:radial-gradient(circle at 100% 0,rgba(185,120,122,.12),transparent 45%)}
+.layout{display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start}
+@media(max-width:880px){.layout{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 10px 30px rgba(126,70,73,.06)}
+.blk+.blk{margin-top:26px;padding-top:24px;border-top:1px dashed var(--line)}
+.blk h2{font-family:var(--serif);font-weight:400;font-size:25px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.blk h2 .n{width:30px;height:30px;border-radius:50%;background:var(--rose);color:#fff;font:600 14px var(--sans);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.blk .sub{margin:0 0 14px 40px;color:var(--muted);font-size:13.5px;line-height:1.5}
+label.f{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+label.f small{font-weight:400;color:var(--muted)}
+.inp{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:13px 14px;font:500 16px var(--sans);color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+.inp:focus{border-color:var(--rose);box-shadow:0 0 0 4px rgba(185,120,122,.15)}
+textarea.inp{min-height:84px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.msg{margin:8px 0 0;font-size:13.5px;line-height:1.45;border-radius:12px;padding:10px 12px}
+.msg.bad{background:#F8E1DA;color:var(--bad)}
+.msg.ok{background:#EAF0E6;color:#3F5A3C}
+
+/* services */
+.later{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:2px dashed var(--blush2);background:var(--cream);border-radius:18px;padding:14px 16px;margin-bottom:16px;color:var(--ink)}
+.later .ic{width:40px;height:40px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;font-size:19px;flex:none}
+.later b{display:block;font-size:14.5px}.later small{color:var(--muted);font-size:12.5px}
+.later.on{border-style:solid;border-color:var(--rose);background:var(--blush)}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:thin}
+.cat{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap}
+.cat.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.cat i{font-style:normal;background:#fff;color:var(--rose-d);border-radius:99px;padding:1px 7px;margin-left:6px;font-size:11px}
+.svcs{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;max-height:420px;overflow-y:auto}
+.svc{display:flex;align-items:center;gap:12px;padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:#fff;text-align:left;color:var(--ink);font-size:14px}
+.svc:last-child{border-bottom:0}
+.svc:hover{background:var(--cream)}
+.svc .box{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--blush2);flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700}
+.svc .nm{flex:1;line-height:1.35}
+.svc .pr{font-weight:600;color:var(--rose-d);white-space:nowrap}
+.svc.on{background:#FCF1EE}
+.svc.on .box{background:var(--rose);border-color:var(--rose)}
+.svcs.dim{opacity:.45}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pick{display:inline-flex;align-items:center;gap:6px;background:var(--blush);border-radius:999px;padding:6px 6px 6px 12px;font-size:12.5px;font-weight:600}
+.pick button{border:0;background:#fff;color:var(--rose-d);width:22px;height:22px;border-radius:50%;font-weight:700;line-height:1}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.slot{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:11px 6px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.slot:hover:not([disabled]){border-color:var(--rose)}
+.slot.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.slot[disabled]{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+.stepper{display:flex;align-items:center;gap:14px}
+.stepper button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--blush2);background:#fff;font-size:22px;color:var(--rose-d);font-weight:700}
+.stepper output{font-family:var(--serif);font-size:44px;min-width:56px;text-align:center}
+.stepper small{color:var(--muted);font-size:14px}
+
+/* summary */
+.side{position:sticky;top:84px}
+.summary{color:#fff;border-radius:22px;padding:24px;position:relative;overflow:hidden}
+.summary .kick{font-family:var(--script);font-size:30px;line-height:1}
+.summary h3{font-family:var(--serif);font-weight:400;font-size:24px;margin:2px 0 4px}
+.summary dl{margin:16px 0 6px;display:grid;grid-template-columns:auto 1fr;gap:9px 14px;font-size:13.5px}
+.summary dt{opacity:.85}
+.summary dd{margin:0;font-weight:600;text-align:right}
+.summary .svl{font-size:12.5px;line-height:1.55;background:rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;margin:6px 0 12px}
+.summary .est{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.35);padding-top:12px;margin-bottom:14px}
+.summary .est b{font-family:var(--serif);font-size:28px;font-weight:400}
+.summary .note{font-size:12px;line-height:1.5;opacity:.9;margin:12px 0 0}
+.summary .btn{width:100%}
+#err{display:none;background:#fff;color:var(--bad)}
+.side .info{margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.6;padding:0 6px}
+
+.mbar{display:none}
+@media(max-width:880px){
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:12px;align-items:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--rose-d);color:#fff;box-shadow:0 -8px 24px rgba(0,0,0,.15)}
+  .mbar span{flex:1;font-size:12.5px;line-height:1.35}
+  .mbar .btn{padding:12px 18px}
+  body{padding-bottom:76px}
+}
+
+/* ---------- Done ---------- */
+#done{position:fixed;inset:0;z-index:250;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(74,46,47,.5);backdrop-filter:blur(4px)}
+#done.open{display:flex}
+.sheet{width:min(480px,100%);max-height:94vh;overflow:auto;background:var(--cream);border-radius:26px;text-align:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes pop{from{transform:scale(.92) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+.sheet .top{padding:28px 24px 22px;color:#fff}
+.sheet .top .kick{font-family:var(--script);font-size:40px;line-height:1}
+.sheet h2{font-family:var(--serif);font-weight:400;font-size:30px;margin:2px 0 6px}
+.sheet .top p{margin:0;font-size:13.5px;opacity:.95;line-height:1.5}
+.code{display:inline-block;margin-top:14px;font:700 19px var(--sans);letter-spacing:.14em;border:1.5px dashed rgba(255,255,255,.8);border-radius:12px;padding:8px 16px}
+.sheet .body{padding:22px 24px 26px}
+.sheet .recap{font-size:13.5px;line-height:1.65;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-align:left}
+.sheet .pend{font-size:13px;line-height:1.55;color:var(--muted);margin:14px 0 18px}
+.qr{border:1px solid var(--line);border-radius:20px;padding:16px;background:#fff;display:flex;gap:16px;align-items:center;text-align:left}
+.qr img{width:128px;height:128px;flex:none;border-radius:8px}
+.qr b{font-family:var(--serif);font-weight:400;font-size:21px;display:block;line-height:1.15}
+.qr p{margin:6px 0 10px;font-size:12.5px;color:var(--muted);line-height:1.45}
+.qr .btn{padding:10px 16px;font-size:12.5px}
+@media(max-width:400px){.qr{flex-direction:column;text-align:center}}
+.sheet .again{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.sheet .again a,.sheet .again button{font-size:12.5px;font-weight:600;color:var(--rose-d);background:none;border:0;text-decoration:underline;padding:6px}
+
+footer{background:var(--ink);color:#E8D5D1;font-size:13px;line-height:1.75;padding:28px 0}
+footer .logo{align-items:flex-start;color:#fff}
+footer .logo .hey{font-size:30px;margin-bottom:-8px}footer .logo .fina{font-size:40px}footer .logo .bl{font-size:10px}
+footer a{color:#F2C9C2}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kastelo Verde">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body class="locked cb-hide">
+
+<!-- Opening -->
+<div id="welcome" role="dialog" aria-modal="true" aria-labelledby="wName">
+  <div class="bg" aria-hidden="true"></div><div class="wash" aria-hidden="true"></div>
+  <div class="w-in">
+    <svg class="w-inf fade" viewBox="0 0 60 30" aria-hidden="true"><path d="M30 15c-6-8-17-8-17 0s11 8 17 0 11-8 17 0-11 8-17 0" fill="none" stroke="#fff" stroke-width="2.2"/></svg>
+    <p class="w-welcome fade" style="margin:0">Welcome to</p>
+    <div class="logo w-logo fade" id="wName" role="heading" aria-level="1" aria-label="Hey Fina Beauty Lounge"><span class="hey">hey</span><span class="fina">fina</span><span class="bl">BEAUTY LOUNGE</span></div>
+    <p class="w-svc fade">NAILS · LASHES · WAX · SPA · FACIALS<br>GLUTA · LASERS · DIODE</p>
+    <div class="w-btns fade">
+      <button class="btn btn-white" id="wBook">Book your glow ✨</button>
+      <a class="btn btn-ghost" id="wMenu" target="_blank" rel="noopener">View price list</a>
+    </div>
+    <p class="w-foot fade" id="wFoot"></p>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="back" href="index.html">← Kastelo Verde</a>
+    <a class="mini logo" href="#top" id="openWelcome" aria-label="Hey Fina, show welcome"><span class="hey" style="font-family:var(--script)">hey</span><span class="fina" style="font-family:var(--serif)">fina</span><span class="bl">BEAUTY LOUNGE</span></a>
+    <a class="menu" id="hMenu" target="_blank" rel="noopener">Price list</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img src="assets/heyfina.jpg" alt="Hey Fina Beauty Lounge reception">
+  <div class="wrap">
+    <div class="kick">your glow-up starts here</div>
+    <h1>Book an appointment</h1>
+    <p>Pick your services (or decide when you arrive), then a day and time. We’ll email you as soon as your slot is confirmed.</p>
+    <div class="chips-info"><span id="iHours"></span><span id="iPhone"></span><span>📍 Kastelo Verde, near Café Josefina</span></div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap layout">
+    <form class="card" id="form" novalidate>
+      <div class="blk">
+        <h2><span class="n">1</span>What would you like?</h2>
+        <p class="sub">Choose one or more services, or let us help you decide at the lounge.</p>
+        <button type="button" class="later" id="later"><span class="ic">✨</span><span><b>Not sure yet? I’ll choose at the lounge</b><small>Just book a time. We’ll recommend what suits you.</small></span></button>
+        <div class="cats" id="cats" role="tablist" aria-label="Service categories"></div>
+        <div class="svcs" id="svcs"></div>
+        <div class="picks" id="picks"></div>
+        <p class="msg bad" id="svcMsg" hidden></p>
+      </div>
+
+      <div class="blk">
+        <h2><span class="n">2</span>When works for you?</h2>
+        <p class="sub" id="hoursSub"></p>
+        <label class="f" for="date">Date</label>
+        <input class="inp" type="date" id="date" required>
+        <p class="msg" id="dateMsg" hidden></p>
+        <label class="f">Start time</label>
+        <div class="slots" id="slots"></div>
+      </div>
+
+      <div class="blk">
+        <h2><span class="n">3</span>How many people?</h2>
+        <p class="sub" id="paxSub"></p>
+        <div class="stepper"><button type="button" id="paxMinus" aria-label="Fewer people">−</button><output id="pax">1</output><button type="button" id="paxPlus" aria-label="More people">+</button><small id="paxWord">person</small></div>
+      </div>
+
+      <div class="blk">
+        <h2><span class="n">4</span>Your details</h2>
+        <p class="sub">So we can confirm your appointment.</p>
+        <label class="f" for="name">Full name</label>
+        <input class="inp" id="name" autocomplete="name" maxlength="80" required>
+        <div class="row2">
+          <div><label class="f" for="mobile">Mobile number</label><input class="inp" id="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="0917 123 4567" required></div>
+          <div><label class="f" for="email">Email <small>(your confirmation goes here)</small></label><input class="inp" id="email" type="email" autocomplete="email" required></div>
+        </div>
+        <label class="f" for="notes">Notes <small>(optional)</small></label>
+        <textarea class="inp" id="notes" maxlength="400" placeholder="Nail shape or design ideas, sensitive skin, preferred technician…"></textarea>
+      </div>
+    </form>
+
+    <aside class="side">
+      <div class="summary rosy">
+        <div class="kick">your glow</div>
+        <h3>Appointment</h3>
+        <dl>
+          <dt>Date</dt><dd id="sDate">—</dd>
+          <dt>Time</dt><dd id="sTime">—</dd>
+          <dt>People</dt><dd id="sPax">1</dd>
+        </dl>
+        <div class="svl" id="sSvc">No services picked yet</div>
+        <div class="est"><span>Estimate</span><b id="sEst">—</b></div>
+        <p class="msg bad" id="err"></p>
+        <button class="btn btn-white" id="book" type="button">Book my appointment ✨</button>
+        <p class="note">No payment needed now. Final price is confirmed at the lounge. 12% VAT included.</p>
+      </div>
+      <p class="info">Online booking is for up to <span id="maxP">6</span> people. For bridal parties and groups, call or message us and we’ll set it up.</p>
+    </aside>
+  </div>
+</main>
+
+<div class="mbar"><span id="mSum">Pick your services and a time</span><button class="btn btn-white" type="button" id="mBook">Book ✨</button></div>
+
+<footer>
+  <div class="wrap">
+    <div class="logo"><span class="hey" style="font-family:var(--script)">hey</span><span class="fina" style="font-family:var(--serif)">fina</span><span class="bl">BEAUTY LOUNGE</span></div>
+    Kastelo Verde, McArthur Highway, Brgy. Talaga, Capas, Tarlac (near Café Josefina)<br>
+    <span id="fHours"></span> · <a id="fPhone"></a> · <a id="fIg" target="_blank" rel="noopener">@heyfinalounge</a> · <a id="fMsgr" target="_blank" rel="noopener">Messenger</a><br>
+    <a href="index.html">Planning an event? Visit Kastelo Verde →</a>
+  </div>
+</footer>
+
+<div id="done" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="sheet">
+    <div class="top rosy">
+      <div class="kick">thank you</div>
+      <h2 id="dTitle">You’re booked in!</h2>
+      <p>Your appointment request is in. Keep this code:</p>
+      <div class="code" id="dCode">HF-0000</div>
+    </div>
+    <div class="body">
+      <div class="recap" id="dRecap"></div>
+      <p class="pend" id="dPend"></p>
+      <div class="qr">
+        <img src="assets/heyfina-pricelist-qr.png" alt="QR code to the Hey Fina price list">
+        <div><b>See our full price list</b><p>Scan with your phone camera, or tap below to browse every service.</p><a class="btn btn-rose" id="dMenu" target="_blank" rel="noopener">Open price list</a></div>
+      </div>
+      <div class="again"><button type="button" id="dAgain">Book another</button><a href="index.html">Back to Kastelo Verde</a></div>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script>
+(function(){
+const K = window.KV || {}, F = Object.assign({PRICE_LIST_URL:"#", PHONE:"", HOURS:"", MAX_PAX:6, SLOTS:[], MENU:[], MAX_SERVICES:8, INSTAGRAM:"#", MESSENGER:"#"}, K.FINA || {});
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const peso = n => "₱" + Number(n || 0).toLocaleString("en-PH");
+const manila = () => new Date(Date.now() + 8 * 3600e3), todayISO = () => manila().toISOString().slice(0, 10);
+const nice = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-PH", {weekday:"short", month:"short", day:"numeric", year:"numeric"});
+const S = {cat: 0, picks: [], later: false, date: "", time: "", pax: 1};
+
+["#wMenu","#hMenu","#dMenu"].forEach(id => $(id).href = F.PRICE_LIST_URL);
+$("#wFoot").textContent = F.HOURS + " · " + F.PHONE;
+$("#iHours").textContent = "🕙 " + F.HOURS; $("#iPhone").textContent = "📞 " + F.PHONE; $("#fHours").textContent = F.HOURS;
+$("#fPhone").textContent = F.PHONE; $("#fPhone").href = "tel:" + F.PHONE.replace(/\s/g, ""); $("#fIg").href = F.INSTAGRAM; $("#fMsgr").href = F.MESSENGER;
+$("#hoursSub").textContent = F.HOURS + ". Pick the time you’d like to start.";
+$("#paxSub").textContent = "Booking for friends too? Add them here (up to " + F.MAX_PAX + "). We’ll plan the chairs and technicians.";
+$("#maxP").textContent = F.MAX_PAX;
+
+// opening
+const W = $("#welcome");
+function enter(){ W.classList.add("out"); document.body.classList.remove("locked", "cb-hide"); setTimeout(() => { W.style.display = "none"; }, 850); }
+$("#wBook").onclick = () => { enter(); setTimeout(() => { const c = document.querySelector(".cat"); c && c.focus({preventScroll:true}); }, 900); };
+$("#openWelcome").onclick = e => { e.preventDefault(); W.style.display = "flex"; requestAnimationFrame(() => { W.classList.remove("out"); document.body.classList.add("locked", "cb-hide"); }); };
+addEventListener("keydown", e => { if (e.key === "Escape" && !W.classList.contains("out")) enter(); });
+
+// services
+const key = (c, i) => c + ":" + i;
+const item = k => { const [c, i] = k.split(":").map(Number); const it = F.MENU[c].items[i]; return {name: it[0], price: it[1]}; };
+function drawCats(){
+  $("#cats").innerHTML = F.MENU.map((c, i) => { const n = S.picks.filter(k => +k.split(":")[0] === i).length;
+    return `<button type="button" role="tab" aria-selected="${S.cat === i}" class="cat ${S.cat === i ? "on" : ""}" data-cat="${i}">${esc(c.cat)}${n ? `<i>${n}</i>` : ""}</button>`; }).join("");
+}
+function drawSvcs(){
+  const c = F.MENU[S.cat];
+  $("#svcs").className = "svcs" + (S.later ? " dim" : "");
+  $("#svcs").innerHTML = c.items.map((it, i) => { const k = key(S.cat, i), on = S.picks.includes(k);
+    return `<button type="button" class="svc ${on ? "on" : ""}" data-k="${k}" aria-pressed="${on}"><span class="box">${on ? "✓" : ""}</span><span class="nm">${esc(it[0])}</span><span class="pr">${it[1] ? peso(it[1]) : "at the lounge"}</span></button>`; }).join("");
+}
+function drawPicks(){
+  $("#picks").innerHTML = S.picks.map(k => `<span class="pick">${esc(item(k).name)}<button type="button" data-rm="${k}" aria-label="Remove ${esc(item(k).name)}">×</button></span>`).join("");
+  $("#later").classList.toggle("on", S.later);
+}
+function redraw(){ drawCats(); drawSvcs(); drawPicks(); sum(); }
+$("#cats").addEventListener("click", e => { const b = e.target.closest("[data-cat]"); if (!b) return; S.cat = +b.dataset.cat; drawCats(); drawSvcs(); });
+$("#svcs").addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (!b) return; const k = b.dataset.k, m = $("#svcMsg"); m.hidden = true;
+  if (S.picks.includes(k)) S.picks = S.picks.filter(x => x !== k);
+  else { if (S.picks.length >= F.MAX_SERVICES) { m.hidden = false; m.textContent = "You can pick up to " + F.MAX_SERVICES + " services online. Add the rest in your notes."; return; } S.picks.push(k); S.later = false; }
+  redraw(); });
+$("#picks").addEventListener("click", e => { const b = e.target.closest("[data-rm]"); if (!b) return; S.picks = S.picks.filter(x => x !== b.dataset.rm); redraw(); });
+$("#later").onclick = () => { S.later = !S.later; if (S.later) S.picks = []; redraw(); };
+
+// date & time
+const dateIn = $("#date"); dateIn.min = todayISO();
+const maxD = manila(); maxD.setUTCMonth(maxD.getUTCMonth() + 3); dateIn.max = maxD.toISOString().slice(0, 10);
+function dateProblem(v){ if (!v) return "Please choose a date."; if (v < todayISO()) return "That date has passed. Please choose today or later."; if (v > dateIn.max) return "Online booking is open up to 3 months ahead."; return ""; }
+dateIn.addEventListener("change", () => { const v = dateIn.value, p = dateProblem(v), m = $("#dateMsg"); S.date = p ? "" : v;
+  m.hidden = !p; m.className = "msg bad"; m.textContent = p; drawSlots(); sum(); });
+function slotHour(t){ const m = t.match(/^(\d+):(\d+)\s*(AM|PM|NN)/); if (!m) return 0; let h = +m[1]; if (m[3] === "PM" && h < 12) h += 12; if (m[3] === "AM" && h === 12) h = 0; return h * 60 + +m[2]; }
+function drawSlots(){
+  const isToday = S.date === todayISO(), now = manila(), mins = now.getUTCHours() * 60 + now.getUTCMinutes();
+  $("#slots").innerHTML = F.SLOTS.map(t => { const off = !S.date || (isToday && slotHour(t) - 45 < mins); if (off && S.time === t) S.time = "";
+    return `<button type="button" class="slot ${S.time === t ? "on" : ""}" data-t="${esc(t)}" ${off ? "disabled" : ""}>${esc(t)}</button>`; }).join("");
+}
+$("#slots").addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (!b || b.disabled) return; S.time = b.dataset.t; drawSlots(); sum(); });
+
+// people
+function setPax(n){ S.pax = Math.max(1, Math.min(F.MAX_PAX, n)); $("#pax").textContent = S.pax; $("#paxWord").textContent = S.pax === 1 ? "person" : "people"; sum(); }
+$("#paxMinus").onclick = () => setPax(S.pax - 1); $("#paxPlus").onclick = () => setPax(S.pax + 1);
+
+function estimate(){ return S.picks.reduce((t, k) => t + (item(k).price || 0), 0); }
+function sum(){
+  $("#sDate").textContent = S.date ? nice(S.date) : "—"; $("#sTime").textContent = S.time || "—"; $("#sPax").textContent = S.pax;
+  $("#sSvc").innerHTML = S.later ? "✨ I’ll choose at the lounge" : S.picks.length ? S.picks.map(k => "💅 " + esc(item(k).name)).join("<br>") : "No services picked yet";
+  const est = estimate(); $("#sEst").textContent = S.later ? "at the lounge" : est ? peso(est) + (S.pax > 1 ? " each" : "") : "—";
+  $("#mSum").textContent = (S.later ? "Choose at the lounge" : S.picks.length ? S.picks.length + " service" + (S.picks.length > 1 ? "s" : "") + (est ? " · " + peso(est) : "") : "Pick your services") + (S.date ? " · " + nice(S.date).replace(/, \d{4}$/, "") : "") + (S.time ? " · " + S.time : "");
+}
+
+// book
+const err = $("#err");
+function fail(msg, el){ err.textContent = msg; err.style.display = "block"; if (el) { el.scrollIntoView({behavior:"smooth", block:"center"}); setTimeout(() => el.focus && el.focus({preventScroll:true}), 400); } }
+$("#book").onclick = async () => {
+  err.style.display = "none";
+  const name = $("#name").value.trim(), mobile = $("#mobile").value.trim(), email = $("#email").value.trim(), dp = dateProblem(dateIn.value);
+  if (!S.later && !S.picks.length) return fail("Please pick at least one service, or choose “I’ll choose at the lounge”.", $("#later"));
+  if (dp) return fail(dp, dateIn);
+  if (!S.time) return fail("Please choose a start time.", $("#slots"));
+  if (!name) return fail("Please enter your name.", $("#name"));
+  if (!/^(\+?63|0)9\d{9}$/.test(mobile.replace(/[\s-]/g, ""))) return fail("Please enter a valid mobile number, e.g. 0917 123 4567.", $("#mobile"));
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) return fail("Please enter your email so we can send your confirmation.", $("#email"));
+  const services = S.picks.map(k => { const it = item(k); return it.name + (it.price ? " (" + peso(it.price) + ")" : ""); });
+  const payload = {action:"finaReserve", name, mobile, email, date:S.date, time:S.time, pax:S.pax, services, later:S.later, estimate:estimate(), notes:$("#notes").value.trim()};
+  const btn = $("#book"); btn.disabled = true; btn.textContent = "Booking…";
+  try {
+    const r = K.API_URL ? await (await fetch(K.API_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(payload)})).json() : {ok:true, ref:"HF-PREVIEW"};
+    if (!r.ok) throw new Error(r.error || "We couldn’t save your booking.");
+    $("#dTitle").textContent = "See you soon, " + name.split(" ")[0] + "!";
+    $("#dCode").textContent = r.ref;
+    $("#dRecap").innerHTML = `📅 <b>${esc(nice(S.date))}</b> · ${esc(S.time)} · ${S.pax} ${S.pax === 1 ? "person" : "people"}<br>${S.later ? "✨ Services: we’ll decide together at the lounge" : services.map(x => "💅 " + esc(x)).join("<br>")}${!S.later && estimate() ? `<br><b>Estimate: ${peso(estimate())}${S.pax > 1 ? " each" : ""}</b>` : ""}`;
+    $("#dPend").innerHTML = `Your appointment is <b>waiting for confirmation</b>. We’ll email <b>${esc(email)}</b> once Hey Fina confirms your slot. Questions? Call ${esc(F.PHONE)}.`;
+    $("#done").classList.add("open"); document.body.classList.add("locked");
+  } catch (x) { fail(x.message && !/Failed to fetch/.test(x.message) ? x.message : "We couldn’t connect. Please try again, or call us at " + F.PHONE + "."); }
+  btn.disabled = false; btn.textContent = "Book my appointment ✨";
+};
+$("#mBook").onclick = () => $("#book").click();
+$("#dAgain").onclick = () => { $("#done").classList.remove("open"); document.body.classList.remove("locked"); S.time = ""; drawSlots(); sum(); scrollTo({top:0, behavior:"smooth"}); };
+window.finaGo = () => { if (!W.classList.contains("out")) enter(); $("#form").scrollIntoView({behavior:"smooth"}); };
+
+if (location.hash === "#book") { W.style.display = "none"; W.classList.add("out"); document.body.classList.remove("locked", "cb-hide"); }
+redraw(); drawSlots();
+})();
+</script>
+<script src="heyfina-chat-kb.js"></script>
+<script src="chat.js"></script>
+<script>window.PWA_BAR={"id": "kv-site", "bg": "#0B1D21", "fg": "#E9D9A6", "name": "Kastelo Verde", "title": "Get the Kastelo Verde app", "text": "Add it to your home screen. Opens full screen, no app store needed.", "icon": "assets/app/icon-192.png", "desktop": false};</script>
+<script src="pwa.js" defer></script>
+</body>
+</html>

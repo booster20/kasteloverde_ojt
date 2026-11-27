@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kastelo Verde · Book venues, villas & photoshoots in Capas, Tarlac</title>
+<meta name="description" content="Search live dates and request to book Kastelo Verde: The Emerald Hall, La Fina Grand Hall, Emerald Gardens, Crystal Chapel and private villas in Capas, Tarlac.">
+<meta name="theme-color" content="#0E4A3A">
+<meta property="og:title" content="Kastelo Verde · Where luxury meets nature">
+<meta property="og:image" content="assets/chapel-path.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E4A3A'/%3E%3Cg fill='none' stroke='%23E2C987' stroke-width='5' stroke-linejoin='round'%3E%3Cpath d='M8 70 50 46 92 70M8 70 50 58 92 70M34 50 32 44 50 24 68 44 66 50'/%3E%3C/g%3E%3C/svg%3E">
+<script src="config.js"></script>
+<script>
+/* Practice mode: open the site with ?practice=1 to try every form. Nothing is sent, saved or emailed. */
+(function(){
+  try{
+    const q=new URLSearchParams(location.search);
+    if(q.get("practice")==="1") sessionStorage.setItem("practice","1");
+    if(q.get("practice")==="0") sessionStorage.removeItem("practice");
+    if(sessionStorage.getItem("practice")!=="1") return;
+  }catch(e){ return; }
+  window.PRACTICE=true;
+  const FAKE={
+    inquire: b => ({ok:true,id:"KV-PRACTICE",pencil:!!b.pencil,request:true,until:""}),
+    visit: () => ({ok:true,id:"PRACTICE"}),
+    catering: b => ({ok:true,id:"PRACTICE",estimate:b.estimate||0}),
+    subscribe: () => ({ok:true}),
+    payment: () => ({ok:true}),
+    signClient: () => ({ok:true})
+  };
+  const real=window.fetch.bind(window);
+  window.fetch=async function(url,opt){
+    try{
+      if(opt&&String(opt.method||"").toUpperCase()==="POST"){
+        const b=JSON.parse(opt.body||"{}");
+        if(FAKE[b.action]){ await new Promise(r=>setTimeout(r,600)); return new Response(JSON.stringify(FAKE[b.action](b)),{status:200,headers:{"Content-Type":"application/json"}}); }
+      }
+    }catch(e){}
+    return real(url,opt);
+  };
+  addEventListener("DOMContentLoaded",()=>{
+    const bar=document.createElement("div");
+    bar.setAttribute("role","status");
+    bar.id="practiceBar"; bar.style.cssText="position:fixed;left:0;right:0;top:0;z-index:400;background:#C2412D;color:#fff;font:700 12px system-ui,sans-serif;padding:5px 12px;display:flex;gap:10px;align-items:center;justify-content:center;pointer-events:auto";
+    bar.innerHTML='🎓 PRACTICE MODE · nothing is sent or saved <a href="?practice=0" style="color:#fff;text-decoration:underline;font-weight:500">Exit</a>';
+    document.body.appendChild(bar);
+  });
+})();
+</script>
+
+<style>
+:root{
+  --brand:#0E4A3A; --brand2:#13614C; --brandL:#E7F2EE; --gold:#C9A24B; --gold2:#F3E3B5; --gold3:#B08D46;
+  --ink:#0F1B17; --text:#1E2B26; --muted:#66746E; --line:#E4E8E6; --bg:#F4F6F5; --card:#fff; --red:#C2412D; --ok:#1C8A5A; --warn:#B7791F;
+  --sans:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; --serif:"Cormorant Garamond", Georgia, serif;
+  --r:16px; --sh:0 10px 30px -12px rgba(15,27,23,.18); --sh2:0 2px 10px rgba(15,27,23,.06);
+  /* names used by the shared planner styles */
+  --deep:var(--brand); --cream:#FAFBFA; --stone:#EEF1EF; --goldgrad:linear-gradient(100deg,#B08D46,#E9CF86 50%,#B08D46);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:120px}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:80px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4{line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.serif{font-family:var(--serif);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .12s, background .2s, box-shadow .2s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-brand{background:var(--brand);color:#fff}.btn-brand:hover{background:var(--brand2)}
+.btn-gold{background:var(--gold);color:#1B1607}.btn-gold:hover{filter:brightness(1.05)}
+.btn-line{border:1.5px solid var(--line);background:#fff;color:var(--text)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.btn-dark{background:var(--brand);color:#fff}
+.btn-sm{height:38px;padding:0 14px;font-size:14px;border-radius:10px}
+.chip-tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:4px 9px;border-radius:7px;background:var(--brandL);color:var(--brand)}
+.chip-tag.gold{background:#FBF3DD;color:#8A6A1F}
+.chip-tag.red{background:#FCE9E5;color:var(--red)}
+.chip-tag.ok{background:#E3F4EA;color:var(--ok)}
+
+/* ===== header ===== */
+#promo{background:var(--brand);color:#fff;text-align:center;font-size:13px;padding:8px 40px;position:relative;display:none}
+#promo button{position:absolute;right:8px;top:50%;transform:translateY(-50%);color:#fff;font-size:18px;padding:2px 8px}
+header.top{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
+.top-row{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--brand)}
+.logo svg{width:42px;height:22px}
+.logo b{font-family:var(--serif);font-size:25px;font-weight:500;letter-spacing:.01em}
+.top-row .grow{flex:1}
+.top-link{font-size:14px;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:6px}
+.top-link:hover{color:var(--brand)}
+@media(max-width:760px){.top-link.hide-m{display:none}.logo b{font-size:22px}}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:10px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--text);background:var(--bg)}
+.cats a:hover,.cats a.on{background:var(--brandL);color:var(--brand)}
+.cats svg{width:18px;height:18px}
+
+/* ===== hero + search ===== */
+.hero{position:relative;padding:54px 0 120px;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 60%;transform:scale(1.03)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,30,23,.55) 0%,rgba(6,30,23,.25) 45%,rgba(6,30,23,.6) 100%)}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(30px,5vw,50px);font-weight:800;max-width:720px;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero p.sub{font-size:clamp(15px,2vw,18px);margin-top:8px;opacity:.95;max-width:620px}
+.search{position:relative;margin-top:28px;background:#fff;color:var(--text);border-radius:20px;box-shadow:0 20px 50px -18px rgba(0,0,0,.45);overflow:hidden;max-width:1080px}
+.s-tabs{display:flex;gap:4px;padding:10px 10px 0;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.s-tabs button{flex:none;padding:12px 16px;font-weight:700;font-size:14px;color:var(--muted);border-bottom:3px solid transparent;display:flex;gap:8px;align-items:center}
+.s-tabs button.on{color:var(--brand);border-color:var(--brand)}
+.s-tabs svg{width:18px;height:18px}
+.s-fields{display:grid;grid-template-columns:1.3fr 1.2fr .9fr auto;gap:0;align-items:stretch;padding:12px}
+.s-field{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:10px 16px;border-radius:12px;position:relative;min-width:0}
+.s-field+.s-field::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:1px;background:var(--line)}
+.s-field:hover{background:var(--bg)}
+.s-field label{font-size:12px;font-weight:600;color:var(--muted)}
+.s-field select,.s-field input{border:0;background:transparent;font:inherit;font-size:16px;font-weight:700;color:var(--ink);padding:2px 0;width:100%;outline:none;appearance:none;-webkit-appearance:none;min-height:26px}
+.s-go{display:flex;align-items:center;padding:6px}
+.s-go .btn{height:58px;padding:0 30px;font-size:16px;border-radius:14px}
+@media(max-width:900px){
+  .s-fields{grid-template-columns:1fr 1fr}
+  .s-field+.s-field::before{display:none}
+  .s-field{border:1px solid var(--line);margin:4px}
+  .s-go{grid-column:1/-1}.s-go .btn{width:100%}
+}
+.s-note{font-size:13px;color:var(--muted);padding:0 22px 14px;display:flex;gap:16px;flex-wrap:wrap}
+.s-note span{display:inline-flex;gap:6px;align-items:center}
+.s-note i{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block}
+
+/* ===== perks strip ===== */
+.perks{position:relative;margin-top:-64px;z-index:2}
+.perks .wrap>div{background:#fff;border-radius:var(--r);box-shadow:var(--sh2);display:grid;grid-template-columns:repeat(4,1fr)}
+.perk{display:flex;gap:12px;align-items:center;padding:18px 18px}
+.perk+.perk{border-left:1px solid var(--line)}
+.perk .ic{width:42px;height:42px;border-radius:12px;background:var(--brandL);color:var(--brand);display:grid;place-items:center;flex:none}
+.perk .ic svg{width:22px;height:22px}
+.perk b{display:block;font-size:14px}
+.perk small{color:var(--muted);font-size:12.5px}
+@media(max-width:860px){.perks .wrap>div{grid-template-columns:1fr 1fr}.perk:nth-child(3){border-left:0}.perk:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:480px){.perk{padding:14px 12px;gap:10px}.perk .ic{width:36px;height:36px}}
+
+/* ===== sections ===== */
+section{padding:52px 0 8px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.sh h2{font-size:clamp(22px,3vw,28px);font-weight:800}
+.sh p{color:var(--muted);margin-top:4px}
+.sh a.more{font-weight:700;color:var(--brand);font-size:14px}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start}
+@media(max-width:700px){.rail{grid-auto-columns:78%}}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh2);border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .2s, transform .2s}
+.card:hover{box-shadow:var(--sh);transform:translateY(-2px)}
+.ph{position:relative;aspect-ratio:4/3;background:#DDE5E1;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.04)}
+.ph .badge{position:absolute;left:10px;top:10px}
+.ph .fav{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font-size:17px}
+.cb .meta{font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.cb .price{margin-top:auto;padding-top:8px;display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.cb .price small{display:block;font-size:12px;color:var(--muted)}
+.cb .price b{font-size:20px;font-weight:800;color:var(--ink)}
+.cb .price b span{font-size:12px;font-weight:600;color:var(--muted)}
+
+/* results */
+#results{display:none}
+#results.show{display:block}
+.res-head{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:14px}
+.res-head b{font-size:16px}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:600}
+.filters button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.res-list{display:flex;flex-direction:column;gap:12px}
+.res{display:grid;grid-template-columns:260px 1fr 220px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh2)}
+.res.off{opacity:.6}
+.res .ph{aspect-ratio:auto;height:100%;min-height:170px}
+.res .mid{padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.res .mid h3{font-size:18px}
+.res .mid ul{list-style:none;display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--muted);margin-top:4px}
+.res .mid li::before{content:"✓ ";color:var(--ok);font-weight:800}
+.res .side{border-left:1px dashed var(--line);padding:16px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;text-align:right;gap:10px}
+.res .side .amt{font-size:24px;font-weight:800;color:var(--ink)}
+.res .side small{color:var(--muted);font-size:12px}
+@media(max-width:820px){.res{grid-template-columns:1fr}.res .ph{min-height:180px}.res .side{border-left:0;border-top:1px dashed var(--line);flex-direction:row;align-items:center;text-align:left}}
+
+/* banner */
+.banner{border-radius:20px;overflow:hidden;position:relative;color:#fff;display:grid;grid-template-columns:1.2fr 1fr;min-height:220px;background:var(--brand)}
+.banner .txt{padding:30px 32px;display:flex;flex-direction:column;gap:10px;justify-content:center;position:relative;z-index:1}
+.banner h3{font-size:clamp(22px,3vw,30px);font-weight:800}
+.banner p{opacity:.9;max-width:460px}
+.banner .img{background-size:cover;background-position:center}
+.banner .steps{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px;font-size:13px}
+.banner .steps span{display:flex;gap:8px;align-items:center}
+.banner .steps b{width:24px;height:24px;border-radius:50%;background:var(--gold);color:#1B1607;display:grid;place-items:center;font-size:12px}
+@media(max-width:760px){.banner{grid-template-columns:1fr}.banner .img{height:180px;order:-1}}
+
+/* calendar */
+.cal-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+@media(max-width:860px){.cal-wrap{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--sh2)}
+.cal-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cal-top h3{font-size:18px}
+.cal-top button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);font-size:18px}
+.cal-top button:disabled{opacity:.3}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal-grid .dow{font-size:11px;font-weight:700;text-align:center;color:var(--muted);padding:4px 0}
+.day{aspect-ratio:1/.9;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:14px;font-weight:700;border:2px solid transparent;background:#F2F4F3;color:var(--ink);position:relative}
+.day i{font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:.02em;opacity:.85;line-height:1}
+.day.free{background:#D9EFE1;color:#1D5B3A}
+.day.pen{background:#FFF1C9;color:#6E5300;box-shadow:inset 0 0 0 2px #E8C766}
+.day.some{background:#FAD9A8;color:#7A4300}
+.day.full{background:#F3C5C0;color:#8B1A12}
+.day.full b{text-decoration:line-through}
+.day b{font-weight:700}
+.day.past{background:#F6F6F6;color:#B7BDBA;pointer-events:none}.day.past i{display:none}
+.day.sel{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand)}
+.day:not(.past):hover{border-color:rgba(14,74,58,.45)}
+@media(max-width:520px){.day i{display:none}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:16px;height:12px;border-radius:4px;display:inline-block}
+.day-panel{display:flex;flex-direction:column;gap:10px}
+.day-panel h4{font-size:18px}
+.day-panel .sub{font-size:13.5px;color:var(--muted)}
+.avail-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
+.pill{font-size:12px;padding:4px 10px;border-radius:999px;white-space:nowrap;font-weight:700}
+.pill.ok{background:#E3F4EA;color:var(--ok)}.pill.part{background:#FBF3DD;color:#8A6A1F}.pill.no{background:#FCE9E5;color:var(--red)}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ok)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(28,138,90,.5)}70%{box-shadow:0 0 0 8px rgba(28,138,90,0)}100%{box-shadow:0 0 0 0 rgba(28,138,90,0)}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:10px}
+.gal a{position:relative;border-radius:14px;overflow:hidden;background:#DDE5E1}
+.gal a:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal a:hover img{transform:scale(1.05)}
+.gal span{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:600;padding:4px 9px;border-radius:7px}
+.gal .all{position:absolute;inset:0;background:rgba(6,30,23,.55);display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 130px 130px}.gal a:first-child{grid-column:span 2;grid-row:auto}.gal a:nth-child(n+6){display:none}}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,15,12,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:20px}
+.lb.open{display:flex}
+.lb img{max-height:78vh;max-width:min(1100px,94vw);border-radius:10px;object-fit:contain}
+.lb p{color:#fff;font-weight:600}
+.lb .x,.lb .nv{position:absolute;color:#fff;font-size:30px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12)}
+.lb .x{top:16px;right:16px}.lb .nv.p{left:14px;top:50%}.lb .nv.n{right:14px;top:50%}
+
+/* events / reviews */
+.ev-tag{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--brand);font-weight:700;font-size:12px;padding:4px 9px;border-radius:7px}
+.rev{padding:18px;gap:10px}
+.rev .top{display:flex;align-items:center;gap:10px}
+.rev .av{width:38px;height:38px;border-radius:50%;background:var(--brandL);color:var(--brand);display:grid;place-items:center;font-weight:800}
+.rev .score{margin-left:auto;background:var(--brand);color:#fff;font-weight:800;border-radius:8px;padding:3px 8px;font-size:13px}
+.rev p{font-size:14.5px}
+.rating-box{display:flex;align-items:center;gap:10px}
+.rating-box b{background:var(--brand);color:#fff;font-size:22px;font-weight:800;border-radius:10px;padding:6px 10px}
+.empty{background:#fff;border:1px dashed #CBD5D0;border-radius:var(--r);padding:26px;text-align:center;color:var(--muted)}
+
+/* visit + faq + footer */
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:16px}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.map{border-radius:var(--r);overflow:hidden;min-height:340px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0}
+.contact-list{display:flex;flex-direction:column;gap:12px;margin:14px 0 18px}
+.contact-list div{display:flex;gap:12px;align-items:flex-start;font-size:14px}
+.contact-list svg{width:20px;height:20px;color:var(--brand);flex:none;margin-top:2px}
+.contact-list small{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:8px}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--brand);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin-top:8px;font-size:14px}
+footer{background:#0B2A22;color:#B7C4BE;margin-top:56px;padding:40px 0 calc(100px + env(safe-area-inset-bottom));font-size:14px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+@media(max-width:760px){.fcols{grid-template-columns:1fr 1fr}}
+footer h4{color:#fff;font-size:14px;margin-bottom:10px}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;font-size:13px}
+.sticky-cta{position:fixed;left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:30;display:none;gap:8px;background:#fff;padding:8px;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.sticky-cta .btn{flex:1}
+@media(max-width:760px){.sticky-cta{display:flex}}
+
+/* planner modal */
+.modal{position:fixed;inset:0;z-index:60;background:var(--cream);display:none;flex-direction:column}
+.modal.open{display:flex}
+.m-head{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--cream)}
+.m-head .brand{color:var(--deep)}
+.m-head .brand svg path{stroke:var(--gold3)}
+.m-close{width:42px;height:42px;font-size:24px;border-radius:50%}
+.m-progress{height:3px;background:var(--line)}
+.m-progress i{display:block;height:100%;background:var(--goldgrad);transition:width .35s}
+.m-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.m-inner{max-width:680px;margin:0 auto;padding:30px 22px 40px}
+.m-inner h2{font-size:clamp(32px,6vw,44px);margin:8px 0 8px}
+.m-inner .lead{margin-bottom:22px;font-size:16px}
+/* room for Netlify's "Powered by Netlify" badge (bottom-right, ~70px tall) */
+.m-foot{border-top:1px solid var(--line);padding:12px 20px calc(80px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:10px;background:var(--cream)}
+.m-foot .btn{min-width:120px}
+.btn[disabled]{opacity:.35;pointer-events:none}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opts.one{grid-template-columns:1fr}
+@media(max-width:520px){.opts{grid-template-columns:1fr}}
+.opt{text-align:left;border:1px solid var(--line);background:#fff;border-radius:14px;padding:15px 16px;display:flex;flex-direction:column;gap:2px;transition:border-color .15s, background .15s}
+.opt b{font-weight:500;font-size:16px}
+.opt small{color:var(--muted);font-size:13px}
+.opt .price{font-family:var(--serif);font-size:21px;color:var(--deep)}
+.opt.on{border-color:var(--deep);background:#EEF1E7;box-shadow:inset 0 0 0 1px var(--deep)}
+.opt.off{opacity:.45;pointer-events:none}
+.opt .flag{align-self:flex-start;margin-top:6px}
+.flag{font-size:11px;letter-spacing:.06em;padding:3px 9px;border-radius:999px;background:#F3E8E4;color:var(--red);font-weight:500}
+.flag.g{background:#E5F1E8;color:#2B6B45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:14px}
+.chip.on{background:var(--deep);color:var(--gold2);border-color:var(--deep)}
+label.f{display:block;font-size:13px;font-weight:500;margin:16px 0 6px;color:var(--text)}
+.inp{width:100%;height:52px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:inherit;background:#fff;color:var(--text)}
+textarea.inp{height:96px;padding:12px 14px;resize:vertical}
+.inp:focus{outline:2px solid var(--gold);outline-offset:1px}
+.big-num{font-family:var(--serif);font-size:44px;height:76px;text-align:center}
+.slot-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.slot-row .opt{align-items:center;text-align:center;padding:12px 8px}
+.hint{font-size:14px;color:var(--muted);margin-top:10px;min-height:22px}
+.hint.bad{color:var(--red)}
+.addon{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.addon input[type=checkbox]{width:22px;height:22px;accent-color:var(--deep);flex:none}
+.addon .a-t{flex:1;font-size:15px}
+.addon .a-t small{display:block;color:var(--muted);font-size:13px}
+.addon .qty{width:84px;height:40px;border:1px solid var(--line);border-radius:10px;text-align:center;font:inherit}
+.sum{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:15px;border-bottom:1px solid var(--stone)}
+.sum div:last-child{border:0}
+.sum .tot{font-family:var(--serif);font-size:30px;padding-top:14px}
+.choice{display:grid;gap:10px;margin-top:20px}
+.choice .opt{padding:18px}
+.choice .opt b{font-size:18px}
+.done{text-align:center;padding-top:30px}
+.done svg{width:120px;margin:0 auto 10px}
+.ref{display:inline-block;font-family:var(--serif);font-size:30px;border:1px solid var(--gold3);border-radius:12px;padding:6px 20px;margin:12px 0}
+.pay{display:grid;gap:12px;margin-top:16px;text-align:left}
+.pay .panel{display:flex;gap:14px;align-items:center;padding:16px}
+.pay img{width:96px;border-radius:8px}
+
+dialog{border:0;border-radius:22px;padding:0;width:min(560px,94vw);max-height:92svh;background:var(--cream);color:var(--text)}
+/* my booking */
+.trk{display:grid;gap:0;margin:14px 0}.trk div{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:14px;color:var(--muted)}.trk i{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:12px;background:#fff}
+.trk .on{color:var(--text);font-weight:700}.trk .on i{background:var(--brand);border-color:var(--brand);color:#fff}.trk .now i{border-color:var(--brand)}
+.mine-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:12px}.mine-card .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0}
+.warn-box{background:#FBF0C8;color:#5C4500;border-radius:12px;padding:10px 12px;font-size:14px;margin-top:10px}
+dialog::backdrop{background:rgba(7,31,30,.6);backdrop-filter:blur(3px)}
+#soonDlg{margin:auto}
+.soon-chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;letter-spacing:.02em;margin-bottom:12px}
+.soon-chip i{width:8px;height:8px;border-radius:50%;background:#E8C766}
+.soon-open{display:grid;gap:10px;margin-top:16px}.soon-open a{display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:14px;text-decoration:none;font-weight:700}.soon-open small{display:block;font-weight:400;opacity:.85;font-size:12.5px}
+.d-in{padding:26px 22px 22px;overflow-y:auto;max-height:92svh}
+.d-in h3{font-size:34px;margin:6px 0 4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{color:var(--red);font-size:14px;margin-top:10px;min-height:20px}
+
+.m-head .brand{display:flex;align-items:center;gap:10px;color:var(--brand)}
+.m-head .brand svg{width:40px;height:20px}
+.m-head .brand span{font-family:var(--serif);font-size:22px}
+.m-inner h2{font-family:var(--sans);font-weight:800;font-size:clamp(26px,5vw,34px)}
+.m-inner h2 em{font-style:normal;color:var(--brand)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold3)}
+.lead{color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.row-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-gold{background:var(--gold);color:#1B1607}
+.opt .price{font-family:var(--sans);font-weight:800;font-size:18px}
+.sum .tot{font-family:var(--sans);font-weight:800;font-size:24px}
+.ref{font-family:var(--sans);font-weight:800;font-size:24px}
+.done svg{width:120px;margin:0 auto 10px}
+.d-in h3{font-size:28px;font-weight:800}
+.d-in h3 em,.done h2 em,.done h3 em{font-style:normal;color:var(--brand)}
+.panel.pay-p{display:flex;gap:14px;align-items:center;padding:16px}
+.fade-in{animation:rise .5s both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cgrid .card{width:auto;min-width:0}.cgrid .ph{height:auto;aspect-ratio:16/10}@media(max-width:860px){.cgrid{grid-template-columns:1fr}.cgrid .ph{aspect-ratio:16/9}}
+
+/* add-ons step (same layout as the admin booking form) */
+.rentbox{display:grid;grid-template-columns:1fr;margin-top:6px}
+.rentbox .rgh{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold3);margin:24px 0 0}
+.rentbox .ar{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.rentbox .ar label{flex:1;display:flex;align-items:center;gap:12px;margin:0;cursor:pointer;font-size:15px;color:var(--text);font-weight:400}
+.rentbox .ar input[type=checkbox]{width:22px;height:22px;accent-color:var(--deep);flex:none}
+.rentbox .ar small{display:block;color:var(--muted);font-size:13px}
+.rentbox .ar .qty{width:84px;height:40px;border:1px solid var(--line);border-radius:10px;text-align:center;font:inherit;padding:0 6px;background:#fff}
+.rentbox .ar .qty.wide{width:170px}
+.rentbox details.rdet summary{cursor:pointer;color:var(--brand);font-size:13px;font-weight:600;margin-top:2px}
+.rentbox .rdet{flex-basis:100%;font-size:13px;color:#3d4a44;line-height:1.5}
+.rentbox .rdet b{font-weight:600}
+.rentbox>details.rdet{margin-top:6px}
+.rentbox details.rgd{border:1px solid var(--stone);border-radius:12px;margin-top:8px;padding:0 14px;background:#fff}
+.rentbox details.rgd>summary{cursor:pointer;font-weight:600;font-size:15px;padding:13px 0;color:var(--ink)}
+.rentbox details.rgd[open]>summary{border-bottom:1px solid var(--stone)}
+.rentbox .rpick{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#F2F4EC;border:1px dashed #D5DBC8;border-radius:16px;padding:12px 16px;margin-top:8px}
+.rentbox .rpick .sum{background:none;border-radius:0;flex:1;min-width:0;font-size:13px;color:#8A948E;overflow-wrap:anywhere;display:block;padding:0;border:0}
+.rentbox .rpick .sum.has{color:var(--ink)}
+.rentbox .rpick .rdet{flex-basis:100%}
+.rentbox .opts{margin-top:8px}
+.rentbox .hint{min-height:0}
+.tb{height:42px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:#F0F1EC;color:var(--ink);font-weight:600;cursor:pointer}.tb:disabled{opacity:.5;cursor:not-allowed}.tb.on{background:#E4EADF}
+#rp{position:fixed;inset:0;z-index:75;background:rgba(7,31,30,.5);display:none;align-items:center;justify-content:center;padding:20px 12px}
+#rp.open{display:flex}
+#rp .rpd{width:100%;max-width:640px;background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;height:min(720px,calc(100vh - 40px));height:min(720px,calc(100dvh - 40px));color:var(--ink)}
+#rp .rph{display:flex;justify-content:space-between;align-items:center;margin:0 22px;padding:22px 0 14px;border-bottom:1px solid var(--line);flex:none}
+#rp .rph h2{font-weight:800;font-size:26px;letter-spacing:-.02em}
+#rp .rpx{border:0;background:none;cursor:pointer;color:var(--ink);display:inline-flex;padding:4px}#rp .rpx svg{width:26px;height:26px}
+#rp .rpb{padding:6px 22px 20px;overflow:auto;flex:1;min-height:0}#rp .rpb p{margin:0}
+#rp .fl2{display:block;font-weight:600;font-size:15px;margin:16px 0 10px}#rp .fl2 small{font-weight:400;color:var(--muted)}
+#rp .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px 18px}#rp .cg.c1{grid-template-columns:1fr}#rp .cg.c2{grid-template-columns:1fr 1fr;gap:10px 14px}
+@media(max-width:600px){#rp .cg.c2{grid-template-columns:1fr}}
+#rp .ro{display:flex;align-items:center;gap:10px;margin:0;font-size:15px;cursor:pointer}
+#rp .ro input{width:20px;height:20px;accent-color:var(--deep);flex:none;padding:0}#rp .ro small{color:var(--muted);font-size:12.5px}
+#rp .ro.cc{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff}#rp .ro.cc.on{border-color:var(--deep);background:#EEF1E7;box-shadow:inset 0 0 0 1px var(--deep)}
+#rpErr{color:var(--red);font-size:13px;margin-top:12px!important}
+#rp .rpf{background:#fff;border-top:1px solid var(--line);padding:14px 22px;display:flex;justify-content:flex-end;flex:none}
+#rp .rpdone{height:48px;padding:0 30px;border:0;border-radius:12px;background:var(--deep);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kastelo Verde">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#B08D46"/><stop offset=".5" stop-color="#E9CF86"/><stop offset="1" stop-color="#B08D46"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 420 200"><g fill="none" stroke="url(#gg)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"><path d="M10 186 210 70 410 186"/><path d="M10 186 210 126 410 186"/><path d="M137 109 131 87 210 6 289 87 283 109"/></g></symbol>
+    <symbol id="i-hall" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 18V7M3 13h18v5M21 13a3 3 0 0 0-3-3h-7v3M7 11.5a1.5 1.5 0 1 0 0-.01"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19l7-7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 3h3l2 5-2 1.5a11 11 0 0 0 5.5 5.5L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 15h18M5 15a7 7 0 0 1 14 0M12 8V6M2 18h20"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  </defs>
+</svg>
+<!-- Welcome screen: shows once per visit (session). Skipped for links with #section. -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+#kvWelcome{position:fixed;inset:0;z-index:500;display:none;cursor:pointer;align-items:center;justify-content:center;text-align:center;overflow:hidden;color:#24413A;
+  background:radial-gradient(ellipse at 50% 38%,#FFFDF8 0%,#F7F2E8 55%,#EFE8DA 100%);transition:opacity .9s ease}
+#kvWelcome.show{display:flex}
+#kvWelcome.out{opacity:0;pointer-events:none}
+#kvWelcome .kw-in{position:relative;padding:30px 24px;display:flex;flex-direction:column;align-items:center}
+#kvWelcome .kw-mark{width:76px;height:36px;opacity:0;animation:kwfade 1.2s ease .2s forwards}
+#kvWelcome .kw-write{font-family:'Great Vibes','Allura',cursive;font-weight:400;line-height:1.05;margin:0;color:#24413A;
+  clip-path:inset(-20% 100% -20% 0);animation:kwwrite 1.6s cubic-bezier(.45,.05,.35,1) forwards}
+#kvWelcome .kw-w1{font-size:clamp(34px,7vw,46px);margin-top:22px;animation-delay:.5s;color:#8A7A55}
+#kvWelcome .kw-w2{font-size:clamp(58px,15vw,104px);margin-top:-2px;animation-duration:1.9s;animation-delay:1.4s}
+@keyframes kwwrite{to{clip-path:inset(-20% -5% -20% 0)}}
+@keyframes kwfade{to{opacity:1}}
+#kvWelcome .kw-line{width:0;height:1px;background:#C9B07A;margin:22px 0 20px;animation:kwline 1.1s ease 2.9s forwards}
+@keyframes kwline{to{width:120px}}
+#kvWelcome .kw-go{border:0;background:none;cursor:pointer;color:#24413A;font:500 13px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.42em;text-transform:uppercase;padding:12px 6px 12px 12px;opacity:0;animation:kwfade 1s ease 3.1s forwards;border-bottom:1px solid transparent;transition:border-color .3s}
+#kvWelcome .kw-go:hover,#kvWelcome .kw-go:focus-visible{border-bottom-color:#24413A;outline:none}
+#kvWelcome .kw-also{position:absolute;left:0;right:0;bottom:calc(28px + env(safe-area-inset-bottom));display:flex;gap:22px;justify-content:center;flex-wrap:wrap;opacity:0;animation:kwfade 1s ease 3.4s forwards;padding:0 20px}
+#kvWelcome .kw-also a{color:#7C7462;text-decoration:none;font:500 12.5px 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.06em}
+#kvWelcome .kw-also a:hover{color:#24413A}
+body.kw-lock{overflow:hidden}
+@media (prefers-reduced-motion:reduce){#kvWelcome *{animation:none!important;opacity:1!important;clip-path:none!important}#kvWelcome .kw-line{width:120px}#kvWelcome{transition:none}}
+</style>
+<div id="kvWelcome" aria-label="Welcome to Kastelo Verde">
+  <div class="kw-in">
+    <svg class="kw-mark" viewBox="0 0 420 200" aria-hidden="true"><use href="#mark"/></svg>
+    <h1 id="kwTitle" style="margin:0;font-weight:400"><span class="kw-write kw-w1" style="display:block">Welcome to</span><span class="kw-write kw-w2" style="display:block">Kastelo Verde</span></h1>
+    <div class="kw-line" aria-hidden="true"></div>
+  </div>
+</div>
+<script>
+(function(){
+  let seen = false; try { seen = sessionStorage.getItem("kvWelcomed") === "1"; } catch (e) {}
+  const q = new URLSearchParams(location.search);
+  if (q.get("welcome") === "1") seen = false;
+  if (seen || (location.hash && location.hash.length > 1) || q.get("letter") === "1") return;
+  const W = document.getElementById("kvWelcome"); window.KV_WELCOME = true;
+  W.classList.add("show"); document.body.classList.add("kw-lock", "cb-hide");
+  let done = false;
+  function go(){ if (done) return; done = true; try { sessionStorage.setItem("kvWelcomed", "1"); } catch (e) {} W.classList.add("out"); document.body.classList.remove("kw-lock", "cb-hide"); window.KV_WELCOME = false;
+    setTimeout(() => { W.classList.remove("show"); dispatchEvent(new Event("kv:welcomed")); }, 750); }
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  setTimeout(go, reduce ? 1500 : 4300);   // plays like an intro, then fades into the website
+  W.addEventListener("click", go);          // tap anywhere to skip
+  addEventListener("keydown", e => { if (window.KV_WELCOME) go(); }, {once: true});
+})();
+</script>
+
+
+<div id="promo"><span id="promoTxt"></span><button aria-label="Close" onclick="this.parentNode.style.display='none'">×</button></div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <a class="logo" href="#top"><svg viewBox="0 0 420 200"><use href="#mark"/></svg><b>Kastelo Verde</b></a>
+      <span class="grow"></span>
+      <a class="top-link hide-m" id="topPhone"><svg width="18" height="18"><use href="#i-phone"/></svg><span></span></a>
+      <a class="top-link hide-m" href="#mybooking" data-mine><svg width="18" height="18"><use href="#i-pencil"/></svg>My booking</a>
+      <a class="top-link hide-m" href="#visit"><svg width="18" height="18"><use href="#i-pin"/></svg>Site visit</a>
+      <button class="btn btn-brand btn-sm" data-plan>Plan your event</button>
+    </div>
+    <nav class="cats" aria-label="Sections">
+      <a href="#mybooking" data-mine style="background:var(--brand);color:#fff"><svg><use href="#i-pencil"/></svg>My booking</a>
+      <a href="#venues"><svg><use href="#i-hall"/></svg>Event venues</a>
+      <a href="#availability"><svg><use href="#i-cal"/></svg>Availability</a>
+      <a href="#packages"><svg><use href="#i-heart"/></svg>Packages</a>
+      <a href="cafe.html" style="background:#4B5530;color:#F3E6CF">☕ Reserve at Café Josefina</a>
+      <a href="ube.html" style="background:#3B1F45;color:#EFE6F4">💜 Imang Aping's Ube Collection</a>
+      <a href="heyfina.html" style="background:#B9787A;color:#fff">💅 Book Hey Fina</a>
+      <a href="https://thecraftcentralph.netlify.app/" style="background:#2A301D;color:#F2E8D0">🍸 Book The Craft Central</a>
+      <a href="#catering"><svg><use href="#i-food"/></svg>Catering</a>
+      <a href="#villas"><svg><use href="#i-bed"/></svg>Villas</a>
+      <a href="#photoshoots"><svg><use href="#i-cam"/></svg>Photoshoots</a>
+      <a href="#explore"><svg><use href="#i-leaf"/></svg>Things to do</a>
+      <a href="#gallery"><svg><use href="#i-heart"/></svg>Gallery &amp; past events</a>
+      <a href="#reviews"><svg><use href="#i-star"/></svg>Reviews</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <h1>Find your date at Kastelo Verde</h1>
+    <p class="sub">Chapel, function halls, gardens and private villas on one estate in Capas, Tarlac. Check live availability and request your date in minutes.</p>
+    <div class="search" id="search">
+      <div class="s-tabs" role="tablist">
+        <button class="on" data-stab="event"><svg><use href="#i-hall"/></svg>Events &amp; weddings</button>
+        <button data-stab="villa"><svg><use href="#i-bed"/></svg>Villa stay</button>
+        <button data-stab="shoot"><svg><use href="#i-cam"/></svg>Photoshoot</button>
+        <button data-stab="catering"><svg><use href="#i-food"/></svg>Catering only</button>
+      </div>
+      <div class="s-fields">
+        <div class="s-field"><label for="sType">Occasion</label><select id="sType"></select></div>
+        <div class="s-field"><label for="sDate">Date</label><input id="sDate" type="date"></div>
+        <div class="s-field" id="sGuestsF"><label for="sGuests">Guests</label><input id="sGuests" type="number" inputmode="numeric" min="1" max="1000" value="150"></div>
+        <select id="sSlot" hidden><option>Whole day</option></select>
+        <div class="s-go"><button class="btn btn-gold" id="sGo">Search</button></div>
+      </div>
+      <div class="s-note"><span><i></i><b id="liveTag">Live availability</b></span><span>Free booking request</span><span>Instant estimate</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="perks"><div class="wrap"><div>
+  <div class="perk"><span class="ic"><svg><use href="#i-cal"/></svg></span><div><b>Live calendar</b><small>Taken dates update instantly</small></div></div>
+  <div class="perk"><span class="ic"><svg><use href="#i-pencil"/></svg></span><div><b>Request to book</b><small>Free · we confirm within the day</small></div></div>
+  <div class="perk"><span class="ic"><svg><use href="#i-shield"/></svg></span><div><b>No double booking</b><small>Every space checked</small></div></div>
+  <div class="perk"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Free site visit</b><small>Tour before you book</small></div></div>
+</div></div></div>
+
+<section id="results"><div class="wrap">
+  <div class="res-head"><div><b id="resTitle"></b><div style="font-size:13px;color:var(--muted)" id="resSub"></div></div>
+    <div class="filters" id="resFilters"><button class="on" data-f="all">All</button><button data-f="open">Available only</button><button data-f="fit">Fits my guests</button><button data-f="price">Lowest price</button></div></div>
+  <div class="res-list" id="resList"></div>
+</div></section>
+
+<section id="venues"><div class="wrap">
+  <div class="sh"><div><h2>Event venues</h2><p>Every venue is on the same estate, from set-up to clean-up.</p></div><a class="more" href="#availability">Check dates →</a></div>
+  <div class="rail" id="venueRail"></div>
+  <p class="note">Rates in PHP. Electricity use beyond what's in the contract is billed separately.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="banner"><div class="txt"><span class="chip-tag gold" style="align-self:flex-start">New · Online booking</span><h3>Request your date online</h3>
+    <p>Choose your venue and date and send a free booking request. We'll confirm it within the day and email you a code. Then pay the reservation fee online within <span class="pdays">14</span> days (and at least 2 weeks before your event) to lock in your date: first to pay gets it.</p>
+    <div class="steps"><span><b>1</b>Search a date</span><span><b>2</b>Send a request</span><span><b>3</b>We approve, you pay</span></div>
+    <div><button class="btn btn-gold" data-plan style="margin-top:8px">Start planning</button></div></div>
+    <div class="img" id="bannerImg"></div></div>
+</div></section>
+
+<section id="availability"><div class="wrap">
+  <div class="sh"><div><h2>Availability calendar</h2><p>Straight from our booking sheet. Tap a date to see what's open.</p></div><span class="live" id="liveTag2">Live</span></div>
+  <div class="cal-wrap">
+    <div class="panel"><div class="cal-top"><button id="calPrev" aria-label="Previous month">‹</button><h3 id="calTitle"></h3><button id="calNext" aria-label="Next month">›</button></div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="legend"><span><i style="background:#D9EFE1"></i>All open</span><span><i style="background:#FFF1C9;box-shadow:inset 0 0 0 2px #E8C766"></i>Requested (still open)</span><span><i style="background:#FAD9A8"></i>Some venues taken</span><span><i style="background:#F3C5C0"></i>Fully booked</span></div></div>
+    <div class="panel day-panel" id="dayPanel"></div>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="sh"><div><h2>Event packages</h2><p>All-in bundles for weddings, debuts and celebrations.</p></div></div>
+  <div id="pkgBox"></div>
+</div></section>
+
+<section id="villas"><div class="wrap">
+  <div class="sh"><div><h2>The Farm at Josefina Villas</h2><p>Private villas for getting ready, the after-party or a weekend away.</p></div></div>
+  <div class="rail" id="villaRail"></div>
+</div></section>
+
+<section id="dinein"><div class="wrap">
+  <div class="banner" style="background:#4B5530 url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='88' viewBox='0 0 64 88'%3E%3Cg fill='none' stroke='%23E9DCC0' stroke-width='1.3' opacity='.22'%3E%3Cpath d='M32 6C51 24 51 58 32 82 13 58 13 24 32 6Z'/%3E%3Cpath d='M32 12V80M32 28l11-9M32 28l-11-9M32 43l13-11M32 43l-13-11M32 58l11-10M32 58l-11-10'/%3E%3C/g%3E%3C/svg%3E&quot;)"><div class="txt"><span class="chip-tag gold" style="align-self:flex-start">☕ Dine in · Open daily 9AM–10PM</span><h3 style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,4vw,40px)">Reserve a table at Café Josefina</h3><p>Coffee, comfort food and garden views by the lake. Book your table in a minute, indoor or outdoor. (Reservations are closed on holidays; walk-ins welcome.)</p>
+    <div class="row-btns" style="margin-top:6px"><a class="btn btn-gold" href="cafe.html">Reserve a table</a><a class="btn btn-line" href="https://canva.link/ai8rvutsb7pghny" target="_blank" rel="noopener">View menu ↗</a></div></div>
+    <div class="img" style="background-image:url(assets/cafe-deck.jpg)"></div></div>
+</div></section>
+
+<section id="ube"><div class="wrap">
+  <a href="ube.html" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:0;border-radius:24px;overflow:hidden;background:#3B1F45;color:#EFE6F4;text-decoration:none;box-shadow:0 14px 34px rgba(59,31,69,.25)" class="ube-card">
+    <div style="background:url(assets/ube/imang-aping.jpg) center 22%/cover;min-height:260px"></div>
+    <div style="padding:30px 30px 32px">
+      <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#C9B4DD;font-weight:700">Café Josefina</div>
+      <h2 style="color:#fff;margin:8px 0 6px">Imang Aping's Ube Collection</h2>
+      <p style="color:#D9CCE3;margin:0 0 16px">Before there was a café, there was her ube. Discover the grandmother behind our Ale Ube and the eight creations her recipe inspired, from champorado to sea salt latte.</p>
+      <span style="display:inline-block;background:#B08D57;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700">Read her story →</span>
+    </div>
+  </a>
+  <style>@media(max-width:700px){.ube-card{grid-template-columns:1fr!important}}</style>
+</div></section>
+
+<section id="catering"><div class="wrap">
+  <div class="sh"><div><h2>Café Josefina Catering</h2><p>Buffet sets for your event here at Kastelo Verde, or at your own venue.</p></div><button class="btn btn-brand btn-sm" data-cater>Book catering only</button></div>
+  <div class="rail" id="catRail"></div>
+  <p class="note" id="catNote"></p>
+</div></section>
+
+<section id="photoshoots"><div class="wrap">
+  <div class="sh"><div><h2>Photoshoot packages</h2><p>Pre-nup, debut and family shoots around the estate and Café Josefina.</p></div></div>
+  <div class="rail" id="shootRail"></div>
+</div></section>
+
+<section id="explore"><div class="wrap">
+  <div class="sh"><div><h2>Things to do on the estate</h2><p>Make a day of it for your guests.</p></div></div>
+  <div class="rail" id="actRail"></div>
+</div></section>
+
+<section id="heyfina"><div class="wrap">
+  <div class="banner" style="background:#3B2F2A"><div class="txt"><span class="chip-tag gold" style="align-self:flex-start" id="hfPerk"></span><h3 id="hfName"></h3><p id="hfText"></p>
+    <div class="row-btns" style="margin-top:6px"><a class="btn btn-gold" href="heyfina.html">Book an appointment</a><a class="btn btn-line" href="https://canva.link/2026july-heyfina-pricelist" target="_blank" rel="noopener">Price list ↗</a><a class="btn btn-line" id="hfIg" target="_blank" rel="noopener">Instagram ↗</a><a class="btn btn-line" id="hfPhone"></a></div></div>
+    <div class="img" id="hfImg"></div></div>
+  <div class="sh" style="margin-top:34px"><div><h2>Also inside the compound</h2><p>More from the Kastelo Verde family, a short walk from your event.</p></div></div>
+  <div class="cgrid" id="compound"></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="sh"><div><h2>Gallery &amp; past events</h2><p>Celebrations at Kastelo Verde.</p></div><a class="more" id="igMore" target="_blank" rel="noopener">More on Instagram ↗</a></div>
+  <div class="gal" id="gal"></div>
+  <div class="rail" id="eventRail" style="margin-top:16px"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="sh"><div><h2>Guest reviews</h2></div><div class="rating-box" id="ratingBox"></div></div>
+  <div class="rail" id="revRail"></div>
+  <div class="row-btns" style="margin-top:4px"><a class="btn btn-line btn-sm" id="gBtn" target="_blank" rel="noopener">Google reviews ↗</a><a class="btn btn-line btn-sm" id="fbBtn" target="_blank" rel="noopener">Facebook reviews ↗</a></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+  <div class="sh"><div><h2>Visit us</h2><p>Free site visits with our events team. About 45 minutes.</p></div></div>
+  <div class="visit">
+    <div class="panel">
+      <div class="contact-list">
+        <div><svg><use href="#i-pin"/></svg><div><small>Address</small><span id="cAddr"></span></div></div>
+        <div><svg><use href="#i-phone"/></svg><div><small>Call or text</small><a id="cPhone"></a></div></div>
+        <div><svg><use href="#i-heart"/></svg><div><small>Follow us</small><a id="cIg" target="_blank" rel="noopener">Instagram</a> · <a id="cFb" target="_blank" rel="noopener">Facebook</a></div></div>
+      </div>
+      <div class="row-btns"><button class="btn btn-brand" data-visit>Book a free site visit</button><a class="btn btn-line" id="dirBtn" target="_blank" rel="noopener">Directions</a></div>
+      <div class="faq" style="margin-top:18px">
+        <details><summary>How does a booking request work?</summary><p>Send a request with your venue and date. Our team reviews it (usually within the day) and emails you once it's approved, along with your booking code. You then have up to <span class="pdays">14</span> days (and no later than 2 weeks before your event) to pay the reservation fee online under <b>My booking</b>. A request doesn't lock the date: other clients may request the same date, and <b>whoever pays the reservation fee first gets it</b>. Once you pay, we send your contract to sign online.</p></details>
+        <details><summary>Can two events happen on the same day?</summary><p>Yes, in different venues or time slots. Our system checks every space automatically, so venues never overlap.</p></details>
+        <details><summary>Can I book the chapel and a reception hall together?</summary><p>Yes. Pick the Crystal Chapel or a garden ceremony in the planner, then your reception venue. We check both are free.</p></details>
+        <details><summary>How do payments work?</summary><p>A 30% non-refundable deposit secures your date. Full payment is due 2 weeks before the event. We accept bank transfer, card and cash on site. Events may be moved to a new available date up to twice.</p></details>
+        <details><summary>Can I bring outside suppliers?</summary><p>Yes, with corkage: catering ₱3,000, lights &amp; sounds ₱5,000, mobile bar ₱2,000, photobooth ₱1,000, carts or booths ₱1,000 each, trusses ₱3,000. Outside coffee bars and LED walls are not allowed. Suppliers post a refundable ₱5,000 security deposit and must fill out an ingress/egress form.</p></details>
+        <details><summary>How long can my event run?</summary><p>Venue rates cover 3–4 hours. Extensions: Emerald half hall ₱4,000/hr, full ₱8,000/hr; La Fina middle ₱4,000/hr, side ₱6,000/hr, side + middle ₱8,000/hr, full ₱12,000/hr; villas ₱1,000/hr. The LED wall is ₱22,000 for 4 hours, then ₱4,000/hr.</p></details>
+        <details><summary>What do I need for the Crystal Chapel?</summary><p>Coordinate first with the Mater Dolorosa Parish Church office (McArthur Highway, Brgy. Dolores, Capas) for requirements and fees before booking the chapel.</p></details>
+        <details><summary>Do you have catering?</summary><p>Yes, Café Josefina Catering is on-site: buffet sets from ₱495 per guest, minimum 50 guests (100 for off-site), plus a 5% service charge (10% off-site). Free food tasting for up to 3 people with 80+ guests; additional tasters are charged per head. Final guest count and menu are due 1 week before. Catering is paid 50% in cash.</p></details>
+      </div>
+    </div>
+    <div class="map"><iframe id="mapFrame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Kastelo Verde map"></iframe></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="#top" style="color:#fff"><svg viewBox="0 0 420 200"><use href="#mark"/></svg><b>Kastelo Verde</b></a><p style="margin-top:10px">Where luxury meets nature.<br><span id="fAddr"></span></p></div>
+    <div><h4>Venues</h4><a href="#venues">The Emerald Hall</a><a href="#venues">La Fina Grand Hall</a><a href="#venues">Emerald Gardens</a><a href="#venues">Crystal Chapel</a><a href="#venues">Café Josefina Hall</a></div>
+    <div><h4>Stay &amp; explore</h4><a href="#villas">Villas</a><a href="#photoshoots">Photoshoots</a><a href="#explore">Activities</a><a href="#gallery">Gallery</a></div>
+    <div><h4>Contact</h4><a id="fPhone"></a><a id="fIg" target="_blank" rel="noopener">Instagram</a><a id="fFb" target="_blank" rel="noopener">Facebook</a><a href="#" data-visit>Book a site visit</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Kastelo Verde Resort · Capas, Tarlac</div>
+</div></footer>
+
+<div class="sticky-cta"><button class="btn btn-gold" data-plan>Check dates</button><button class="btn btn-line" data-visit>Site visit</button></div>
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><button class="nv p" aria-label="Previous">‹</button><img alt=""><p></p><button class="nv n" aria-label="Next">›</button></div>
+
+<!-- PLANNER -->
+<div class="modal" id="planner" role="dialog" aria-modal="true" aria-label="Plan your event">
+  <div class="m-head"><span class="brand"><svg viewBox="0 0 420 200"><use href="#mark"/></svg><span>Kastelo Verde</span></span><button class="m-close" id="plClose" aria-label="Close">×</button></div>
+  <div class="m-progress"><i id="plBar"></i></div>
+  <div class="m-body" id="plBody"><div class="m-inner" id="plInner"></div></div>
+  <div class="m-foot"><button class="btn btn-line btn-sm" id="plBack">← Back</button><button class="btn btn-dark" id="plNext">Continue →</button></div>
+</div>
+
+<div id="rp" role="dialog" aria-modal="true"><div class="rpd" id="rpIn"></div></div>
+<!-- SITE VISIT -->
+<dialog id="catDlg"><div class="d-in" id="catIn"></div></dialog>
+<dialog id="visitDlg"><div class="d-in" id="visitIn"></div></dialog>
+<dialog id="mineDlg"><div class="d-in" id="mineIn"></div></dialog>
+<dialog id="soonDlg"><div class="d-in" id="soonIn"></div></dialog>
+
+
+
+<script>
+const K = window.KV, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const peso = n => "₱" + Math.round(n).toLocaleString("en-PH");
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MARK = '<svg viewBox="0 0 420 200"><use href="#mark"/></svg>';
+const pad = n => String(n).padStart(2, "0");
+const ymd = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+const todayYmd = () => { const t = new Date(Date.now() + 8 * 3600e3); return t.toISOString().slice(0, 10); };
+const nice = (s, o = {weekday:"long", month:"long", day:"numeric", year:"numeric"}) => { if (!s) return ""; const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("en-US", o); };
+const PDAYS = K.PENCIL_DAYS || 14; $$(".pdays").forEach(e => e.textContent = PDAYS);
+/* ---------- same space rules as the booking sheet ---------- */
+const NEED = {
+  "Emerald Hall — Full":[["EH_A"],["EH_B"]], "Emerald Hall — Half (Main Entrance)":[["EH_A"],["EH_B"]], "Emerald Hall — Half (LED Wall)":[["EH_A"],["EH_B"]],
+  "La Fina Grand Hall — Full":[["LF_L"],["LF_M"],["LF_R"]], "La Fina — Side + Middle Hall":[["LF_L","LF_R"],["LF_M"]], "La Fina — Side Hall":[["LF_L","LF_R"]], "La Fina — Middle Hall":[["LF_M"]],
+  "Emerald Gardens — Ceremony":[["GARDEN"]], "Emerald Gardens — Ceremony & Reception":[["GARDEN"]], "Crystal Chapel":[["CHAPEL"]], "Café Josefina Conference Hall":[["CAFE"]], "None (villa / photoshoot only)":[],
+  "Garden ceremony":[["GARDEN"]], "None":[], "Villa 1 (1BR)":[["VILLA1"]], "Villa 2 (2BR)":[["VILLA2"]], "Premium Villa 3 (3BR + pool)":[["VILLA3"]]
+};
+const SLOTS = {"Whole day":"DE", "Daytime (8AM–4PM)":"D", "Evening (5PM–12MN)":"E"};
+const SLOT_LABEL = {"Whole day":"Whole day (ingress to egress)", "Daytime (8AM–4PM)":"Daytime · 8AM–4PM", "Evening (5PM–12MN)":"Evening · 5PM–12MN"};
+let OCC = {}, LIVE = false;
+function fits(date, slot, items) {             // items = venue/ceremony/villa names
+  const day = OCC[date] || {}, used = [];
+  for (const it of items) for (const group of (NEED[it] || [])) {
+    const parts = /^VILLA/.test(group[0]) ? "N" : /^(EH|LF)_/.test(group[0]) ? "DE" : SLOTS[slot];   // Emerald Hall & La Fina sections: one event per day
+    const sp = group.find(s => used.indexOf(s) < 0 && ![...parts].some(p => (day[s] || "").indexOf(p) >= 0));
+    if (!sp) return false; used.push(sp);
+  }
+  return true;
+}
+function pencilled(date, slot, items) {   // free, but someone has pencil booked it (still open to book)
+  if (!fits(date, slot, items)) return false;
+  const day = OCC[date] || {}, saved = OCC[date], merged = {};
+  Object.keys(day).forEach(k => { const sp = k.replace(/^p:/, ""); merged[sp] = (merged[sp] || "") + day[k]; });
+  OCC[date] = merged; const ok = fits(date, slot, items); OCC[date] = saved; return !ok;
+}
+const MAIN = K.VENUES.flatMap(v => v.options.map(o => o.v));
+function dayLevel(date) {
+  const free = MAIN.filter(v => fits(date, "Whole day", [v])).length, any = MAIN.filter(v => fits(date, "Daytime (8AM–4PM)", [v]) || fits(date, "Evening (5PM–12MN)", [v])).length;
+  return free === MAIN.length ? (MAIN.some(v => pencilled(date, "Whole day", [v])) ? "pen" : "free") : any === 0 ? "full" : "some";
+}
+
+async function loadOcc() {
+  if (!K.API_URL) { LIVE = false; $("#liveTag").textContent = "Preview mode"; $("#liveTag2").textContent = "Preview"; return; }
+  try { const r = await fetch(K.API_URL, {cache:"no-store"}); const j = await r.json(); if (j.ok) { OCC = j.occ || {}; LIVE = true; if (typeof j.bookingOpen === "boolean" && j.bookingOpen === KV_CLOSED) setSoon(!j.bookingOpen); } } catch (e) {}
+}
+const img = (src, alt) => src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">` : `<div style="display:grid;place-items:center;height:100%;background:var(--brand)">${MARK}</div>`;
+const fromPrice = v => Math.min(...v.options.map(o => o.rate));
+const maxCap = v => Math.max(...v.options.map(o => o.cap));
+
+/* ---------- static sections ---------- */
+function renderStatic() {
+  if (K.PROMO) { $("#promoTxt").textContent = K.PROMO; $("#promo").style.display = "block"; }
+  $("#heroBg").style.backgroundImage = `url("${K.PHOTOS.hero || "assets/chapel-path.jpg"}")`;
+  $("#bannerImg").style.backgroundImage = `url("${K.PHOTOS.gardens || "assets/garden-wedding.jpg"}")`;
+  $("#venueRail").innerHTML = K.VENUES.map(v => `<article class="card"><div class="ph">${img(K.PHOTOS[v.key], v.name)}<span class="badge chip-tag" style="background:#fff">Up to ${maxCap(v)} guests</span></div>
+    <div class="cb"><h3>${esc(v.name)}</h3><div class="meta"><span>${esc(v.tag.split("·")[0])}</span><span>${v.options.length} option${v.options.length > 1 ? "s" : ""}</span></div>
+    <p style="font-size:13.5px;color:var(--muted)">${esc(v.blurb)}</p>
+    <div class="price"><div><small>From</small><b>${peso(fromPrice(v))}</b></div><button class="btn btn-brand btn-sm" data-plan-venue="${esc(v.options[0].v)}">Check dates</button></div></div></article>`).join("");
+  $("#villaRail").innerHTML = K.VILLAS.map(v => `<article class="card"><div class="ph">${img(v.photo, v.name)}${/pool/i.test(v.info) ? `<span class="badge chip-tag gold">Private pool</span>` : ""}</div>
+    <div class="cb"><h3>${esc(v.name)}</h3><div class="meta"><span>${esc(v.info)}</span></div>
+    <div class="price"><div><small>Per night</small><b>${peso(v.rate)}</b></div><button class="btn btn-brand btn-sm" data-plan-stay="${esc(v.v)}">Check dates</button></div></div></article>`).join("");
+  const shootPh = ["assets/villa-living.jpg", "assets/cafe-deck.jpg"];
+  $("#shootRail").innerHTML = K.PHOTOSHOOT.map((p, i) => `<article class="card"><div class="ph">${img(p.photo || shootPh[i % 2], p.name)}</div>
+    <div class="cb"><h3>${esc(p.name)}</h3><div class="meta"><span>${esc(p.info)}</span></div>
+    <div class="price"><div><small>Package</small><b>${peso(p.rate)}</b></div><button class="btn btn-brand btn-sm" data-plan-shoot>Inquire</button></div></div></article>`).join("");
+  $("#actRail").innerHTML = K.ACTIVITIES.map(a => `<article class="card"><div class="ph">${img(a.photo, a.name)}</div><div class="cb"><h3>${esc(a.name)}</h3><p style="font-size:13.5px;color:var(--muted)">${esc(a.text)}</p></div></article>`).join("");
+  const G = K.GALLERY || [];
+  $("#gal").innerHTML = G.slice(0, 5).map((g, i) => `<a href="#" data-lb="${i}">${img(g.src, g.label)}<span>${esc(g.label)}</span>${i === 4 && G.length > 5 ? `<div class="all">+${G.length - 5} photos</div>` : ""}</a>`).join("");
+  $("#eventRail").innerHTML = (K.EVENTS || []).map(e => `<article class="card"><div class="ph">${img(e.photo, e.title)}<span class="ev-tag">${esc(e.type)}</span></div><div class="cb"><h3>${esc(e.title)}</h3><div class="meta"><span>${esc(e.venue)}</span>${e.date ? `<span>${esc(e.date)}</span>` : ""}</div></div></article>`).join("");
+  if (!(K.EVENTS || []).length) $("#eventRail").style.display = "none";
+  const R = K.RATING || {};
+  $("#ratingBox").innerHTML = R.score ? `<b>${esc(R.score)}</b><div><strong>Excellent</strong><div style="font-size:13px;color:var(--muted)">${esc(R.count)} Google reviews</div></div>` : "";
+  $("#revRail").innerHTML = (K.REVIEWS || []).length ? K.REVIEWS.map(r => `<article class="card rev"><div class="top"><span class="av">${esc((r.name || "?")[0])}</span><div><b style="font-size:14px">${esc(r.name)}</b><div style="font-size:12px;color:var(--muted)">${esc(r.event || "")}${r.source ? " · " + esc(r.source) : ""}</div></div><span class="score">${(r.stars || 5)}/5</span></div><p>${esc(r.text)}</p></article>`).join("")
+    : `<div class="empty" style="grid-column:1/-1">See what our guests say on Google and Facebook.</div>`;
+  const PK = K.PACKAGES || [];
+  $("#pkgBox").innerHTML = PK.length ? `<div class="rail">${PK.map(p => `<article class="card"><div class="ph">${img(p.photo, p.name)}</div><div class="cb"><h3>${esc(p.name)}</h3><div class="meta"><span>${esc(p.info || "")}</span></div><div class="price"><div><small>From</small><b>${peso(p.price)}</b></div><button class="btn btn-brand btn-sm" data-plan>Inquire</button></div></div></article>`).join("")}</div>`
+    : `<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div><span class="chip-tag gold">To follow</span><h3 style="margin-top:8px">Wedding, debut and celebration packages are coming soon</h3><p style="color:var(--muted);font-size:14px;margin-top:4px">Venue, ceremony, catering, villa and add-ons in one price. For now, build your own and get an instant estimate.</p></div><button class="btn btn-brand" data-plan>Build my event</button></div>`;
+  const HF = K.HEYFINA;
+  if (HF) { $("#hfName").textContent = HF.name; $("#hfText").textContent = HF.text; $("#hfPerk").textContent = HF.perk; $("#hfIg").href = HF.instagram;
+    $("#hfPhone").href = "tel:" + HF.phone.replace(/\s/g, ""); $("#hfPhone").textContent = HF.phone; $("#hfImg").style.backgroundImage = `url("${HF.photo}")`; }
+  else $("#heyfina").style.display = "none";
+  const CP = K.COMPOUND || [];
+  $("#compound").innerHTML = CP.map(c => `<article class="card"><div class="ph">${img(c.photo, c.name)}</div><div class="cb"><span class="chip-tag" style="align-self:flex-start">${esc(c.tag)}</span><h3>${esc(c.name)}</h3><p style="color:var(--muted);font-size:14px;margin:4px 0 12px">${esc(c.text)}</p>
+    <div class="row-btns">${c.links.map((l, i) => { const same = l.self || /^(#|[\w-]+\.html)/.test(l.url); return `<a class="btn ${i ? "btn-line" : "btn-brand"} btn-sm" href="${esc(l.url)}"${same ? "" : ' target="_blank" rel="noopener"'}>${esc(l.label)}${same ? "" : " ↗"}</a>`; }).join("")}</div></div></article>`).join("");
+  if (!CP.length) $("#compound").previousElementSibling.style.display = "none";
+  const C = K.CONTACT;
+  $("#igMore").href = $("#cIg").href = $("#fIg").href = C.instagram; $("#fbBtn").href = $("#cFb").href = $("#fFb").href = C.facebook; $("#gBtn").href = C.google;
+  $("#cAddr").textContent = $("#fAddr").textContent = C.address;
+  [$("#cPhone"), $("#fPhone"), $("#topPhone")].forEach(a => { a.href = "tel:" + C.phone.replace(/\s/g, ""); (a.querySelector("span") || a).textContent = C.phone; });
+  $("#dirBtn").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(C.mapQuery);
+  $("#mapFrame").src = "https://www.google.com/maps?q=" + encodeURIComponent(C.mapQuery) + "&output=embed";
+  $("#yr").textContent = new Date().getFullYear();
+}
+
+/* ---------- lightbox ---------- */
+let lbi = 0; const LB = $("#lb");
+function showLb(i) { const G = K.GALLERY || []; lbi = (i + G.length) % G.length; LB.querySelector("img").src = G[lbi].src; LB.querySelector("p").textContent = G[lbi].label; LB.classList.add("open"); }
+LB.onclick = e => { if (e.target.closest(".n")) return showLb(lbi + 1); if (e.target.closest(".p")) return showLb(lbi - 1); if (e.target === LB || e.target.closest(".x")) LB.classList.remove("open"); };
+document.addEventListener("click", e => { const a = e.target.closest("[data-lb]"); if (a) { e.preventDefault(); showLb(+a.dataset.lb); } });
+
+/* ---------- search ---------- */
+const TYPES = {event: ["Wedding","Debut","Birthday","Christening","Corporate","Reunion / Party"], villa: ["Staycation","Getting ready (bridal)","Family weekend"], shoot: ["Pre-nup shoot","Debut shoot","Family shoot"], catering: ["Wedding","Debut","Birthday","Christening","Corporate","Reunion / Party","Other"]};
+let stab = "event", resFilter = "all";
+function setTab(t) { stab = t; $$("[data-stab]").forEach(b => b.classList.toggle("on", b.dataset.stab === t));
+  $("#sType").innerHTML = TYPES[t].map(x => `<option>${x}</option>`).join(""); $("#sGuestsF").querySelector("label").textContent = t === "event" || t === "catering" ? "Guests" : "People"; $("#sGuests").value = t === "event" || t === "catering" ? 150 : 4; $("#sGo").textContent = t === "catering" ? "Get catering quote" : "Search"; }
+$$("[data-stab]").forEach(b => b.onclick = () => setTab(b.dataset.stab));
+const D0 = new Date(Date.now() + 8 * 3600e3 + 30 * 864e5).toISOString().slice(0, 10);
+$("#sDate").min = todayYmd(); $("#sDate").value = D0;
+function searchItems() {
+  const g = +$("#sGuests").value || 0, date = $("#sDate").value, slot = $("#sSlot").value;
+  if (stab === "villa") return K.VILLAS.map(v => ({v:v.v, name:v.name, sub:"The Farm at Josefina Villas", photo:v.photo, cap: +(v.info.match(/(\d+) guests/) || [0, 8])[1], rate:v.rate, unit:"/ night", free: fits(date, "Whole day", [v.v]), perks:[v.info, "Pool access", "Steps from the event venues"], kind:"villa"}));
+  if (stab === "shoot") return K.PHOTOSHOOT.map((p, i) => ({name:p.name, sub:"Photoshoot", photo: i ? "assets/cafe-deck.jpg" : "assets/villa-living.jpg", cap: +(p.info.match(/(\d+)/) || [0, 4])[1], rate:p.rate, unit:"/ 6 hrs", free: i ? true : fits(date, slot, ["Villa 1 (1BR)"]), perks:[p.info, "Café Josefina, gardens & lake", "Golden-hour friendly"], kind:"shoot"}));
+  return K.VENUES.flatMap(x => x.options.map(o => ({v:o.v, name:x.name, sub:o.label, photo:K.PHOTOS[x.key], cap:o.cap, rate:o.rate, unit:"", free: fits(date, slot, [o.v]), perks:[`Up to ${o.cap} guests`, x.key === "emerald" ? "LED wall available" : x.key === "lafina" ? "Lights & sounds available" : x.key === "cafe" ? "TV, speaker & mic included" : x.key === "chapel" ? "Steps from every reception venue" : "Open-air, surrounded by greenery", "Set-up to clean-up on the estate"], kind:"venue"})));
+}
+function runSearch(scroll) {
+  const date = $("#sDate").value, g = +$("#sGuests").value || 0, slot = $("#sSlot").value;
+  if (!date) { $("#sDate").focus(); return; }
+  let L = searchItems().map(x => Object.assign(x, {fit: !x.cap || x.cap >= g, pen: x.free && x.v ? pencilled(date, stab === "villa" ? "Whole day" : slot, [x.v]) : false}));
+  if (resFilter === "open") L = L.filter(x => x.free); if (resFilter === "fit") L = L.filter(x => x.fit);
+  L.sort(resFilter === "price" ? (a, b) => a.rate - b.rate : (a, b) => (b.free && b.fit) - (a.free && a.fit) || (b.free - a.free) || a.rate - b.rate);
+  const open = L.filter(x => x.free).length;
+  $("#resTitle").textContent = `${open} of ${L.length} available · ${nice(date, {weekday:"short", month:"short", day:"numeric", year:"numeric"})}`;
+  $("#resSub").textContent = `${$("#sType").value} · ${g} ${stab === "event" ? "guests" : "people"} · ${stab === "villa" ? "overnight" : slot}${LIVE ? "" : " · preview (not yet connected to the booking sheet)"}`;
+  $("#resList").innerHTML = L.map((x, i) => `<article class="res ${x.free ? "" : "off"} fade-in" style="animation-delay:${i * 40}ms"><div class="ph">${img(x.photo, x.name)}</div>
+    <div class="mid"><div style="display:flex;gap:6px;flex-wrap:wrap">${x.free ? (x.pen ? `<span class="chip-tag gold">Requested · still open</span>` : `<span class="chip-tag ok">Available</span>`) : `<span class="chip-tag red">Booked on this date</span>`}${x.free && !x.fit ? `<span class="chip-tag gold">Too small for ${g}</span>` : x.free && x.cap && x.cap - g < 100 && x.cap >= g && stab === "event" ? `<span class="chip-tag">Great fit</span>` : ""}</div>
+      <h3>${esc(x.name)}</h3><div style="font-size:14px;font-weight:600">${esc(x.sub)}</div><ul>${x.perks.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>
+    <div class="side"><div><small>${x.unit ? "Rate" : "Venue rate"}</small><div class="amt">${peso(x.rate)}<span style="font-size:13px;color:var(--muted);font-weight:600"> ${x.unit}</span></div><small>Electricity beyond contract billed separately</small></div>
+      ${x.free ? `<button class="btn btn-gold btn-sm" data-book="${i}">${KV_CLOSED ? "Booking opens soon" : x.kind === "shoot" ? "Inquire" : x.pen ? "Request (also requested)" : "Request to book"}</button>` : `<button class="btn btn-line btn-sm" data-alt>See other dates</button>`}</div></article>`).join("") || `<div class="empty">Nothing matches these filters.</div>`;
+  $("#resList").onclick = e => {
+    const b = e.target.closest("[data-book]"); if (b) { const x = L[+b.dataset.book]; return startFromSearch(x); }
+    if (e.target.closest("[data-alt]")) { const [y, m] = date.split("-").map(Number); calM = new Date(y, m - 1, 1); calSel = date; renderCal(); location.hash = "#availability"; }
+  };
+  $("#results").classList.add("show"); if (scroll) $("#results").scrollIntoView({behavior:"smooth"});
+}
+function startFromSearch(x) {
+  const pre = {occasion: stab === "event" ? $("#sType").value : "Photoshoot / Staycation", guests: $("#sGuests").value, date: $("#sDate").value, slot: stab === "villa" ? "Whole day" : $("#sSlot").value};
+  if (x.kind === "venue") pre.venue = x.v;
+  if (x.kind === "villa") { pre.villa = x.v; pre.venue = "None (villa / photoshoot only)"; }
+  if (x.kind === "shoot") { pre.venue = "None (villa / photoshoot only)"; pre.notes = "Photoshoot: " + x.name; }
+  openPlanner(pre);
+  const L = steps(); const want = x.kind === "venue" ? (needsCeremony() && !/Gardens|Chapel/.test(x.v) ? "ceremony" : "addons") : x.kind === "villa" ? "summary" : "details";
+  si = Math.max(0, L.indexOf(want)); if (x.kind === "shoot") S.mode = "inquiry"; render();
+}
+$("#sGo").onclick = () => stab === "catering" ? openCater({date: $("#sDate").value, guests: $("#sGuests").value, eventType: $("#sType").value}) : runSearch(true);
+$("#resFilters").onclick = e => { const b = e.target.closest("[data-f]"); if (!b) return; resFilter = b.dataset.f; $$("#resFilters button").forEach(x => x.classList.toggle("on", x === b)); runSearch(false); };
+setTab("event");
+
+/* ---------- availability calendar ---------- */
+let calM = (() => { const t = todayYmd().split("-").map(Number); return new Date(t[0], t[1] - 1, 1); })(), calSel = null;
+function renderCal() {
+  const y = calM.getFullYear(), m = calM.getMonth(), first = new Date(y, m, 1).getDay(), days = new Date(y, m + 1, 0).getDate(), today = todayYmd();
+  $("#calTitle").textContent = calM.toLocaleDateString("en-US", {month:"long", year:"numeric"});
+  const t = today.split("-").map(Number); $("#calPrev").disabled = y === t[0] && m === t[1] - 1;
+  let h = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d => `<div class="dow">${d}</div>`).join("") + "<div></div>".repeat(first);
+  for (let d = 1; d <= days; d++) { const k = `${y}-${pad(m + 1)}-${pad(d)}`, past = k < today, lv = past ? "" : dayLevel(k);
+    const word = {free: "Open", pen: "Requested", some: "Partly", full: "Booked"}[lv] || "";
+    h += `<button class="day ${past ? "past" : lv} ${calSel === k ? "sel" : ""}" data-day="${k}" aria-label="${nice(k)}${word ? ", " + word : ""}"><b>${d}</b><i>${word}</i></button>`; }
+  $("#calGrid").innerHTML = h; renderDay();
+}
+function renderDay() {
+  const P = $("#dayPanel");
+  if (!calSel) { P.innerHTML = `<h4>Pick a date</h4><p class="sub">Tap any date to see which venues are still free. Each booking holds its space for the whole day.</p><p class="sub" style="margin-top:auto">${LIVE ? "Updated live from our booking sheet." : "Preview mode: connect the booking sheet to show real bookings."}</p>`; return; }
+  const rows = K.VENUES.map(v => { const st = v.options.map(o => ({w: fits(calSel, "Whole day", [o.v]), d: fits(calSel, "Daytime (8AM–4PM)", [o.v]), e: fits(calSel, "Evening (5PM–12MN)", [o.v])}));
+    const anyW = st.some(s => s.w), allW = st.every(s => s.w), anyP = st.some(s => s.d || s.e);
+    const pen = allW && v.options.some(o => pencilled(calSel, "Whole day", [o.v]));
+    const pill = pen ? `<span class="pill part">Requested · still open</span>` : allW ? `<span class="pill ok">Open</span>` : anyW ? `<span class="pill part">Partly open</span>` : anyP ? `<span class="pill part">${st.some(s => s.d) ? "Daytime open" : "Evening open"}</span>` : `<span class="pill no">Booked</span>`;
+    return `<div class="avail-row"><span>${esc(v.name)}</span>${pill}</div>`; }).join("");
+  const villas = K.VILLAS.filter(v => fits(calSel, "Whole day", [v.v])).length;
+  P.innerHTML = `<h4>${nice(calSel)}</h4><div>${rows}<div class="avail-row"><span>Villas</span><span class="pill ${villas ? "ok" : "no"}">${villas ? villas + " of 3 open" : "Booked"}</span></div></div>
+    <button class="btn btn-gold" style="margin-top:6px" data-plan-date="${calSel}">Request this date</button>`;
+}
+$("#calPrev").onclick = () => { calM = new Date(calM.getFullYear(), calM.getMonth() - 1, 1); renderCal(); };
+$("#calNext").onclick = () => { calM = new Date(calM.getFullYear(), calM.getMonth() + 1, 1); renderCal(); };
+$("#calGrid").addEventListener("click", e => { const b = e.target.closest("[data-day]"); if (b) { calSel = b.dataset.day; renderCal(); } });
+
+
+/* ---------- planner ---------- */
+const OCCASIONS = [["Wedding","Ceremony and reception"],["Debut","An unforgettable 18th"],["Birthday","Milestones and intimate parties"],["Christening","Baptism and celebration"],["Corporate","Conferences, launches, year-end parties"],["Reunion / Party","Family and friends"],["Photoshoot / Staycation","Villas and photoshoot packages"]];
+const STEPS = ["occasion","guests","date","ceremony","venue","addons","villa","summary","details","done"];
+let S, si = 0, sending = false;
+function resetPlan() { S = {occasion:"", guests:"", date:"", slot:"Whole day", ceremony:"None", venue:"", villa:"None", addons:{}, qty:{}, mode:"pencil", name:"", mobile:"", email:"", notes:"", result:null, rents:[], nq:{}, oth:""}; }
+resetPlan();
+const needsCeremony = () => /Wedding|Christening/.test(S.occasion);
+const steps = () => STEPS.filter(s => s !== "ceremony" || needsCeremony());
+const venueOpt = v => K.VENUES.flatMap(x => x.options.map(o => Object.assign({group:x.key, gname:x.name}, o))).find(o => o.v === v);
+const g = () => Number(S.guests) || 0;
+function addonQty(a) { if (S.qty[a.k] !== undefined) return S.qty[a.k]; return a.qty === "guests" ? g() : a.qty === "tables" ? Math.ceil(g() / 10) : 1; }
+/* ---------- add-ons: same catering / coffee bar / grazing / mobile bar / rentals as the admin booking form ---------- */
+const X_SVG = '<svg class="eic solo" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+function splitTop(s) {
+  const out = []; let d = 0, cur = "";
+  for (const ch of String(s || "")) {
+    if (ch === "(") d++; else if (ch === ")") d = Math.max(0, d - 1);
+    if (ch === "," && d === 0) { if (cur.trim()) out.push(cur.trim()); cur = ""; } else cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+
+const RD = {
+R: ["Catering","Coffee Bar","Grazing Table","Craft Central"],
+P: ["Catering","Coffee Bar","Grazing Table","Craft Central"],
+DR: ["Iced Tea","Soft Drinks"],
+C: [
+{name:"Ising Set",price:495,starters:[],mains:["Beef Broccoli","Chicken Roulade","Stir Fried Mongolian Pork","Fish Fillet in Sweet and Sour Sauce"],desserts:["Buko Pandan","Fruit Salad"]},
+{name:"Miring Set",price:495,starters:[],mains:["Vegetable au Gratin","Japanese Chicken Teriyaki","Fish Fillet w/ Pesto Sauce","Sweet and Sour Pork"],desserts:["Buko Pandan","Fruit Salad"]},
+{name:"Alfredo Set",price:595,starters:["Cream of Mushroom Soup"],mains:["Beef Kaldereta ala Josefina","Lemon-Pepper Demi-Glace Chicken","Baked Fish Fillet in Creamy Vegetable Medley","Garden Florets with Toasted Cashews"],desserts:["Buko Pandan","Fruit Salad"]},
+{name:"Anghel Set",price:595,starters:["Josefina Seafood Chowder"],mains:["Beef with Mushroom Sauce","Southern Cajun Chicken","Creamy Spinach-Stuffed Baked Fish Fillet","Vegetable Ham Medley"],desserts:["Buko Pandan","Fruit Salad"]},
+{name:"Lolita Set",price:795,starters:["Spinach Velouté","Caesar Salad"],mains:["Fire-Grilled Angus Belly","Rosemary-Infused Chicken","Oven-Baked Salmon w/ Honey Garlic Sauce","Baby Back Ribs with Bourbon Sauce","Vegetable Trio Mélange"],desserts:["Lychee Coco Delight","Fruit Salad"]},
+{name:"Josefina Set",price:795,starters:["Josefina Broccoli Chowder","Signature Chef's Salad"],mains:["Tender Beef Ribs with Signature Barbecue Sauce","Mixed Seafood Sambal","Demi-Glace Chicken w/ Mushroom","Lechon Macau w/ Homemade Josefina Sauce","Josefina's Wok-Seared Shiitake and Florets"],desserts:["Lychee Coco Delight","Fruit Salad"]}],
+PR: [[0,1],[2,3],[4,5]],
+CF: [{name:"Intimate Package",pax:50,price:11888},{name:"Gathering Package",pax:100,price:16888},{name:"Celebration Package",pax:200,price:25888}],
+CM: [{title:"Hot Drinks",items:["Americano","Cappuccino","Cafe Latte","Spanish Latte","Cafe Mocha"]},{title:"Cold Drinks",items:["Iced Americano","Iced Latte","Iced Spanish Latte","Iced Mocha"]},{title:"Non Coffee",items:["Hot Lim Chocolate","Iced Lim Chocolate","Iced Pink Drink"]}],
+GX: [50,70,100,150],
+GZ: [{name:"Package A",prices:[9888,13888,15888,22888],items:["Siomai","Fish Ball","Kikiam","Kwek-Kwek","Italian Cheese Sticks","Hotdog","Squid Ball","Assorted Fruits","Gulaman Juice"]},
+{name:"Package B",prices:[10888,13888,19888,28888],items:["Italian Cheese Sticks","Big Boss Nachos","Puto Cheese","Mini Burger","Assorted Kakanin","Assorted Fruits","Assorted Biscuits","Gulaman Juice"]}],
+CR: [{name:"Noir",guests:50,std:13988,prem:16188,blurb:"Designed for intimate gatherings and private celebrations: engagement parties, bridal showers, birthdays and exclusive events."},
+{name:"Velour",guests:100,std:22788,prem:27188,blurb:"Elegant bar service, handcrafted cocktails and exceptional hospitality for medium-sized celebrations."},
+{name:"Élan",guests:150,std:33088,prem:39788,blurb:"A seamless mobile bar experience with an expanded beverage selection for larger celebrations."},
+{name:"Opulence",guests:200,std:41988,prem:50788,blurb:"Tailored for weddings, corporate events and milestone occasions where premium service takes center stage."},
+{name:"Prestige",guests:350,std:85488,prem:null,blurb:"Elevated service, signature cocktails and a highly coordinated team for large-scale celebrations."},
+{name:"Grandeur",guests:600,std:140688,prem:null,blurb:"The pinnacle of The Craft Central experience, with luxury bar service for grand celebrations."}],
+CB: [{"id":"Shot Bar","tag":"Shots only","inc":["2 shots per guest","Lemon Drop & Kamikaze","Great for after-parties or beside beer and wine"],"prices":{"50":8188,"100":11288,"150":15888,"200":18988,"250":23588,"300":26688,"350":29788,"400":32888,"450":35888,"500":38988,"550":42088,"600":45188}},{"id":"Happy Hour","tag":"Cocktail + shot","inc":["1 cocktail + 1 shot per guest","Daiquiri, Piña Colada, Earl Grey Gin Sour","Lemon Drop & Kamikaze shots"],"prices":{"50":9588,"100":13988,"150":19988,"200":24488,"250":30488,"300":34888,"350":39388,"400":43788,"450":48288,"500":52688,"550":57188,"600":61588}},{"id":"Classic Pour","tag":"Timeless classics","inc":["1 classic cocktail + 1 shot per guest","Pick 3 Timeless Classics","Lemon Drop & Kamikaze shots"],"prices":{"50":11288,"100":17388,"150":25088,"200":31288,"250":38888,"300":45088,"350":51188,"400":57388,"450":63488,"500":69688,"550":75788,"600":81888}}],
+CA: ["Beer barrel","Wine & champagne","Mocktail bar","Welcome drinks","Cocktail smoke demo","After-party service"],
+CAD: {"Beer barrel":"Local or imported, 6L barrels","Wine & champagne":"Cellar selections on request","Mocktail bar":"For non-drinking guests","Welcome drinks":"Greet guests on arrival","Cocktail smoke demo":"A show at the bar","After-party service":"Keep the bar going late"}
+};
+/* catering set prices follow config.js (K.CATERING) so the admin and the website always match */
+((K && K.CATERING && K.CATERING.sets) || []).forEach(x => { const c = RD.C.find(y => y.name === x.k + " Set"); if (c && x.price) c.price = x.price; });
+const P$ = n => "₱" + Number(n).toLocaleString("en-PH");
+/* Craft Central: signature packages (Standard / Premium) and budget packages priced by guest count (rounded up to the next 50, max 600) */
+const crP = (k, t) => t === "Premium" && k.prem ? k.prem : k.std;
+const crTier = g => Math.max(50, Math.ceil((+g || 0) / 50) * 50);
+const crBud = (b, g) => g > 0 && g <= 600 ? b.prices[crTier(g)] || null : null;
+const crDet = (k, t) => `<div>${esc(k.blurb)}</div><div><b>Includes:</b> Professional bartenders, full bar setup and premium ingredients</div><div><b>Cocktails:</b> ${t === "Premium" ? "House Reserve, Timeless Classics and Premium+ cocktails" : "House Reserve and Timeless Classics cocktails"}</div>`;
+const crBDet = b => b.inc.map(x => `<div>${esc(x)}</div>`).join("") + "<div>Professional bartenders and bar setup</div>";
+const crInfo = name => { const t = TCC && (TCC.packages || []).find(x => x.id === name); if (t) return {name, max: t.max, std: t.std, prem: t.prem, promoStd: t.promoStd, promoPrem: t.promoPrem};
+  const k = RD.CR.find(x => x.name === name); return k ? {name, max: k.guests, std: k.std, prem: k.prem} : null; };
+const crAuto = () => { const n = defPax(); if (!(n > 0)) return null; const l = TCC && TCC.packages ? TCC.packages.map(x => crInfo(x.id)) : RD.CR.map(k => crInfo(k.name)); return l.find(x => x && x.max >= n) || null; };
+const crPrice = (p, t) => t === "Premium" && p.prem ? (p.promoPrem || p.prem) : (p.promoStd || p.std);
+const crWas = (p, t) => { const r = t === "Premium" && p.prem ? p.prem : p.std; return r > crPrice(p, t) ? r : 0; };
+const crTaken = () => { const d = S.date; return !!(TCC && d && (TCC.booked || []).indexOf(d) >= 0); };
+const crEntry = (cr, ct, cb, ad) => { const a = ad.length ? "; Add-ons: " + ad.join(", ") : "";
+  if (cb >= 0) { const b = RD.CB[cb], g = defPax(); return "Craft Central (" + b.id + " (up to " + crTier(g) + " guests, " + P$(crBud(b, g)) + a + "))"; }
+  const p = crInfo(RD.CR[cr].name), t = ct === "Premium" && p.prem ? "Premium" : "Standard";
+  return "Craft Central (" + p.name + " " + t + " (up to " + p.max + " guests, " + P$(crPrice(p, t)) + a + "))"; };
+/* guests or date changed: re-pick the package like the website does */
+function crSync() { const i = rIdx("Craft Central"); if (i < 0 || S.rents[i] === "Craft Central") return; const p = rpParse("Craft Central", S.rents[i]);
+  if (p.cr >= 0) { const au = crAuto(); if (!au) S.rents.splice(i, 1); else S.rents[i] = crEntry(RD.CR.findIndex(x => x.name === au.name), p.ct, -1, p.ad); }
+  else if (p.cb >= 0) { if (!crBud(RD.CB[p.cb], defPax())) S.rents.splice(i, 1); else S.rents[i] = crEntry(-1, "", p.cb, p.ad); } }
+/* Food tasting: free with 80+ guests, otherwise tasters x per-pax price of the chosen catering set */
+const TASTE_FREE_AT = 80, TASTE_PAX = 3; // 80+ pax: first 3 tasters free, extra tasters paid. Under 80: all tasters paid, default 3
+const taste80 = () => { const i = rIdx("Catering"), p = i >= 0 && S.rents[i] !== "Catering" ? rpParse("Catering", S.rents[i]) : null; return p && p.c.id ? p.c.pax : 0; };
+const tasteFree = () => taste80() >= TASTE_FREE_AT;
+const tastePrice = () => { const i = rIdx("Catering"), p = i >= 0 && S.rents[i] !== "Catering" ? rpParse("Catering", S.rents[i]) : null; return p && p.c.id ? cInfo(p.c.id).price : 0; };
+const tasteEntry = n => { if (!tasteFree()) return "Food tasting (" + n + " × " + P$(tastePrice()) + ")"; const x = n - TASTE_PAX; return x > 0 ? "Food tasting (" + n + " pax: " + TASTE_PAX + " free, " + x + " × " + P$(tastePrice()) + ")" : "Food tasting (" + n + " pax, free)"; };
+const tasteN = () => { const i = rIdx("Food tasting"); if (i >= 0) { const m = /\((\d+)/.exec(S.rents[i]); if (m) return +m[1]; } return S.nq.__tst != null ? S.nq.__tst : TASTE_PAX; };
+function tasteSync() { const i = rIdx("Food tasting"); if (i < 0) return;
+  if (!tastePrice()) { S.rents.splice(i, 1); return; }
+  if (/free/.test(S.rents[i]) && !tasteFree()) { S.rents.splice(i, 1); return; }
+  S.rents[i] = tasteEntry(tasteN()); }
+function tasteAuto() { if (tasteFree() && rIdx("Food tasting") < 0) S.rents.push(tasteEntry(S.nq.__tst != null ? S.nq.__tst : TASTE_PAX)); }
+const rIdx = n => S.rents.findIndex(x => x === n || x.startsWith(n + " ("));
+const rentList = () => S.rents.concat(S.oth.trim() ? splitTop(S.oth) : []);
+function cInfo(id) { const n = +id.slice(1); if (id[0] === "c") { const a = RD.C[RD.PR[n][0]], b = RD.C[RD.PR[n][1]]; return {combo: 1, a, b, price: a.price, label: "Customize: " + a.name + " + " + b.name}; } const a = RD.C[n]; return {combo: 0, a, b: null, price: a.price, label: a.name}; }
+function cInit(id, pax) { pax = pax || 0; if (!id) return {id: "", dessert: "", drink: "", starters: [], mains: [], pax}; const {a} = cInfo(id); return id[0] === "c" ? {id, dessert: "", drink: "", starters: a.starters.map(() => ""), mains: a.mains.map(() => ""), pax} : {id, dessert: "", drink: "", starters: [...a.starters], mains: [...a.mains], pax}; }
+const defPax = () => g();
+function cIssue(p) { if (!p.id) return "Choose which sets to combine."; const {combo, a} = cInfo(p.id);
+  if (!(p.pax > 0)) return "Enter the number of pax for the catering.";
+  if (combo && p.starters.some(x => !x)) return "Choose " + (a.starters.length > 1 ? "all " + a.starters.length + " starters" : "a starter") + " for the customized menu.";
+  if (combo && p.mains.some(x => !x)) return "Choose all " + a.mains.length + " main dishes for the customized menu.";
+  if (combo && !p.dessert) return "Choose a dessert."; if (combo && !p.drink) return "Choose a drink."; return ""; }
+function cText(p) { const i = cInfo(p.id), b = [];
+  if (i.combo) { if (p.starters.length) b.push("Starters: " + p.starters.filter(Boolean).join(", ")); b.push("Mains: Steamed Rice, " + p.mains.filter(Boolean).join(", ")); }
+  b.push("Dessert: " + (i.combo ? p.dessert : i.a.desserts.join(", ")), "Drink: " + (i.combo ? p.drink : RD.DR.join(", ")));
+  return i.label + " (₱" + i.price + "/pax" + (p.pax > 0 ? " × " + p.pax + " pax" : "") + ") - " + b.join("; "); }
+const rpS = {};
+const rpRad = (k, v, on, t, i, dis, cell) => `<label class="ro${cell ? " cc" + (on ? " on" : "") : ""}"><input type="radio" name="${k}${i == null ? "" : i}" data-k="${k}" data-v="${esc(v)}" ${i == null ? "" : `data-i="${i}"`} ${on ? "checked" : ""} ${dis ? "disabled" : ""}><span>${t}</span></label>`;
+function rpDraw() {
+  const s = rpS, n = s.n, R = rpRad, sc = ($("#rp .rpb") || {}).scrollTop || 0, G = (a, c2) => `<div class="cg${c2 === 2 ? " c1" : c2 ? " c2" : ""}">${a.join("")}</div>`, F = t => `<span class="fl2">${t}</span>`;
+  const btn = (act, t, dis) => `<button type="button" class="tb" data-act="${act}" ${dis ? "disabled" : ""}>${t}</button>`, kv = (t, v) => `<span class="k">${t}:</span> ${v}`;
+  const detail = (head, act, lines) => `<div class="cdt"><div class="cdh"><b>${head}</b>${btn(act, "Change package")}</div>${lines.map(l => `<p>${l}</p>`).join("")}</div>`;
+  let title = n, b = "";
+  if (n === "Catering") {
+    const p = s.c, f = p.id ? cInfo(p.id) : null, cu = !!(f && f.combo), single = !!f && !cu;
+    const paxIn = F("No. of pax:") + `<input type="number" min="1" inputmode="numeric" data-k="cpax" value="${p.pax || ""}" placeholder="e.g. 80" style="height:44px;width:140px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit">`;
+    if (s.cust) {
+      title = "Customize menu";
+      b = paxIn + F("Sets to combine") + G(RD.PR.map(([x, y], i) => R("cs", "c" + i, p.id === "c" + i, `${esc(RD.C[x].name.replace(" Set", ""))} + ${esc(RD.C[y].name.replace(" Set", ""))} <small>${P$(RD.C[x].price)}/pax</small>`, null, 0, 1)), 2);
+      if (cu) { const row = (k, t, key) => f.a[key].length ? F(t) + G(f.a[key].flatMap((l, i) => [l, f.b[key][i]].map(it => R(k, it, p[key][i] === it, esc(it), i, 0, 1))), 1) : "";
+        b += row("st", "Starters", "starters") + row("mn", "Main dishes (Steamed Rice included)", "mains")
+          + F("Dessert") + G([...new Set([...f.a.desserts, ...f.b.desserts])].map(d => R("ds", d, p.dessert === d, esc(d), null, 0, 1)), 1)
+          + F("Drinks") + G(RD.DR.map(d => R("dr", d, p.drink === d, esc(d), null, 0, 1)), 1); }
+    } }
+  else if (n === "Coffee Bar") { const k = s.cf >= 0 ? RD.CF[s.cf] : null;
+    b = k ? detail(`${esc(k.name)} · ${k.pax} pax · ${P$(k.price)}`, "cfx", RD.CM.map(g => kv(esc(g.title), esc(g.items.join(", "))))) : F("Coffee Bar package:") + G(RD.CF.map((x, i) => R("cf", i, 0, `${esc(x.name)} <small>${x.pax} pax · ${P$(x.price)}</small>`))); }
+  else if (n === "Grazing Table") { const k = s.g.pkg >= 0 ? RD.GZ[s.g.pkg] : null;
+    b = k ? F("No. of pax:") + G(RD.GX.map((x, i) => R("gt", i, s.g.tier === i, `${x} pax <small>${P$(k.prices[i])}</small>`))) + detail(esc(k.name) + (s.g.tier >= 0 ? ` · ${RD.GX[s.g.tier]} pax · ${P$(k.prices[s.g.tier])}` : ""), "gx", [kv("Includes", esc(k.items.join(", ")))])
+      : F("Grazing Table package:") + G(RD.GZ.map((x, i) => R("gp", i, 0, esc(x.name)))); }
+  $("#rpIn").className = "sgw rpd";
+  $("#rpIn").innerHTML = `<div class="rph"><h2>${esc(title)}</h2><button type="button" class="rpx" data-act="x" aria-label="Close">${X_SVG}</button></div><div class="rpb">${b}<p id="rpErr"></p></div><div class="rpf"><button type="button" class="rpdone" data-act="ok">Done</button></div>`;
+  $("#rp .rpb").scrollTop = sc;
+}
+/* Reads a saved rental ("Coffee Bar (Intimate Package (50 pax, ₱11,888))") back into the picker, same as parseAddons in the calendar. Anything it can't match opens blank. */
+function rpParse(n, v) {
+  const out = {c: cInit("", defPax()), cf: -1, g: {pkg: -1, tier: -1}, cr: -1, ct: "Standard", cb: -1, ad: []};
+  if (!v || !v.startsWith(n + " (") || !v.endsWith(")")) return out;
+  const s = v.slice(n.length + 2, -1);
+  if (n === "Catering") {
+    const ids = [...RD.C.map((_, i) => "s" + i), ...RD.PR.map((_, i) => "c" + i)], id = ids.find(x => s.startsWith(cInfo(x).label + " ("));
+    if (!id) return out;
+    const info = cInfo(id), px = (/× (\d+) pax\) - /.exec(s) || [0, 0])[1]; if (!info.combo) { out.c = cInit(id, +px); return out; }
+    const bits = s.split(" - ").slice(1).join(" - ").split("; "), list = x => x.split(", ").map(y => y.trim()).filter(Boolean);
+    const st = bits.find(b => b.startsWith("Starters: ")), mn = bits.find(b => b.startsWith("Mains: Steamed Rice"));
+    const starters = st ? list(st.slice(10)) : [], mains = mn ? list(mn.slice("Mains: Steamed Rice".length).replace(/^,\s*/, "")) : [];
+    if (starters.length !== info.a.starters.length || mains.length !== info.a.mains.length) return out;
+    out.c = {id, dessert: (bits.find(b => b.startsWith("Dessert: ")) || "").slice(9), drink: (bits.find(b => b.startsWith("Drink: ")) || "").slice(7), starters, mains, pax: +px};
+  } else if (n === "Coffee Bar") { out.cf = RD.CF.findIndex(x => s.startsWith(x.name + " ("));
+  } else if (n === "Grazing Table") { const i = RD.GZ.findIndex(x => s.startsWith(x.name + " ("));
+    if (i >= 0) out.g = {pkg: i, tier: RD.GX.findIndex(x => s.startsWith(RD.GZ[i].name + " (" + x + " pax,"))};
+  } else { const m = /; Add-ons: (.*)\)$/.exec(s), ad = m ? m[1].split(", ") : [], bi = RD.CB.findIndex(x => s.startsWith(x.id + " (")),
+      ci = RD.CR.findIndex(x => s.startsWith(x.name + " (") || s.startsWith(x.name + " Standard (") || s.startsWith(x.name + " Premium ("));
+    if (bi >= 0) { out.cb = bi; out.ad = ad; } else if (ci >= 0) { out.cr = ci; out.ct = s.startsWith(RD.CR[ci].name + " Premium (") ? "Premium" : "Standard"; out.ad = ad; } }
+  return out;
+}
+function openRP(n) { const i = rIdx(n); Object.assign(rpS, {n, cust: true}, rpParse(n, i >= 0 ? S.rents[i] : "")); rpDraw(); $("#rp").classList.add("open"); }
+function rpDone() {
+  const s = rpS, n = s.n; let t = "", m = "";
+  if (n === "Catering") { m = cIssue(s.c); if (!m) t = "Catering (" + cText(s.c) + ")"; }
+  else if (n === "Coffee Bar") { if (s.cf < 0) m = "Choose a Coffee Bar package."; else { const k = RD.CF[s.cf]; t = "Coffee Bar (" + k.name + " (" + k.pax + " pax, " + P$(k.price) + "))"; } }
+  else if (n === "Grazing Table") { if (s.g.pkg < 0) m = "Choose a Grazing Table package."; else if (s.g.tier < 0) m = "Choose the number of pax for the Grazing Table."; else { const k = RD.GZ[s.g.pkg]; t = "Grazing Table (" + k.name + " (" + RD.GX[s.g.tier] + " pax, " + P$(k.prices[s.g.tier]) + "): " + k.items.join(", ") + ")"; } }
+  if (m) { $("#rpErr").textContent = m; return; }
+  const i = rIdx(n); if (i >= 0) S.rents[i] = t; $("#rp").classList.remove("open"); rentRefresh();
+}
+$("#rp").addEventListener("change", e => { const t = e.target, k = t.dataset.k; if (!k) return; const v = t.dataset.v, i = +t.dataset.i, s = rpS;
+  if (k === "cpax") s.c.pax = Math.max(0, Math.floor(+v) || 0); else if (k === "cs") s.c = cInit(v, s.c.pax); else if (k === "st") s.c.starters[i] = v; else if (k === "mn") s.c.mains[i] = v; else if (k === "ds") s.c.dessert = v; else if (k === "dr") s.c.drink = v;
+  else if (k === "cf") s.cf = +v; else if (k === "gp") s.g = {pkg: +v, tier: s.g.tier}; else if (k === "gt") s.g.tier = +v;
+  rpDraw(); });
+$("#rp").addEventListener("click", e => { const a = e.target.closest("[data-act]"), s = rpS;
+  if (a) { const t = a.dataset.act;
+    if (t === "ok") rpDone(); else if (t === "x") rpClose();
+    else if (t === "cust") { s.cust = true; rpDraw(); } else if (t === "clr") { s.c = cInit(""); rpDraw(); }
+    else if (t === "cfx") { s.cf = -1; rpDraw(); } else if (t === "gx") { s.g = {pkg: -1, tier: -1}; rpDraw(); }
+    return; }
+  if (e.target.id === "rp") rpClose(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#rp").classList.contains("open")) { e.stopImmediatePropagation(); $('#rp [data-act="x"]').click(); } }, true);
+$("#plInner").addEventListener("change", e => {
+  const T = e.target, dropP = n => { S.rents = S.rents.filter(x => !(x === n || x.startsWith(n + " ("))); };
+  if (T.dataset.crc !== undefined || T.dataset.crb !== undefined || T.dataset.cra !== undefined) {
+    const i = rIdx("Craft Central"), p = i >= 0 && S.rents[i] !== "Craft Central" ? rpParse("Craft Central", S.rents[i]) : null, ad = p ? p.ad.slice() : [];
+    if (T.dataset.cra !== undefined) { if (p && (p.cr >= 0 || p.cb >= 0)) { const a = T.dataset.cra; S.rents[i] = crEntry(p.cr, p.ct, p.cb, T.checked ? [...ad.filter(x => x !== a), a] : ad.filter(x => x !== a)); } rentRefresh(); return; }
+    dropP("Craft Central");
+    if (T.checked) { if (T.dataset.crb !== undefined) S.rents.push(crEntry(-1, "", +T.dataset.crb, ad)); else { const [j, t] = T.dataset.crc.split("|"); S.rents.push(crEntry(+j, t, -1, ad)); } }
+    rentRefresh(); return; }
+  if (T.dataset.cpax !== undefined) { const i = rIdx("Catering"), px = Math.max(0, Math.floor(+T.value) || 0), p = i >= 0 && S.rents[i] !== "Catering" ? rpParse("Catering", S.rents[i]) : null; if (p && p.c.id) { p.c.pax = px; S.rents[i] = "Catering (" + cText(p.c) + ")"; } else S.nq.__cat = px; rentRefresh(); return; }
+  if (T.dataset.cset !== undefined) { dropP("Catering"); if (T.checked) S.rents.push("Catering (" + cText(cInit(T.dataset.cset, S.nq.__cat != null ? S.nq.__cat : defPax())) + ")"); rentRefresh(); return; }
+  if (T.dataset.cof !== undefined) { dropP("Coffee Bar"); if (T.checked) { const k = RD.CF[+T.dataset.cof]; S.rents.push("Coffee Bar (" + k.name + " (" + k.pax + " pax, " + P$(k.price) + "))"); } rentRefresh(); return; }
+  const gEntry = (j, t) => { const k = RD.GZ[j]; return "Grazing Table (" + k.name + " (" + RD.GX[t] + " pax, " + P$(k.prices[t]) + "): " + k.items.join(", ") + ")"; };
+  if (T.dataset.gzc !== undefined) { const j = +T.dataset.gzc, t = S.nq["__gz" + j] != null ? S.nq["__gz" + j] : (() => { const g = defPax(), x = RD.GX.findIndex(y => y >= g); return x < 0 ? RD.GX.length - 1 : x; })(); dropP("Grazing Table"); if (T.checked) S.rents.push(gEntry(j, t)); rentRefresh(); return; }
+  if (T.dataset.gzt !== undefined) { const j = +T.dataset.gzt, t = +T.value, i = rIdx("Grazing Table"), p = i >= 0 && S.rents[i] !== "Grazing Table" ? rpParse("Grazing Table", S.rents[i]) : null; S.nq["__gz" + j] = t; if (p && p.g.pkg === j) S.rents[i] = gEntry(j, t); rentRefresh(); return; }
+  const n = e.target.dataset.rt; if (!n) return; const i = rIdx(n), a = addonByName(n);
+  if (e.target.checked) { if (i < 0) S.rents.push(a ? addonEntry(a, S.nq[n] != null ? S.nq[n] : addonDef(a)) : n); rentRefresh(); } else { if (i >= 0) S.rents.splice(i, 1); rentRefresh(); } });
+$("#plInner").addEventListener("input", e => { const n = e.target.dataset.rq; if (!n) return; const a = addonByName(n), q = Math.floor(+e.target.value); if (!a || !(q >= 1)) return; S.nq[n] = q; const i = rIdx(n); if (i >= 0) S.rents[i] = addonEntry(a, q); });
+$("#plInner").addEventListener("click", e => { const c = e.target.closest("[data-crt]"); if (c) { const i = rIdx("Craft Central"), p = i >= 0 && S.rents[i] !== "Craft Central" ? rpParse("Craft Central", S.rents[i]) : null, ad = p ? p.ad.slice() : [], t = c.dataset.crt;
+    S.rents = S.rents.filter(x => !(x === "Craft Central" || x.startsWith("Craft Central ("))); const au = t ? crAuto() : null; if (au) S.rents.push(crEntry(RD.CR.findIndex(x => x.name === au.name), t, -1, ad)); rentRefresh(); return; }
+   const b = e.target.closest("[data-rch]"); if (b) { openRP(b.dataset.rch); return; }
+  if (e.target.closest("[data-rcust]")) { if (rIdx("Catering") < 0) S.rents.push("Catering"); openRP("Catering"); rpS.cust = true; rpDraw(); } });
+function rpClose() { $("#rp").classList.remove("open"); if (S.rents.includes("Catering")) { S.rents = S.rents.filter(x => x !== "Catering"); rentRefresh(); } }
+$("#plInner").addEventListener("toggle", e => { const k = e.target.dataset && e.target.dataset.crg; if (k) S.nq["__crg" + k] = e.target.open; }, true);
+function rpSum(n, v) { const p = rpParse(n, v), r = RD;
+  if (n === "Catering") return p.c.id ? cInfo(p.c.id).label + " · " + P$(cInfo(p.c.id).price) + "/pax" + (p.c.pax > 0 ? " × " + p.c.pax + " pax" : "") : "";
+  if (n === "Coffee Bar") return p.cf >= 0 ? r.CF[p.cf].name + " · " + r.CF[p.cf].pax + " pax · " + P$(r.CF[p.cf].price) : "";
+  if (n === "Grazing Table") return p.g.pkg >= 0 ? r.GZ[p.g.pkg].name + (p.g.tier >= 0 ? " · " + r.GX[p.g.tier] + " pax · " + P$(r.GZ[p.g.pkg].prices[p.g.tier]) : " · choose pax") : "";
+  const ad = p.ad.length ? " · " + p.ad.length + " add-on" + (p.ad.length > 1 ? "s" : "") : "";
+  if (p.cb >= 0) return r.CB[p.cb].id + " (budget)" + ad;
+  return p.cr >= 0 ? r.CR[p.cr].name + (r.CR[p.cr].prem ? " " + p.ct : "") + " · up to " + r.CR[p.cr].guests + " guests" + ad : ""; }
+const addonList = () => (K.ADDONS || []).filter(a => a.group !== "catering" && !/^catering\b/i.test(a.name || ""));
+const addonByName = n => addonList().find(a => a.name === n);
+const addonOf = x => addonList().find(a => x === a.name || x.startsWith(a.name + " ("));
+function addonDef(a) { const n = g(); return a.qty === "guests" ? n : a.qty === "tables" ? Math.ceil(n / 10) : (a.qty || 1); }
+const addonEntry = (a, q) => a.per ? `${a.name} (${q} × ${peso(a.rate)})` : a.name;
+const addonQ = (a, v) => { const m = /\((\d+) × /.exec(v.slice(a.name.length)); return m ? +m[1] : 1; };
+function rpDet(n, v) {
+  const p = rpParse(n, v), L = (t, x) => x ? `<div><b>${t}:</b> ${esc(x)}</div>` : "";
+  if (n === "Catering" && p.c.id) { const i = cInfo(p.c.id), cu = i.combo, st = cu ? p.c.starters.filter(Boolean) : i.a.starters, mn = cu ? p.c.mains.filter(Boolean) : i.a.mains;
+    return L("Starters", st.join(", ")) + L("Main dishes", ["Steamed Rice"].concat(mn).join(", ")) + L("Dessert", cu ? p.c.dessert : i.a.desserts.join(", ")) + L("Drinks", cu ? p.c.drink : RD.DR.join(", ")); }
+  if (n === "Coffee Bar" && p.cf >= 0) return RD.CM.map(g => L(g.title, g.items.join(", "))).join("");
+  if (n === "Grazing Table" && p.g.pkg >= 0) return L("Includes", RD.GZ[p.g.pkg].items.join(", "));
+  return "";
+}
+function rentAmt(x) {
+  if (/^Food tasting \(/.test(x)) { const m = /(\d+) × ₱([\d,]+)\)/.exec(x); return m ? +m[1] * +m[2].replace(/,/g, "") : 0; }
+  const a = addonOf(x); if (a) return a.rate * (a.per ? addonQ(a, x) : 1);
+  const n = RD.P.find(k => x.startsWith(k + " (")); if (!n) return null; const p = rpParse(n, x);
+  if (n === "Catering") return p.c.id && p.c.pax > 0 ? cInfo(p.c.id).price * p.c.pax : null;
+  if (n === "Coffee Bar") return p.cf >= 0 ? RD.CF[p.cf].price : null;
+  if (n === "Grazing Table") return p.g.pkg >= 0 && p.g.tier >= 0 ? RD.GZ[p.g.pkg].prices[p.g.tier] : null;
+  const m = /₱([\d,]+)/.exec(x); return (p.cr >= 0 || p.cb >= 0) && m ? +m[1].replace(/,/g, "") : null;
+}
+function rentLabel(x) {
+  const a = addonOf(x); if (a) return a.per ? `${a.name} · ${addonQ(a, x)} × ${peso(a.rate)}` : a.name;
+  const n = RD.P.find(k => x.startsWith(k + " (")); if (n === "Craft Central") { const p = rpParse(n, x); if (p.cr >= 0) return "Mobile bar · The Craft Central " + RD.CR[p.cr].name + " " + p.ct; }
+  return n ? n + " · " + (rpSum(n, x) || "") : x;
+}
+/* Conference Hall rule: only catering and the hall's own extras. Drops anything else picked before the venue was changed. */
+const CAFE_HALL = "Café Josefina Conference Hall";
+const cafeOk = x => /^(Catering|Food tasting)( \(|$)/.test(x) || !!(addonOf(x) && addonOf(x).for === "cafe");
+function cafeClean() { if (S.venue === CAFE_HALL) S.rents = S.rents.filter(cafeOk); }
+function rentsHTML() {
+  const lvl = "full", o = [];
+  const venue = S.venue, cafe = venue === "Café Josefina Conference Hall", grp = ((K.VENUES || []).find(x => (x.options || []).some(op => op.v === venue)) || {}).key;
+  const list = addonList().filter(a => rIdx(a.name) >= 0 || (cafe ? a.for === "cafe" : (!a.for || a.for === grp) && a.for !== "cafe"));
+
+  const adRow = a => { const i = rIdx(a.name), on = i >= 0, v = on ? S.rents[i] : "", lk = on && lvl === "add" && o.includes(v), q = on ? addonQ(a, v) : (S.nq[a.name] != null ? S.nq[a.name] : addonDef(a));
+    return `<div class="ar"><label><input type="checkbox" data-rt="${esc(a.name)}" ${on ? "checked" : ""} ${lk ? "disabled" : ""}><span>${esc(a.name)}<small>${peso(a.rate)}${a.per ? " per " + esc(a.per) : ""}${lk ? " · Can't be removed" : ""}</small></span></label>`
+      + (a.per ? `<input class="qty" type="number" min="1" inputmode="numeric" data-rq="${esc(a.name)}" value="${q}" ${lk ? "disabled" : ""}>` : "") + `</div>`; };
+  const lockP = n => { const i = rIdx(n); return i >= 0 && lvl === "add" && o.includes(S.rents[i]); }, defTier = () => { const g = defPax(), t = RD.GX.findIndex(x => x >= g); return t < 0 ? RD.GX.length - 1 : t; };
+  const cdet = c => [["Starters", c.starters], ["Main dishes", ["Steamed Rice"].concat(c.mains)], ["Dessert", c.desserts], ["Drinks", RD.DR]].filter(x => x[1].length).map(x => `<div><b>${x[0]}:</b> ${esc(x[1].join(", "))}</div>`).join("");
+  const catSec = (() => { const i = rIdx("Catering"), v = i >= 0 ? S.rents[i] : "", p = v && v !== "Catering" ? rpParse("Catering", v) : null, sel = p && p.c.id ? p.c.id : "", lk = lockP("Catering"), px = p && p.c.pax ? p.c.pax : (S.nq.__cat != null ? S.nq.__cat : defPax());
+    const rows = RD.C.map((c, k) => { const id = "s" + k, on = sel === id;
+      return `<div class="ar"><label><input type="checkbox" data-cset="${id}" ${on ? "checked" : ""} ${lk ? "disabled" : ""}><span>Catering · ${esc(c.name)} (buffet)<small>${peso(c.price)} per pax</small></span></label><input class="qty" type="number" min="1" inputmode="numeric" data-cpax value="${px || ""}" aria-label="Number of pax" ${lk ? "disabled" : ""}><details class="rdet" ${on ? "open" : ""}><summary>What's included</summary>${cdet(c)}</details></div>`; }).join("");
+    const cu = sel[0] === "c";
+    return rows + (cu ? `<div class="rpick"><b>Customized:</b><span class="sum has">${esc(rpSum("Catering", v))}</span>${lk ? "<small>Can't be removed</small>" : `<button type="button" class="tb on" data-rcust>Edit customized menu</button>`}<div class="rdet">${rpDet("Catering", v)}</div></div>`
+      : lk ? "" : `<div class="rpick"><span class="sum">Want to mix dishes from two sets?</span><button type="button" class="tb" data-rcust>Customize menu</button></div>`);
+  })();
+  const cofSec = (() => { const i = rIdx("Coffee Bar"), v = i >= 0 ? S.rents[i] : "", p = v && v !== "Coffee Bar" ? rpParse("Coffee Bar", v) : null, lk = lockP("Coffee Bar");
+    return RD.CF.map((k, j) => `<div class="ar"><label><input type="checkbox" data-cof="${j}" ${p && p.cf === j ? "checked" : ""} ${lk ? "disabled" : ""}><span>Coffee Bar · ${esc(k.name)}<small>${k.pax} pax · ${P$(k.price)}</small></span></label></div>`).join("")
+      + `<details class="rdet"><summary>What's included</summary>${RD.CM.map(g => `<div><b>${esc(g.title)}:</b> ${esc(g.items.join(", "))}</div>`).join("")}</details>`; })();
+  const grzSec = (() => { const i = rIdx("Grazing Table"), v = i >= 0 ? S.rents[i] : "", p = v && v !== "Grazing Table" ? rpParse("Grazing Table", v) : null, lk = lockP("Grazing Table");
+    return RD.GZ.map((k, j) => { const on = !!p && p.g.pkg === j, t = on && p.g.tier >= 0 ? p.g.tier : (S.nq["__gz" + j] != null ? S.nq["__gz" + j] : defTier());
+      return `<div class="ar"><label><input type="checkbox" data-gzc="${j}" ${on ? "checked" : ""} ${lk ? "disabled" : ""}><span>Grazing Table · ${esc(k.name)}<small>${esc(k.items.join(", "))}</small></span></label><select class="qty wide inp" data-gzt="${j}" aria-label="Number of pax" ${lk ? "disabled" : ""}>${RD.GX.map((x, n) => `<option value="${n}" ${n === t ? "selected" : ""}>${x} pax · ${P$(k.prices[n])}</option>`).join("")}</select></div>`; }).join(""); })();
+  const _k = defPax() + "|" + (S.date || ""); if (S.nq.__crk === undefined) S.nq.__crk = _k; else if (S.nq.__crk !== _k) { S.nq.__crk = _k; crSync(); }
+  const crSec = (() => { const i = rIdx("Craft Central"), v = i >= 0 ? S.rents[i] : "", p = v && v !== "Craft Central" ? rpParse("Craft Central", v) : null, lk = lockP("Craft Central"), g = defPax(), has = !!p && (p.cr >= 0 || p.cb >= 0);
+    const au = crAuto(), taken = crTaken(), sel = p && p.cr >= 0 ? p.ct : "";
+    const card = (t, sub) => { const on = sel === t; return `<button type="button" class="opt ${on ? "on" : ""} ${taken && !on ? "off" : ""}" data-crt="${t}" ${lk || (taken && !on) ? "disabled" : ""}><b>${esc(au.name)} · ${t}</b><small>${sub}</small><span class="price">${P$(crPrice(au, t))}${crWas(au, t) ? ` <s style="font-size:13px;color:var(--muted);font-weight:500">${P$(crWas(au, t))}</s>` : ""}</span></button>`; };
+    const top = !(g > 0) ? `<p class="hint">Enter the number of guests to see the matching package.</p>`
+      : !au ? `<p class="hint">For more than 600 guests, send a custom bar quote and mention it in the notes.</p>`
+      : `<p class="hint">Craft cocktails and bartenders for up to ${au.max} guests.${TCC ? " Promo prices shown where available." : ""}</p>` + (taken ? `<p class="hint" style="color:var(--red)">The Craft Central is already booked on ${(() => { const [y, m, d] = (S.date || "").split("-").map(Number); return y ? new Date(y, m - 1, d).toLocaleDateString("en-US", {month: "long", day: "numeric"}) : "this date"; })()}.</p>` : "")
+        + `<div class="opts">${card("Standard", "House Reserve &amp; Timeless Classics")}${au.prem ? card("Premium", "Adds Premium+ cocktails") : ""}<button type="button" class="opt ${!has ? "on" : ""}" data-crt="" ${lk ? "disabled" : ""}><b>No mobile bar</b><small>Skip for now</small></button></div>`;
+    const ads = RD.CA.map(a => `<div class="ar"><label><input type="checkbox" data-cra="${esc(a)}" ${p && p.ad.includes(a) ? "checked" : ""} ${lk || !has ? "disabled" : ""}><span>${esc(a)}<small>${esc(RD.CAD[a] || "")}${has ? "" : " · choose a Craft Central package first"}</small></span></label></div>`).join("");
+    return top + (has ? `<div class="rpick"><b>Craft Central:</b><span class="sum has">${esc(rpSum("Craft Central", v))}</span>${lk ? "<small>Can't be removed</small>" : ""}</div>` : "") + `<div class="rpick"><span class="sum">Craft Central add-ons <small>(optional, quoted separately)</small></span></div>` + ads; })();
+  return `<div class="rentbox"><div class="rgh">Catering</div>` + catSec + (cafe ? "" : `<div class="rgh">Coffee Bar</div>` + cofSec + `<div class="rgh">Grazing Table</div>` + grzSec + `<div class="rgh">🍸 Mobile bar by The Craft Central</div>` + crSec) + (list.length ? `<div class="rgh">Rentals &amp; extras</div>` + list.map(adRow).join("") : "") + `</div>`;
+}
+function rentRefresh() { const k = $("#plBody").scrollTop; render(); $("#plBody").scrollTop = k; }
+
+let TCC = null;   /* live Craft Central prices + booked dates */
+async function loadTcc() { if (!K.TCC_API_URL) return; try { const j = await (await fetch(K.TCC_API_URL + "?action=packages", {cache:"no-store"})).json(); if (j.ok) { TCC = j; const pl = $("#planner"); if (pl && pl.classList.contains("open") && steps()[si] === "addons") rentRefresh(); } } catch (e) {} }
+function quote() {
+  const L = []; const v = venueOpt(S.venue); if (v) L.push([v.gname + " · " + v.label, v.rate]);
+  if (S.ceremony === "Crystal Chapel") L.push(["Crystal Chapel ceremony", 20000]); if (S.ceremony === "Garden ceremony") L.push(["Garden ceremony", 17000]);
+  const vl = K.VILLAS.find(x => x.v === S.villa); if (vl) L.push([vl.name + " (1 night)", vl.rate]);
+  rentList().forEach(x => L.push([rentLabel(x), rentAmt(x)]));
+  const cat = S.rents.find(x => x.startsWith("Catering (")); if (cat && rentAmt(cat)) L.push(["Catering service charge (5%)", Math.round(rentAmt(cat) * 0.05)]);
+  return {lines: L, total: L.reduce((s, l) => s + (l[1] || 0), 0)};
+}
+const isCafe = () => S.venue === "Café Josefina Conference Hall";
+function items(extra = {}) { const o = Object.assign({}, S, extra); return [o.venue, o.ceremony, o.villa].filter(Boolean); }
+function openPlanner(pre = {}) { resetPlan(); Object.assign(S, pre); si = 0; $("#planner").classList.add("open"); document.body.style.overflow = "hidden"; render(); }
+function closePlanner() { $("#planner").classList.remove("open"); document.body.style.overflow = ""; }
+const MAXG = Math.max(...K.VENUES.flatMap(v => v.options.map(o => o.cap || 0)), 100);
+const okMobile = m => { const d = String(m || "").replace(/[\s\-().]/g, ""); return /^(09\d{9}|\+?639\d{9})$/.test(d) || /^\+(?!63)\d{8,14}$/.test(d); };
+function valid(st) {
+  if (st === "occasion") return !!S.occasion;
+  if (st === "guests") return g() > 0 && g() <= MAXG;
+  if (st === "date") return !!S.date && S.date > todayYmd() && fits(S.date, S.slot, [S.ceremony]) ;
+  if (st === "venue") return !!S.venue && fits(S.date, S.slot, items());
+  if (st === "addons" && isCafe()) { const ci = rIdx("Catering"), cp = ci >= 0 && S.rents[ci] !== "Catering" ? rpParse("Catering", S.rents[ci]) : null; return !!(cp && cp.c.id && cp.c.pax >= 50) && g() >= 50; }
+  if (st === "details") return S.name.trim().length > 1 && okMobile(S.mobile) && (!S.email.trim() || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(S.email.trim()));
+  return true;
+}
+function render() {
+  cafeClean();
+  const list = steps(), st = list[si], I = $("#plInner"); $("#plBar").style.width = Math.round(si / (list.length - 1) * 100) + "%";
+  const n = list.length - 2, lbl = si < n ? `<p class="eyebrow">Step ${si + 1} of ${n}</p>` : "";
+  let h = "";
+  if (st === "occasion") h = `${lbl}<h2>What are you <em>celebrating?</em></h2><p class="lead">We'll suggest the right venues for your occasion.</p><div class="opts">${OCCASIONS.map(o => `<button class="opt ${S.occasion === o[0] ? "on" : ""}" data-set="occasion" data-v="${o[0]}"><b>${o[0]}</b><small>${o[1]}</small></button>`).join("")}</div>`;
+  if (st === "guests") h = `${lbl}<h2>How many <em>guests?</em></h2><p class="lead">An estimate is fine. It helps us suggest the right hall size.</p><input class="inp big-num" id="gIn" type="number" inputmode="numeric" min="1" max="${MAXG}" placeholder="150" value="${esc(S.guests)}"><p class="hint bad" id="gHint" ${g() > MAXG ? "" : "hidden"}>Our largest hall fits ${MAXG} guests. For bigger events, please call us.</p><div class="chips">${[50,80,100,150,200,300,500].map(n => `<button class="chip ${g() === n ? "on" : ""}" data-guests="${n}">${n}</button>`).join("")}</div>`;
+  if (st === "date") {
+    const lvl = S.date ? dayLevel(S.date) : "";
+    h = `${lbl}<h2>When is the <em>big day?</em></h2><p class="lead">Pick your date and time. We'll only show venues that are open.</p>
+    <label class="f" for="dIn">Event date</label><input class="inp" id="dIn" type="date" min="${(() => { const t = new Date(Date.now() + 8 * 3600e3 + 864e5); return t.toISOString().slice(0, 10); })()}" value="${S.date}">${S.date && S.date <= todayYmd() ? `<p class="hint bad">Online bookings need at least one day's notice. For events today, please call us.</p>` : ""}
+    
+    <p class="hint ${lvl === "full" ? "bad" : ""}" id="dHint">${!S.date ? "" : S.date < todayYmd() ? "Please choose a future date." : lvl === "full" ? "Sorry, every venue is booked on this date. Please try another day." : lvl === "some" ? "Some venues are already taken on this date. We'll show you which ones are open." : "Great news: all venues are open on this date."}</p>`;
+  }
+  if (st === "ceremony") h = `${lbl}<h2>Where will you <em>say “I do”?</em></h2><p class="lead">Choose a ceremony venue, or skip if you're holding the ceremony elsewhere.</p><div class="opts one">${[["Crystal Chapel","Regina Familiae glass chapel · up to 80 seated",20000],["Garden ceremony","Open-air vows in the Emerald Gardens",17000],["None","Ceremony elsewhere / not needed",0]].map(c => { const ok = fits(S.date, S.slot, [c[0]]);
+      return `<button class="opt ${S.ceremony === c[0] ? "on" : ""} ${ok ? "" : "off"}" data-set="ceremony" data-v="${c[0]}"><b>${c[0] === "None" ? "No ceremony here" : c[0]}</b><small>${c[1]}</small>${c[2] ? `<span class="price">${peso(c[2])}</span>` : ""}${ok ? "" : `<span class="flag">Booked on ${nice(S.date, {month:"short", day:"numeric"})}</span>`}</button>`; }).join("")}</div>`;
+  if (st === "venue") {
+    const opts = K.VENUES.flatMap(x => x.options.map(o => Object.assign({gname:x.name}, o))).filter(o => !(S.ceremony === "Garden ceremony" && /Gardens/.test(o.v)) && !(S.ceremony === "Crystal Chapel" && o.v === "Crystal Chapel"));
+    if (/Photoshoot/.test(S.occasion)) opts.unshift({v:"None (villa / photoshoot only)", gname:"No venue", label:"Villa or photoshoot only", cap:0, rate:0});
+    const sorted = opts.map(o => Object.assign(o, {free: fits(S.date, S.slot, items({venue:o.v})), big: !o.cap || o.cap >= g()})).sort((a, b) => (b.free && b.big) - (a.free && a.big));
+    h = `${lbl}<h2>Choose your <em>reception venue</em></h2><p class="lead">${g()} guests · ${nice(S.date, {weekday:"short", month:"short", day:"numeric"})} · ${SLOT_LABEL[S.slot]}</p><div class="opts one">${sorted.map(o =>
+      `<button class="opt ${S.venue === o.v ? "on" : ""} ${o.free ? "" : "off"}" data-set="venue" data-v="${esc(o.v)}"><small>${esc(o.gname)}</small><b>${esc(o.label)}</b><small>${o.cap ? "Up to " + o.cap + " guests" : ""}</small><span class="price">${o.rate ? peso(o.rate) : "—"}</span>${!o.free ? `<span class="flag">Booked on this date</span>` : !o.big ? `<span class="flag">Too small for ${g()} guests</span>` : o.cap && o.cap - g() < 100 ? `<span class="flag g">Good fit</span>` : ""}</button>`).join("")}</div>`;
+  }
+  if (st === "addons") {
+    h = `${lbl}<h2>${isCafe() ? "Choose your <em>catering</em>" : "Any <em>add-ons?</em>"}</h2><p class="lead">${isCafe() ? "The Conference Hall comes with Café Josefina catering (outside food, coffee bar and lights & sounds are not allowed). Pick one buffet set: minimum 50 guests, max 80." : "Optional. Chair and table counts are based on your guest count, and you can change them."}</p>${isCafe() && g() < 50 ? `<p class="hint bad">Catering needs at least 50 guests.</p>` : ""}${rentsHTML()}`;
+  }
+  if (st === "villa") h = `${lbl}<h2>Stay the <em>night?</em></h2><p class="lead">A private villa for getting ready, or for the family to stay after the party.</p><div class="opts one">${[{v:"None", name:"No villa", info:"Maybe next time", rate:0}].concat(K.VILLAS).map(v => { const ok = fits(S.date, S.slot, [v.v]);
+      return `<button class="opt ${S.villa === v.v ? "on" : ""} ${ok ? "" : "off"}" data-set="villa" data-v="${esc(v.v)}"><b>${esc(v.name)}</b><small>${esc(v.info)}</small>${v.rate ? `<span class="price">${peso(v.rate)} / night</span>` : ""}${ok ? "" : `<span class="flag">Booked that night</span>`}</button>`; }).join("")}</div>`;
+  if (st === "summary") {
+    const q = quote();
+    h = `${lbl}<h2>Your <em>estimate</em></h2><p class="lead">${esc(S.occasion)} · ${g()} guests · ${nice(S.date)} · ${SLOT_LABEL[S.slot]}</p>
+    <div class="sum">${q.lines.map(l => `<div><span>${esc(l[0])}</span><span>${l[1] == null ? "priced separately" : peso(l[1])}</span></div>`).join("")}<div class="tot"><span>Estimated total</span><span>${peso(q.total)}</span></div></div>
+    <p class="note">${isCafe() ? "Conference Hall: ₱5,000 covers 3 hours incl. electricity; ₱1,000 per extra hour. 50% non-refundable deposit; balance 1 month before. Rates are VAT-inclusive." : "Electricity use beyond what's in the contract is billed separately. Rates are VAT-inclusive. Venue rates cover 3–4 hours of event time."}</p>
+    <div class="choice">
+      <button class="opt ${S.mode === "pencil" ? "on" : ""}" data-set="mode" data-v="pencil"><b>📝 Request to book</b><small>We'll review and confirm within the day, then email you your code. You'll have up to ${PDAYS} days (no later than 2 weeks before your event) to pay the reservation fee online: first to pay gets the date.</small>${S.date && S.venue && pencilled(S.date, S.slot, [S.venue, S.ceremony, S.villa]) ? `<span class="flag" style="background:#FBF0C8;color:#7A5B00">Someone else has requested this date too: first to pay gets it</span>` : `<span class="flag g">Recommended</span>`}</button>
+      <button class="opt ${S.mode === "inquiry" ? "on" : ""}" data-set="mode" data-v="inquiry"><b>Just send an inquiry</b><small>Ask questions first. Your name isn't put on the date.</small></button>
+    </div>`;
+  }
+  if (st === "details") h = `${lbl}<h2>Your <em>details</em></h2><p class="lead">So we can ${S.mode === "pencil" ? "review your request and email you once it's approved" : "get back to you"}.</p>
+    <label class="f" for="nm">Full name</label><input class="inp" id="nm" autocomplete="name" value="${esc(S.name)}">
+    <label class="f" for="mb">Mobile number</label><input class="inp" id="mb" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XX XXX XXXX" value="${esc(S.mobile)}"><p class="hint bad" id="mbHint" hidden>Please enter a valid mobile number, e.g. 0917 123 4567 (or +country code).</p>
+    <label class="f" for="em">Email (we'll send your confirmation here)</label><input class="inp" id="em" type="email" autocomplete="email" value="${esc(S.email)}">
+    <label class="f" for="nt">Notes (optional)</label><textarea class="inp" id="nt" placeholder="Theme, catering needs, questions…">${esc(S.notes)}</textarea><p class="err" id="sendErr"></p>`;
+  if (st === "done") {
+    const r = S.result || {}, pencil = r.pencil;
+    h = `<div class="done fade-in">${MARK}<p class="eyebrow">${pencil ? "Request sent" : "Inquiry sent"}</p><h2>${pencil ? "Thanks! <em>We'll confirm soon</em>" : "Thank you, <em>we'll be in touch</em>"}</h2>
+      <div class="ref">${esc(r.id || "")}</div>
+      <p class="lead" style="margin:0 auto">${pencil ? `We received your request for ${nice(S.date)}. Our team will review it and email you${S.email ? ` at <b>${esc(S.email)}</b>` : ""} once it's approved (usually within the day). <b>Please don't pay yet.</b> After approval, open <b>My booking</b>, enter this code, and pay the reservation fee within ${PDAYS} days (no later than 2 weeks before your event). Other clients may request the same date, and the first to pay gets it.` : `We'll reply within 24 hours. Remember, your date isn't held yet.`}</p>
+      <div class="row-btns" style="justify-content:center;margin-top:24px"><button class="btn btn-line btn-sm" data-visit>Book a site visit</button></div></div>`;
+  }
+  I.innerHTML = h; $("#plBody").scrollTop = 0;
+  $("#plBack").style.visibility = si === 0 || st === "done" ? "hidden" : "visible";
+  $("#plNext").textContent = st === "details" ? (sending ? "Sending…" : S.mode === "pencil" ? "Send booking request" : "Send inquiry") : st === "done" ? "Close" : "Continue →";
+  $("#plNext").disabled = !valid(st) || sending;
+  bind(st);
+}
+function bind(st) {
+  const I = $("#plInner"), refresh = () => { $("#plNext").disabled = !valid(st); };
+  I.onclick = e => {
+    const b = e.target.closest("[data-set]"); if (b) { S[b.dataset.set] = b.dataset.v; if (b.dataset.set === "slot" && S.venue && !fits(S.date, S.slot, items())) S.venue = ""; const keep = b.dataset.set === "bar" ? $("#plBody").scrollTop : 0; render(); if (keep) $("#plBody").scrollTop = keep; return; }
+    const c = e.target.closest("[data-guests]"); if (c) { S.guests = c.dataset.guests; render(); }
+  };
+  const gi = $("#gIn"); if (gi) gi.oninput = () => { S.guests = gi.value; $$(".chip").forEach(c => c.classList.toggle("on", c.dataset.guests === gi.value)); $("#gHint").hidden = g() <= MAXG; refresh(); };
+  const mbI = $("#mb"); if (mbI) { const chk = () => { const h = $("#mbHint"); if (h) h.hidden = !S.mobile.trim() || okMobile(S.mobile); }; mbI.addEventListener("input", chk); mbI.addEventListener("blur", chk); }
+  const di = $("#dIn"); if (di) di.onchange = () => { S.date = di.value; if (S.venue && !fits(S.date, S.slot, items())) S.venue = ""; render(); };
+  [["nm","name"],["mb","mobile"],["em","email"],["nt","notes"]].forEach(([id, k]) => { const x = $("#" + id); if (x) x.oninput = () => { S[k] = x.value; refresh(); }; });
+}
+async function submit() {
+  sending = true; render(); const q = quote();
+  const addons = {}; S.rents.forEach(x => { const a = addonOf(x); if (a) addons[a.k] = a.per ? addonQ(a, x) : 1; });
+  const rentals = rentList().join(", "), ccE = S.rents.find(x => x.startsWith("Craft Central (")), ccP = ccE && rpParse("Craft Central", ccE);
+  const payload = {action:"inquire", pencil: S.mode === "pencil", date:S.date, slot:S.slot, venue:S.venue, ceremony:S.ceremony, villa:S.villa, eventType:S.occasion, guests:g(), addons, name:S.name.trim(), mobile:S.mobile.trim(), email:S.email.trim(), notes:(S.notes.trim() + (rentals ? (S.notes.trim() ? "\n" : "") + "Add-ons: " + rentals : "")).trim(), rentals, estimate:q.total, bar: ccP && ccP.cr >= 0 ? {package: RD.CR[ccP.cr].name, tier: ccP.ct} : null};
+  try {
+    let r;
+    if (!K.API_URL) { await new Promise(t => setTimeout(t, 700)); r = {ok:true, id:"KV-PREVIEW", pencil:payload.pencil, until: ymd(new Date(Date.now() + PDAYS * 864e5))}; }
+    else r = await (await fetch(K.API_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(payload)})).json();
+    sending = false;
+    if (r.ok) { r.deposit = Math.round(q.total * (isCafe() ? .5 : .3)); S.result = r; si = steps().indexOf("done"); render(); loadOcc().then(renderCal); }
+    else { if (r.taken) await loadOcc(); render(); $("#sendErr").textContent = r.error || "Something went wrong. Please try again."; }
+  } catch (e) { sending = false; render(); $("#sendErr").textContent = "Couldn't connect. Please check your internet and try again, or call " + K.CONTACT.phone + "."; }
+}
+$("#plNext").onclick = () => { const st = steps()[si]; if (st === "done") return closePlanner(); if (st === "details") return submit(); if (valid(st)) { si++; render(); } };
+$("#plBack").onclick = () => { if (si > 0) { si--; render(); } };
+$("#plClose").onclick = closePlanner;
+
+/* ---------- site visit ---------- */
+const V = {name:"", mobile:"", email:"", prefDate:"", prefTime:"10:00 AM", eventType:"", eventDate:"", guests:"", notes:""};
+function renderVisit(done) {
+  $("#visitIn").innerHTML = done ? `<div class="done">${MARK}<h3>See you <em>soon!</em></h3><p class="lead" style="margin:6px auto 18px">We'll text you to confirm your visit on ${nice(V.prefDate, {weekday:"long", month:"long", day:"numeric"})} at ${esc(V.prefTime)}.</p><button class="btn btn-dark" onclick="visitDlg.close()">Close</button></div>`
+  : `<p class="eyebrow">Free site visit</p><h3>Visit <em>Kastelo Verde</em></h3><p class="lead" style="font-size:15px">Tour the venues with our events team. Free, and takes about 45 minutes.</p>
+    <label class="f">Your name</label><input class="inp" data-v="name" value="${esc(V.name)}">
+    <div class="two"><div><label class="f">Mobile</label><input class="inp" data-v="mobile" type="tel" inputmode="tel" value="${esc(V.mobile)}"></div><div><label class="f">Email (optional)</label><input class="inp" data-v="email" type="email" value="${esc(V.email)}"></div></div>
+    <div class="two"><div><label class="f">Visit date</label><input class="inp" data-v="prefDate" type="date" min="${todayYmd()}" value="${esc(V.prefDate)}"></div><div><label class="f">Event type</label><input class="inp" data-v="eventType" placeholder="Wedding, debut…" value="${esc(V.eventType)}"></div></div>
+    <label class="f">Preferred time</label><div class="chips" style="margin-top:0">${["9:00 AM","10:00 AM","1:00 PM","3:00 PM","5:00 PM"].map(t => `<button class="chip ${V.prefTime === t ? "on" : ""}" data-time="${t}">${t}</button>`).join("")}</div>
+    <div class="two"><div><label class="f">Event date (if known)</label><input class="inp" data-v="eventDate" type="date" value="${esc(V.eventDate)}"></div><div><label class="f">Guests</label><input class="inp" data-v="guests" type="number" inputmode="numeric" value="${esc(V.guests)}"></div></div>
+    <p class="err" id="vErr"></p><div class="row-btns" style="margin-top:6px"><button class="btn btn-gold" id="vSend" style="flex:1">Request visit</button><button class="btn btn-line" onclick="visitDlg.close()">Cancel</button></div>`;
+  $$("#visitIn [data-v]").forEach(x => x.oninput = () => V[x.dataset.v] = x.value);
+  $$("#visitIn [data-time]").forEach(x => x.onclick = () => { V.prefTime = x.dataset.time; renderVisit(); });
+  const s = $("#vSend"); if (s) s.onclick = async () => {
+    if (V.name.trim().length < 2 || V.mobile.replace(/\D/g, "").length < 10 || !V.prefDate) { $("#vErr").textContent = "Please add your name, mobile number and visit date."; return; }
+    s.disabled = true; s.textContent = "Sending…";
+    try { const r = K.API_URL ? await (await fetch(K.API_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(Object.assign({action:"visit"}, V))})).json() : {ok:true};
+      if (r.ok) renderVisit(true); else { $("#vErr").textContent = r.error || "Please try again."; s.disabled = false; s.textContent = "Request visit"; } }
+    catch (e) { $("#vErr").textContent = "Couldn't connect. Please call " + K.CONTACT.phone + "."; s.disabled = false; s.textContent = "Request visit"; }
+  };
+}
+/* ---------- catering-only booking ---------- */
+const CT = K.CATERING, catDlg = $("#catDlg");
+const CB = {set:"", where:"inside", place:"", eventType:"Wedding", date:"", time:"", guests:"", name:"", mobile:"", email:"", notes:""};
+function catQuote() { const st = (CT.sets.find(x => x.k === CB.set) || {}).price || 0, g = +CB.guests || 0, pct = CB.where === "inside" ? CT.chargeInside : CT.chargeOutside;
+  const food = st * g, sc = Math.round(food * pct / 100); return {food, sc, pct, total: food + sc}; }
+function catMin() { return CB.where === "inside" ? CT.minInside : CT.minOutside; }
+function openCater(pre = {}) { Object.assign(CB, pre); renderCater(); if (!catDlg.open) catDlg.showModal(); }
+function renderCater(done) {
+  if (done) { $("#catIn").innerHTML = `<div class="done fade-in">${MARK}<p class="eyebrow">Catering request sent</p><h3>Salamat, <em>${esc(CB.name.split(" ")[0])}!</em></h3><div class="ref">${esc(done)}</div>
+    <p class="lead" style="margin:6px auto 14px">Our catering team will contact you to confirm your menu and date. Catering requires a 50% cash deposit to lock in.</p><button class="btn btn-dark" onclick="catDlg.close()">Close</button></div>`; return; }
+  const q = catQuote(), g = +CB.guests || 0, low = g && g < catMin();
+  $("#catIn").innerHTML = `<p class="eyebrow">Catering only</p><h3>Café Josefina <em>Catering</em></h3><p class="lead" style="font-size:14.5px">Just need the food? Book our buffet for your event, here or at your own venue.</p>
+    <label class="f">Where is the event?</label><div class="opts">${[["inside","At Kastelo Verde / Café Josefina",`min. ${CT.minInside} guests · ${CT.chargeInside}% service`],["outside","At my own venue (off-site)",`min. ${CT.minOutside} guests · ${CT.chargeOutside}% service`]].map(o => `<button class="opt ${CB.where === o[0] ? "on" : ""}" data-cw="${o[0]}"><b>${o[1]}</b><small>${o[2]}</small></button>`).join("")}</div>
+    ${CB.where === "outside" ? `<label class="f">Venue address</label><input class="inp" data-c="place" placeholder="Venue name, town" value="${esc(CB.place)}">` : ""}
+    <div class="two"><div><label class="f">Event date</label><input class="inp" type="date" min="${todayYmd()}" data-c="date" value="${esc(CB.date)}"></div><div><label class="f">Serving time</label><input class="inp" type="time" data-c="time" value="${esc(CB.time)}"></div></div>
+    <div class="two"><div><label class="f">Event type</label><select class="inp" data-c="eventType">${TYPES.catering.map(t => `<option ${t === CB.eventType ? "selected" : ""}>${t}</option>`).join("")}</select></div><div><label class="f">Guests</label><input class="inp" type="number" inputmode="numeric" data-c="guests" value="${esc(CB.guests)}"></div></div>
+    ${low ? `<p class="hint bad">Minimum is ${catMin()} guests for ${CB.where === "inside" ? "on-site" : "off-site"} catering.</p>` : ""}
+    <label class="f">Menu set (per guest)</label><div class="opts" style="grid-template-columns:1fr 1fr">${CT.sets.map(x => `<button class="opt ${CB.set === x.k ? "on" : ""}" data-cs="${x.k}"><b>${x.k} set</b><span class="price">${peso(x.price)}</span></button>`).join("")}</div>
+    ${CB.set && g ? `<div class="sum" style="margin-top:14px"><div><span>${esc(CB.set)} set · ${g} × ${peso(q.food / g)}</span><span>${peso(q.food)}</span></div><div><span>Service charge (${q.pct}%)</span><span>${peso(q.sc)}</span></div><div class="tot"><span>Estimate</span><span>${peso(q.total)}</span></div></div>` : ""}
+    <div class="two"><div><label class="f">Your name</label><input class="inp" data-c="name" value="${esc(CB.name)}"></div><div><label class="f">Mobile</label><input class="inp" type="tel" inputmode="tel" data-c="mobile" value="${esc(CB.mobile)}"></div></div>
+    <label class="f">Email (for your confirmation)</label><input class="inp" type="email" data-c="email" value="${esc(CB.email)}">
+    <label class="f">Notes (optional)</label><textarea class="inp" data-c="notes" placeholder="Dietary needs, VIP plated tables, food tasting…">${esc(CB.notes)}</textarea>
+    <p class="note">${esc(CT.terms)}</p>
+    <p class="err" id="cErr"></p><div class="row-btns" style="margin-top:6px"><button class="btn btn-gold" id="cSend" style="flex:1">Send catering request</button><button class="btn btn-line" onclick="catDlg.close()">Cancel</button></div>`;
+  $$("#catIn [data-c]").forEach(x => { x.oninput = () => { CB[x.dataset.c] = x.value; }; if (x.dataset.c === "guests" || x.tagName === "SELECT" || x.type === "date") x.onchange = () => { CB[x.dataset.c] = x.value; const y = $("#catDlg .d-in").scrollTop; renderCater(); $("#catDlg .d-in").scrollTop = y; }; });
+  $$("#catIn [data-cw]").forEach(x => x.onclick = () => { CB.where = x.dataset.cw; const y = $("#catDlg .d-in").scrollTop; renderCater(); $("#catDlg .d-in").scrollTop = y; });
+  $$("#catIn [data-cs]").forEach(x => x.onclick = () => { CB.set = x.dataset.cs; const y = $("#catDlg .d-in").scrollTop; renderCater(); $("#catDlg .d-in").scrollTop = y; });
+  $("#cSend").onclick = async () => {
+    const g2 = +CB.guests || 0, err = !CB.date ? "Please pick the event date." : g2 < catMin() ? `Minimum is ${catMin()} guests.` : !CB.set ? "Please choose a menu set." : CB.where === "outside" && CB.place.trim().length < 3 ? "Please add the venue address." : CB.name.trim().length < 2 || CB.mobile.replace(/\D/g, "").length < 10 ? "Please add your name and mobile number." : "";
+    if (err) { $("#cErr").textContent = err; return; }
+    const b = $("#cSend"); b.disabled = true; b.textContent = "Sending…";
+    try { const r = K.API_URL ? await (await fetch(K.API_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(Object.assign({action:"catering", estimate: catQuote().total}, CB))})).json() : {ok:true, id:"CAT-PREVIEW"};
+      if (r.ok) renderCater(r.id); else { $("#cErr").textContent = r.error || "Please try again."; b.disabled = false; b.textContent = "Send catering request"; } }
+    catch (e) { $("#cErr").textContent = "Couldn't connect. Please call " + K.CONTACT.phone + "."; b.disabled = false; b.textContent = "Send catering request"; }
+  };
+}
+if (CT) {
+  $("#catRail").innerHTML = CT.sets.map(x => `<article class="card"><div class="cb"><span class="chip-tag">Buffet set</span><h3>${esc(x.k)} set</h3><div class="price"><div><small>Per guest</small><b>${peso(x.price)}</b></div><button class="btn btn-brand btn-sm" data-cater="${esc(x.k)}">Book</button></div></div></article>`).join("");
+  $("#catNote").textContent = `Minimum ${CT.minInside} guests at Kastelo Verde (+${CT.chargeInside}% service charge) or ${CT.minOutside} guests off-site (+${CT.chargeOutside}%). ` + CT.terms;
+} else $("#catering").style.display = "none";
+document.addEventListener("click", e => { const c = e.target.closest("[data-cater]"); if (c) { e.preventDefault(); openCater(c.dataset.cater ? {set: c.dataset.cater} : {}); } });
+
+/* ---------- My booking + pay now ---------- */
+const mineDlg = $("#mineDlg"); let MINE = {id: "", contact: "", d: null};
+function payPanel(o) {
+  const P = (K.PAYMENTS || []).filter(p => !/catering only/i.test(p.name));   // venue deposits go to the Kastelo account
+  return `<div class="mine-card"><b>1. Send your ${o.label ? "payment" : "deposit"}</b><div class="row"><span>${o.label || `Deposit (${o.cafe ? "50%" : "30%"})`}</span><b>${peso(o.deposit)}</b></div>
+    <div class="pay" style="margin-top:8px">${P.map(p => `<div class="panel">${p.qr ? `<img src="${esc(p.qr)}" alt="${esc(p.name)} QR">` : ""}<div><b>${esc(p.name)}</b><br>${esc(p.number || "")}<br><small style="color:var(--muted)">${esc(p.accountName || "")}</small></div></div>`).join("")}</div>
+    ${K.PAY_NOTE ? `<p class="note" style="margin-top:8px">${esc(K.PAY_NOTE)}</p>` : ""}</div>
+    <div class="mine-card" id="payForm" data-id="${esc(o.id)}" data-contact="${esc(o.contact)}"><b>2. Tell us you've paid</b>
+    <div class="two"><div><label class="f" for="pAmt">Amount paid (₱)</label><input class="inp" id="pAmt" type="number" inputmode="decimal" value="${o.deposit || ""}"></div><div><label class="f" for="pRef">Reference no.</label><input class="inp" id="pRef" placeholder="e.g. 1234 567 890"></div></div>
+    <label class="f" for="pFile">Screenshot of your payment</label><input class="inp" id="pFile" type="file" accept="image/*,application/pdf" style="padding-top:12px">
+    <p class="err" id="pErr"></p><button class="btn btn-dark" id="pGo" style="width:100%;margin-top:8px">Submit payment</button>
+    <p class="note" style="margin-top:8px">3. We verify within 24 hours, then ${o.label ? "email you a receipt" : "email your contract to sign online"}.</p></div>
+    <details class="mine-card" style="cursor:pointer"><summary><b>💵 Prefer to pay in person?</b></summary><p class="note" style="margin-top:8px">Visit our office at Kastelo Verde, McArthur Highway, Brgy. Talaga, Capas, Tarlac, and bring your booking code <b>${esc(o.id)}</b>. We accept cash and card. Our team records your payment and you'll get an emailed receipt${o.label ? "" : ", followed by your contract"}. Call 0949 714 3853 to let us know you're coming. If you'd rather sign a paper contract, just ask us there.</p></details>`;
+}
+function shrink(file) { return new Promise(res => {
+  if (!/^image\//.test(file.type)) { const fr = new FileReader(); fr.onload = () => res({data: fr.result.split(",")[1], mimeType: file.type, name: file.name}); fr.readAsDataURL(file); return; }
+  const im = new Image(); im.onload = () => { const s = Math.min(1, 1600 / Math.max(im.width, im.height)), c = document.createElement("canvas"); c.width = im.width * s; c.height = im.height * s;
+    c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); res({data: c.toDataURL("image/jpeg", .85).split(",")[1], mimeType: "image/jpeg", name: file.name.replace(/\.\w+$/, "") + ".jpg"}); };
+  im.onerror = () => res(null); im.src = URL.createObjectURL(file); }); }
+document.addEventListener("click", async e => {
+  const go = e.target.closest("#pGo"); if (!go) return;
+  const f = $("#payForm"), err = $("#pErr"), file = $("#pFile").files[0]; err.textContent = "";
+  const body = {action: "payment", id: f.dataset.id, contact: f.dataset.contact, amount: $("#pAmt").value, ref: $("#pRef").value.trim()};
+  if (!(+body.amount > 0)) { err.textContent = "Enter the amount you paid."; return; }
+  if (!body.ref && !file) { err.textContent = "Add the reference number or a screenshot."; return; }
+  go.disabled = true; go.textContent = "Uploading…";
+  try { if (file) body.proof = await shrink(file);
+    const r = K.API_URL ? await (await fetch(K.API_URL, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify(body)})).json() : {ok: true};
+    if (!r.ok) { err.textContent = r.error || "Something went wrong."; go.disabled = false; go.textContent = "Submit payment"; return; }
+    f.outerHTML = `<div class="mine-card" style="text-align:center"><b>✅ Payment details received</b><p class="note" style="margin-top:6px">We'll verify it within 24 hours and email you. Check anytime in <a href="#mybooking" data-mine>My booking</a> with code <b>${esc(body.id)}</b>.</p></div>`;
+    if (mineDlg.open) { MINE.d = null; lookupMine(); }
+  } catch (x) { err.textContent = "Couldn't connect. Please try again."; go.disabled = false; go.textContent = "Submit payment"; }
+});
+function renderMine(msg) {
+  const d = MINE.d;
+  if (!d) { $("#mineIn").innerHTML = `<p class="eyebrow">My booking</p><h3>Check your <em>booking</em></h3><p class="lead" style="font-size:14.5px">Enter your booking code (from your confirmation email) to pay, upload your proof or sign your contract.</p>
+    <label class="f" for="mId">Booking code</label><input class="inp" id="mId" placeholder="KV-0143" value="${esc(MINE.id)}" style="text-transform:uppercase">
+    <label class="f" for="mWho">Mobile number or email you booked with</label><input class="inp" id="mWho" value="${esc(MINE.contact)}">
+    <p class="err" id="mErr">${esc(msg || "")}</p><div class="row-btns" style="margin-top:10px"><button class="btn btn-dark" id="mGo">Find my booking</button><button class="btn btn-line" onclick="mineDlg.close()">Close</button></div>`; return; }
+  const paid = /Reserved|Confirmed|Completed/.test(d.status), signed = d.contract && d.contract.status === "Fully Signed", cs = d.contract && d.contract.status;
+  const step = (on, now, t, sub) => `<div class="${on ? "on" : now ? "now" : ""}"><i>${on ? "✓" : ""}</i><span>${t}${sub ? `<br><small style="font-weight:400;color:var(--muted)">${sub}</small>` : ""}</span></div>`;
+  const vlabel = esc(d.venue) + (d.ceremony !== "None" ? " + " + esc(d.ceremony) : "") + (d.villa !== "None" ? " · " + esc(d.villa) : "");
+  let act = "";
+  if (d.status === "Pencil Expired" || d.status === "Cancelled") act = `<div class="warn-box">This booking is ${esc(d.status.toLowerCase())}. Please contact us at ${esc(K.CONTACT.phone)} to check other dates.</div>`;
+  else if (!paid && d.taken) act = `<div class="warn-box">Sorry, another client already paid for this date. Please contact us and we'll help you find another date.</div>`;
+  else if (d.status === "Requested") act = `<div class="warn-box">📝 <b>Waiting for approval.</b> We're reviewing your request and will email you once it's approved (usually within the day). Please don't pay yet.${d.competing ? " Another client has also requested this date. Once you're approved, the first to pay gets it." : ""}</div>`;
+  else if (d.status === "Inquiry") act = `<div class="warn-box">This is an inquiry, so no date is held. We'll get back to you within 24 hours. Contact us at ${esc(K.CONTACT.phone)} if you'd like to book.</div>`;
+  else if (!paid && d.paySubmitted) act = `<div class="warn-box">💰 We received your payment details. We're verifying them (within 24 hours), then we'll email your contract.</div>`;
+  else if (!paid) act = ((d.competing ? `<div class="warn-box">✅ Approved! Pay the reservation fee${d.holdUntil ? " by <b>" + nice(d.holdUntil, {month: "long", day: "numeric"}) + "</b>" : ""} to lock in your date. Another client has also requested this date, so the first to pay gets it.</div>` : "") || `<div class="warn-box">✅ Your request is approved! Pay the reservation fee${d.holdUntil ? " by <b>" + nice(d.holdUntil, {month: "long", day: "numeric"}) + "</b>" : ""} to lock in your date.</div>`) + payPanel({id: d.id, contact: MINE.contact, deposit: d.deposit, cafe: /^Café/.test(d.venue)});
+  else if (cs === "Sent" && d.contract.link) act = `<div class="mine-card" style="text-align:center"><b>✍️ Your contract is ready</b><p class="note" style="margin:6px 0 10px">Read and sign it online in about two minutes.</p><a class="btn btn-dark" href="${esc(d.contract.link)}" target="_blank" rel="noopener">Sign my contract</a></div>`;
+  else if (cs === "Client Signed") act = `<div class="warn-box">Thanks for signing! We'll countersign and email you the final signed copy.</div>`;
+  else if (signed) act = `<div class="mine-card" style="text-align:center"><b>🎉 All set!</b><p class="note" style="margin-top:6px">Your signed contract was emailed to you. See you on ${nice(d.date, {month: "long", day: "numeric"})}!</p></div>`;
+  else if (paid) act = `<div class="warn-box">Your date is reserved. Your contract will be emailed to you shortly.</div>`;
+  const pending = d.paySubmitted && !/^✓/.test(d.paySubmitted);
+  if (paid && pending) act += `<div class="warn-box">💰 We received your latest payment details and are verifying them (within 24 hours).</div>`;
+  else if (paid && d.balance > 0) act += `<div class="mine-card" style="background:#FCFBF7"><b>Remaining balance: ${peso(d.balance)}</b><p class="note" style="margin-top:4px">Due on or before <b>${nice(d.dueDate, {month: "long", day: "numeric", year: "numeric"})}</b>. You can pay it all at once or in parts.</p></div>` + payPanel({id: d.id, contact: MINE.contact, deposit: d.balance, label: "Remaining balance"});
+  else if (paid && !d.balance && d.estimate) act += `<div class="mine-card" style="text-align:center"><b>✅ Paid in full</b></div>`;
+  if (window.CREDIT_CLIENT) act += CREDIT_CLIENT.html(d, /Pencil Booked|Reserved|Confirmed/.test(d.status) && !d.taken);
+  $("#mineIn").innerHTML = `<p class="eyebrow">My booking · ${esc(d.id)}</p><h3>Hi, <em>${esc(String(d.name || "").split(" ")[0])}</em></h3>
+    <div class="mine-card"><div class="row"><span>Date</span><b>${nice(d.date)}</b></div><div class="row"><span>Venue</span><b style="text-align:right">${vlabel}</b></div><div class="row"><span>Status</span><b>${esc({"Requested": "Waiting for approval", "Pencil Booked": "Approved · awaiting deposit"}[d.status] || d.status)}</b></div><div class="row"><span>Estimate</span><b>${peso(d.estimate)}</b></div><div class="row"><span>Paid</span><b>${peso(d.paid)}</b></div>${paid ? `<div class="row"><span>Balance</span><b>${d.balance ? peso(d.balance) + " · due " + nice(d.dueDate, {month: "short", day: "numeric"}) : "Paid in full ✅"}</b></div>` : ""}</div>
+    <div class="trk">${step(true, false, "Request sent")}${step(d.status !== "Requested" && d.status !== "Inquiry", d.status === "Requested", "Approved", d.status === "Requested" ? "Waiting for our team" : d.holdUntil && !paid ? "Pay by " + nice(d.holdUntil, {month: "long", day: "numeric"}) : "")}${step(paid || !!d.paySubmitted, !paid && !d.paySubmitted && d.status === "Pencil Booked", "Deposit paid", d.paySubmitted && !paid ? "Verifying your payment" : "")}${step(paid, false, "Date reserved")}${step(cs === "Client Signed" || signed, paid && cs === "Sent", "Contract signed by you")}${step(signed, cs === "Client Signed", "Contract countersigned · all set")}</div>
+    ${act}<div class="row-btns" style="margin-top:14px"><button class="btn btn-dark btn-sm" id="mQuote">🖨 Print quotation</button><button class="btn btn-line btn-sm" id="mOther">Look up another booking</button><button class="btn btn-line btn-sm" onclick="mineDlg.close()">Close</button></div>`;
+}
+async function lookupMine() {
+  try { const r = K.API_URL ? await (await fetch(K.API_URL, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify({action: "lookup", id: MINE.id, contact: MINE.contact})})).json() : {ok: false, error: "Preview mode"};
+    if (r.ok) { MINE.d = r; try { localStorage.setItem("kvMine", JSON.stringify({id: MINE.id, contact: MINE.contact})); } catch (x) {} renderMine(); } else renderMine(r.error);
+  } catch (x) { renderMine("Couldn't connect. Please try again."); }
+}
+window.CREDIT_CLIENT_CFG = {api: K.API_URL, who: () => ({id: MINE.id, contact: MINE.contact}), reload: () => lookupMine()};
+function openMine() { if (!MINE.id) { try { Object.assign(MINE, JSON.parse(localStorage.getItem("kvMine") || "{}")); } catch (x) {} } MINE.d = null; renderMine(); if (!mineDlg.open) mineDlg.showModal(); if (MINE.id && MINE.contact) { $("#mGo").textContent = "Loading…"; lookupMine(); } }
+document.addEventListener("click", e => {
+  const m = e.target.closest("[data-mine]"); if (m) { e.preventDefault(); if ($("#planner").classList.contains("open")) closePlanner(); openMine(); return; }
+  if (e.target.closest("#mGo")) { MINE.id = $("#mId").value.trim().toUpperCase(); MINE.contact = $("#mWho").value.trim(); e.target.textContent = "Searching…"; lookupMine(); }
+  if (e.target.closest("#mQuote")) { try { localStorage.setItem("kvQuoteReq", JSON.stringify({id: MINE.id, contact: MINE.contact})); } catch (x) {} window.open("quote.html?id=" + encodeURIComponent(MINE.id), "_blank"); return; }
+  if (e.target.closest("#mOther")) { MINE = {id: "", contact: "", d: null}; try { localStorage.removeItem("kvMine"); } catch (x) {} renderMine(); }
+});
+if (location.hash === "#mybooking") setTimeout(openMine, 300);
+window.addEventListener("hashchange", () => { if (location.hash === "#mybooking") openMine(); });
+
+const visitDlg = $("#visitDlg");
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-visit]")) { renderVisit(); if (!visitDlg.open) visitDlg.showModal(); return; }
+  const pv = e.target.closest("[data-plan-venue]"); if (pv) return openPlanner({});
+  const pd = e.target.closest("[data-plan-date]"); if (pd) return openPlanner({date: pd.dataset.planDate});
+  if (e.target.closest("[data-plan]")) openPlanner({});
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#planner").classList.contains("open")) closePlanner(); });
+
+
+document.addEventListener("click", e => {
+  const pv = e.target.closest("[data-plan-venue]"); if (pv) { e.stopPropagation(); setTab("event"); location.hash = "#top"; $("#sDate").focus(); return; }
+  if (e.target.closest("[data-plan-stay]")) { e.stopPropagation(); setTab("villa"); location.hash = "#top"; $("#sDate").focus(); return; }
+  if (e.target.closest("[data-plan-shoot]")) { e.stopPropagation(); setTab("shoot"); location.hash = "#top"; $("#sDate").focus(); return; }
+}, true);
+
+
+/* ---- Kastelo Verde booking "Opening soon" — switched on/off from the admin page (falls back to config.js BOOKING_OPEN) ---- */
+let KV_CLOSED = !!(window.KV && KV.BOOKING_OPEN === false);
+const soonDlg = $("#soonDlg");
+function soon() {
+  const C = KV.CONTACT || {}, fb = KV.MESSENGER || C.facebook || "#", tel = String(C.phone || "").replace(/[^\d+]/g, "");
+    $("#soonIn").innerHTML = `<button class="x" style="float:right;background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:var(--muted)" data-soonx aria-label="Close">×</button>
+      <span class="chip-tag gold">Opening soon</span>
+      <h3 style="margin-top:10px">Online booking for Kastelo Verde is opening soon</h3>
+      <p style="color:var(--muted);font-size:14.5px;margin-top:6px">You'll soon be able to request your date for our halls, chapel, gardens and villas right here. For now, message or call us to plan your event, or come see the estate on a free site visit.</p>
+      <div class="row-btns" style="margin-top:12px"><a class="btn btn-brand" href="${esc(fb)}" target="_blank" rel="noopener">Message us</a>${tel ? `<a class="btn btn-line" href="tel:${esc(tel)}">Call ${esc(C.phone)}</a>` : ""}<button class="btn btn-line" data-visit data-soonx>Free site visit</button></div>
+      <p style="margin-top:20px;font-weight:700">Open for booking now</p>
+      <div class="soon-open">
+        <a href="cafe.html" style="background:#4B5530;color:#F3E6CF">☕<span>Café Josefina<small>Table reservations, event hall &amp; catering</small></span></a>
+        <a href="heyfina.html" style="background:#B9787A;color:#fff">💅<span>Hey Fina Beauty Lounge<small>Book an appointment</small></span></a>
+        <a href="https://thecraftcentralph.netlify.app/" style="background:#2A301D;color:#F2E8D0">🍸<span>The Craft Central<small>Mobile bar for your event</small></span></a>
+      </div>`;
+    if (!soonDlg.open) soonDlg.showModal();
+}
+soonDlg.addEventListener("click", e => { if (e.target === soonDlg || e.target.closest("[data-soonx]")) soonDlg.close(); });
+const _openPlanner = openPlanner;
+openPlanner = pre => KV_CLOSED ? soon() : _openPlanner(pre);   // every way into the booking form (catering-only quotes stay open: Café Josefina)
+document.addEventListener("click", e => {
+  if (KV_CLOSED && e.target.closest("[data-plan],[data-plan-date]") && !e.target.closest("[data-nltalk]")) { e.preventDefault(); e.stopImmediatePropagation(); soon(); }
+}, true);
+const SOON_TXT = [   // [element, closed text, open text (saved on first run)]
+  [".hero .sub", "Chapel, function halls, gardens and private villas on one estate in Capas, Tarlac. Browse dates and prices now. Online booking opens soon."],
+  [".banner .txt .chip-tag", "Coming soon · Online booking"], [".banner .txt h3", "Book your date online, soon"],
+  [".banner .txt p", "We're getting online booking ready for Kastelo Verde. Soon you'll be able to pick your venue and date and send a request right here. Until then, message or call us, or book a free site visit."],
+  [".banner .txt [data-plan]", "Ways to book now"]
+].map(([sel, t]) => { const el = $(sel); return el ? [el, t, el.innerHTML] : null; }).filter(Boolean);
+const perkB = [...document.querySelectorAll(".perk b")].find(b => b.textContent === "Request to book"), perkS = perkB && perkB.nextElementSibling, perkOrig = perkB && [perkB.textContent, perkS.textContent];
+const noteS = [...document.querySelectorAll(".s-note span")].find(x => /Free booking request/.test(x.textContent)), noteOrig = noteS && noteS.textContent;
+function setSoon(closed) {
+  KV_CLOSED = !!closed;
+  let chip = $(".hero .soon-chip");
+  if (KV_CLOSED && !chip) $(".hero .wrap").insertAdjacentHTML("afterbegin", `<span class="soon-chip"><i></i>Online booking opening soon</span>`);
+  if (!KV_CLOSED && chip) chip.remove();
+  SOON_TXT.forEach(([el, t, o]) => { if (KV_CLOSED) el.textContent = t; else el.innerHTML = o; });
+  if (perkB) { perkB.textContent = KV_CLOSED ? "Online booking" : perkOrig[0]; perkS.textContent = KV_CLOSED ? "Opening soon" : perkOrig[1]; }
+  if (noteS) noteS.textContent = KV_CLOSED ? "Online booking opening soon" : noteOrig;
+  if ($("#results").classList.contains("show")) runSearch(false);
+}
+setSoon(KV_CLOSED);
+window.kvSoon = soon;
+renderStatic(); renderCal();
+loadTcc(); loadOcc().then(() => { renderCal(); if ($("#results").classList.contains("show")) runSearch(false); });
+setInterval(() => { if (!document.hidden) loadOcc().then(renderCal); }, 60000);
+</script>
+<script src="chat-kb.js"></script>
+<style>
+/* newsletter letter */
+.nl{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(8,32,25,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.nl.open{display:flex}
+.nl-wrap{position:relative;width:min(560px,100%);padding-bottom:150px}
+.nl-env{position:absolute;left:-3%;right:-3%;bottom:0;height:300px;background:linear-gradient(160deg,#2E7A62,#0E4A3A);border:1px solid rgba(243,227,181,.45);border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden}
+.nl-env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent 49.6%,rgba(243,227,181,.35) 50%,transparent 50.4%),linear-gradient(to top left,transparent 49.6%,rgba(243,227,181,.35) 50%,transparent 50.4%)}
+.nl-seal{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#E9CF86,#B08D46 70%);border:2px solid rgba(255,255,255,.4);color:#0E4A3A;font:600 18px var(--serif);letter-spacing:.06em;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 6px 14px rgba(0,0,0,.3)}
+.nl-card{position:relative;z-index:2;background:#FBF8EF;background-image:repeating-linear-gradient(0deg,rgba(14,74,58,.025) 0 1px,transparent 1px 3px);padding:14px;box-shadow:0 18px 40px rgba(0,0,0,.25);animation:nlUp .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes nlUp{from{transform:translateY(120px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.nl-card{animation:none}}
+.nl-in{border:1px solid rgba(176,141,70,.45);padding:30px 34px 24px;text-align:center;color:var(--ink)}
+.nl-x{position:absolute;top:22px;right:24px;background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--brand);padding:6px}
+.nl-brand{font-family:var(--serif);font-size:30px;letter-spacing:.04em;color:var(--brand);padding-bottom:14px;border-bottom:1px solid rgba(176,141,70,.5)}
+.nl-eye{margin-top:22px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold3);font-weight:700}
+.nl h2{font-family:var(--serif);font-weight:500;font-size:clamp(36px,7.5vw,50px);margin:12px 0 12px;line-height:1.02;color:var(--brand)}
+.nl p{font-size:15px;line-height:1.7;margin:0 auto;max-width:420px;color:var(--text)}
+.nl-form{display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--brand);margin:28px 0 8px}
+.nl-form input{flex:1;min-width:0;border:0;background:transparent;font:600 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:14px 0;color:var(--ink)}
+.nl-form input::placeholder{color:rgba(15,27,23,.5)}
+.nl-form input:focus{outline:none}
+.nl-form button{background:none;border:0;font:800 13px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brand);cursor:pointer;padding:14px 0;white-space:nowrap}
+.nl-msg{min-height:22px;font-size:13px}
+.nl-talk{display:inline-block;margin-top:12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--brand);text-decoration:none;border-bottom:1.5px solid var(--gold3);padding-bottom:6px;cursor:pointer}
+.nl-snooze{margin-top:12px;background:none;border:0;padding:6px 4px;font:500 12.5px var(--sans);color:var(--muted);text-decoration:underline;cursor:pointer}
+.nl-fine{margin-top:16px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.8}
+.nl-fine button{background:none;border:0;padding:0;font:inherit;letter-spacing:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.nl-priv{display:none;text-transform:none;letter-spacing:0;font-size:12.5px;margin-top:8px}
+.nl-priv.show{display:block}
+.nl .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:520px){.nl-in{padding:26px 18px 20px}.nl-form{flex-direction:column;align-items:stretch;border:0}.nl-form input{border-bottom:1.5px solid var(--brand);text-align:center}.nl-form button{padding:12px 0}}
+</style>
+<div class="nl" id="nl" role="dialog" aria-modal="true" aria-labelledby="nlTitle"><div class="nl-wrap"><div class="nl-env" aria-hidden="true"></div><div class="nl-seal" aria-hidden="true">KV</div>
+  <div class="nl-card"><div class="nl-in">
+    <button class="nl-x" type="button" aria-label="Close" data-nlx>×</button>
+    <div class="nl-brand">Kastelo Verde</div>
+    <div class="nl-eye">A letter from the castle</div>
+    <h2 id="nlTitle">A little note,<br><em>just for you.</em></h2>
+    <p>Open dates, private invitations, and offers worth opening. Sent occasionally, always thoughtfully.</p>
+    <form class="nl-form" id="nlForm" novalidate><label for="nlEmail" class="vh">Email address</label><input id="nlEmail" type="email" autocomplete="email" placeholder="Email address" required><button>Join the list</button></form>
+    <div class="nl-msg" id="nlMsg" role="status"></div>
+    <a class="nl-talk" data-nltalk data-plan>Planning an event? Let’s talk</a>
+    <div><button type="button" class="nl-snooze" data-nlsnooze>Don’t show this for 24 hours</button></div>
+    <div class="nl-fine">By joining, you agree to marketing emails. Unsubscribe anytime. <button type="button" id="nlPrivBtn">Privacy notice</button>.
+      <div class="nl-priv" id="nlPriv">We only use your email to send Kastelo Verde news and offers. We never sell or share it. To unsubscribe, reply “unsubscribe” to any email or message us on Facebook.</div></div>
+  </div></div>
+</div></div>
+<script>
+(function(){
+  const K=window.KV||{}, N=K.NEWSLETTER||{}; if(N.ENABLED===false) return;
+  const nl=document.getElementById("nl"), form=document.getElementById("nlForm"), msg=document.getElementById("nlMsg"), inp=document.getElementById("nlEmail");
+  let seen=false; try{ seen=localStorage.getItem("kvNl")==="joined" || sessionStorage.getItem("kvNlClosed")==="1" || Date.now() < +(localStorage.getItem("kvNlSnooze")||0); }catch(e){}
+  if(new URLSearchParams(location.search).get("letter")==="1") seen=false;
+  let last=null;
+  const busy=()=>{ const p=document.getElementById("planner"); return p&&p.classList.contains("open"); };
+  function open(){ if(nl.classList.contains("open")||busy()) return; last=document.activeElement; nl.classList.add("open"); document.body.style.overflow="hidden"; setTimeout(()=>inp.focus({preventScroll:true}),250); }
+  function close(){ try{ sessionStorage.setItem("kvNlClosed","1"); }catch(e){} nl.classList.remove("open"); if(!busy()) document.body.style.overflow=""; if(last&&last.focus) last.focus({preventScroll:true}); }
+  window.openLetter=open;
+  if(!seen){
+    const start=()=>{
+      const t=setTimeout(open,(N.DELAY_SECONDS!=null?N.DELAY_SECONDS:3)*1000);
+      const onScroll=()=>{ if(window.scrollY>(document.body.scrollHeight-innerHeight)*0.25){ clearTimeout(t); removeEventListener("scroll",onScroll); open(); } };
+      addEventListener("scroll",onScroll,{passive:true});
+    };
+    if(window.KV_WELCOME) addEventListener("kv:welcomed",start,{once:true}); else start();
+  }
+  nl.addEventListener("click",e=>{
+    if(e.target===nl||e.target.closest("[data-nlx]")) return close();
+    if(e.target.closest("[data-nlsnooze]")){ try{ localStorage.setItem("kvNlSnooze",String(Date.now()+24*3600*1000)); }catch(x){} return close(); }
+    if(e.target.closest("[data-nltalk]")) close();   // the page's own [data-plan] handler then opens the planner
+  });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&nl.classList.contains("open")) close(); });
+  document.getElementById("nlPrivBtn").onclick=()=>document.getElementById("nlPriv").classList.toggle("show");
+  form.addEventListener("submit",async e=>{
+    e.preventDefault(); const email=inp.value.trim(), btn=form.querySelector("button");
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)){ msg.style.color="var(--red)"; msg.textContent="Please enter a valid email address."; return; }
+    btn.disabled=true; btn.textContent="Sending…"; msg.textContent="";
+    try{
+      if(!K.API_URL) throw new Error("preview");
+      const r=await fetch(K.API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"subscribe",email,source:"Website letter"})});
+      const j=await r.json(); if(!j.ok) throw new Error(j.error||"error");
+      try{ localStorage.setItem("kvNl","joined"); }catch(x){}
+      form.outerHTML=`<p style="margin:28px auto 8px;font-family:var(--serif);font-size:26px;color:var(--brand)">${j.already?"You're already on the list.":"Thank you. Your first letter is on its way soon."}</p>`;
+    }catch(err){ btn.disabled=false; btn.textContent="Join the list"; msg.style.color="var(--red)"; msg.textContent=err.message==="preview"?"Preview mode: sign-ups aren't saved yet.":"We couldn't add you just now. Please try again."; }
+  });
+})();
+</script>
+<script src="chat.js"></script>
+<script src="credit-client.js"></script>
+<script>window.PWA_BAR={"id": "kv-site", "bg": "#0B1D21", "fg": "#E9D9A6", "name": "Kastelo Verde", "title": "Get the Kastelo Verde app", "text": "Add it to your home screen. Opens full screen, no app store needed.", "icon": "assets/app/icon-192.png", "desktop": false};</script>
+<script src="pwa.js" defer></script>
+</body>
+</html>

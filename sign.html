@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<title>Review &amp; sign your contract</title>
+<script src="config.js"></script>
+<style>
+:root{--dark:#0B2B26;--accent:#C9A24B;--bg:#F4F6F5;--line:#E2E6E4;--muted:#66746E;--red:#B3402C;--ok:#1C7A4E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:#1E2B26;font-size:15px;line-height:1.55;padding-bottom:90px}
+header{background:var(--dark);color:#F3E9C9;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header b{font-size:18px;letter-spacing:.01em}
+header span{font-size:12px;opacity:.8}
+main{max-width:820px;margin:0 auto;padding:16px}
+.paper{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.paper h2{font-size:15px;margin:18px 0 8px}
+.paper table{border-collapse:collapse;width:100%;font-size:14px;margin-bottom:6px}
+.paper th,.paper td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.paper ol{padding-left:20px;font-size:13.5px}.paper li{margin-bottom:6px}
+.paper .muted{color:var(--muted);font-size:13px}
+.status{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#EEF2F0;margin-bottom:10px}
+.status.ok{background:#E2F3E9;color:var(--ok)}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px}
+.box h3{font-size:18px;margin-bottom:6px}
+label.f{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+input.inp,select.inp{width:100%;height:50px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;background:#fff}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px}
+.agree input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--dark)}
+.pad{position:relative;border:1.5px dashed #B9C5C0;border-radius:12px;background:#FCFDFC;touch-action:none}
+.pad canvas{display:block;width:100%;height:180px;border-radius:12px}
+.pad .ph{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#AAB5B0;pointer-events:none;font-size:14px}
+.pad .clr{position:absolute;right:8px;top:8px;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 9px;cursor:pointer}
+.btn{width:100%;height:54px;border:0;border-radius:12px;background:var(--dark);color:#F3E9C9;font:inherit;font-weight:700;font-size:16px;margin-top:16px;cursor:pointer}
+.btn[disabled]{opacity:.5}
+.err{color:var(--red);font-size:14px;margin-top:10px;min-height:20px}
+.signed{display:flex;gap:10px;align-items:center;font-size:14px;margin-top:6px}
+.center{text-align:center;padding:40px 10px}
+.center h3{font-size:22px;margin:10px 0 6px}
+a{color:var(--dark)}
+</style><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1D21">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kastelo Verde">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head><body>
+<header><b id="brand">Contract</b><span id="cid"></span></header>
+<main id="app"><div class="center">Loading your contract…</div></main>
+<script>
+const CFG = window.KV || window.TCC_CONFIG || {}, API = CFG.API_URL;
+const isTCC = !window.KV && !!window.TCC_CONFIG;
+if (isTCC) { document.documentElement.style.setProperty("--dark", "#2A301D"); }
+const q = new URLSearchParams(location.search), CID = q.get("c"), TOKEN = q.get("t"), ADMIN = q.get("admin") === "1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let KEY = ""; try { KEY = localStorage.getItem("signKey") || ""; } catch (e) {}
+let D = null;
+async function post(body) { return (await fetch(API, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(body)})).json(); }
+async function load() {
+  if (!API || !CID) { $("#app").innerHTML = `<div class="center"><h3>Link not valid</h3><p>Please use the link from your email.</p></div>`; return; }
+  try {
+    if (ADMIN) { if (!KEY) return askKey(); D = await post({action:"contractAdmin", c: CID, key: KEY}); if (!D.ok && /key/i.test(D.error || "")) { KEY = ""; return askKey(D.error); } }
+    else { try { D = await post({action: "contractView", c: CID, t: TOKEN || ""}); }   // same request type as the rest of the site
+      catch (e1) { await new Promise(r => setTimeout(r, 1500)); D = await post({action: "contractView", c: CID, t: TOKEN || ""}); } }   // one automatic retry
+  } catch (e) { $("#app").innerHTML = `<div class="center"><h3>Couldn't connect</h3><p>Please check your internet and try again.</p><p><button class="btn" onclick="location.reload()">Try again</button></p><p style="font-size:12px;color:#888">${esc(String(e && e.message || e))}</p></div>`; return; }
+  if (!D.ok) { $("#app").innerHTML = `<div class="center"><h3>${esc(D.error || "Something went wrong")}</h3></div>`; return; }
+  render();
+}
+function askKey(err) {
+  $("#app").innerHTML = `<div class="box" style="max-width:420px;margin:30px auto"><h3>Staff sign-in</h3><p class="muted">Enter your admin key to countersign.</p><input class="inp" id="k" type="password" placeholder="Admin key" style="margin-top:12px"><p class="err">${esc(err || "")}</p><button class="btn" id="go">Continue</button></div>`;
+  $("#go").onclick = () => { KEY = $("#k").value.trim(); try { localStorage.setItem("signKey", KEY); } catch (e) {} load(); };
+}
+function render() {
+  $("#brand").textContent = D.brand; $("#cid").textContent = D.id; document.title = D.title + " · " + D.brand;
+  const st = D.status === "Fully Signed" ? `<span class="status ok">✓ Fully signed</span>` : D.status === "Client Signed" ? `<span class="status">Signed by client · waiting for ${esc(D.brand)}</span>` : `<span class="status">Waiting for your signature</span>`;
+  let h = `${st}<div class="paper"><h2 style="margin-top:0;font-size:18px">${esc(D.title)}</h2><p class="muted">Booking ${esc(D.ref)}</p>${D.body}
+    ${D.clientSigned ? `<div class="signed">✍️ Signed by <b>${esc(D.clientSigned.name)}</b> · ${esc(D.clientSigned.at)}</div>` : ""}
+    ${D.adminSigned ? `<div class="signed">✍️ Countersigned by <b>${esc(D.adminSigned.name)}</b> for ${esc(D.brand)} · ${esc(D.adminSigned.at)}</div>` : ""}</div>`;
+  if (!ADMIN && D.status === "Sent") h += `<div class="box"><h3>Sign this agreement</h3><p class="muted">Please read the whole agreement above first.</p>
+      <label class="f" for="nm">Your full name</label><input class="inp" id="nm" autocomplete="name" value="${esc(D.client)}">
+      <label class="f">Your signature</label>${pad()}
+      <label class="agree"><input type="checkbox" id="ag"><span>I have read and agree to all the terms and conditions of this agreement, and I accept that my electronic signature is as binding as a handwritten one.</span></label>
+      <p class="err" id="err"></p><button class="btn" id="send">Sign agreement</button></div>`;
+  else if (!ADMIN && D.status === "Client Signed") h += `<div class="box center"><h3>Thank you! ✍️</h3><p>We'll countersign and email your final copy shortly.</p></div>`;
+  else if (D.status === "Fully Signed") h += `<div class="box center"><h3>All done ✅</h3><p>${D.pdf && ADMIN ? `<a href="${esc(D.pdf)}" target="_blank" rel="noopener">Open the signed PDF</a>` : "The signed copy was sent by email."}</p></div>`;
+  else if (ADMIN && D.status === "Sent") h += `<div class="box center"><h3>Waiting for the client</h3><p>You can sign once the client has signed. We'll email you.</p></div>`;
+  else if (ADMIN && D.status === "Client Signed") h += `<div class="box"><h3>Countersign for ${esc(D.brand)}</h3>
+      <label class="f" for="who">Signing as</label><select class="inp" id="who"><option value="">Choose your name…</option>${(D.signers || []).map(n => `<option>${esc(n)}</option>`).join("")}</select>
+      <label class="f">Your signature</label>${pad()}<p class="err" id="err"></p><button class="btn" id="send">Countersign &amp; send to client</button></div>`;
+  $("#app").innerHTML = h; setupPad();
+  const send = $("#send"); if (send) send.onclick = submit;
+}
+function pad() { return `<div class="pad"><canvas id="cv"></canvas><span class="ph" id="ph">Sign here with your finger</span><button class="clr" id="clr" type="button">Clear</button></div>`; }
+let drawn = 0;
+function setupPad() {
+  const cv = $("#cv"); if (!cv) return; const r = cv.getBoundingClientRect(), dpr = Math.max(1, window.devicePixelRatio || 1);
+  cv.width = r.width * dpr; cv.height = 180 * dpr; const x = cv.getContext("2d"); x.scale(dpr, dpr);
+  x.lineWidth = 2.4; x.lineCap = "round"; x.lineJoin = "round"; x.strokeStyle = "#111"; let on = false, lx = 0, ly = 0; drawn = 0;
+  const pos = e => { const b = cv.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+  cv.onpointerdown = e => { on = true; [lx, ly] = pos(e); cv.setPointerCapture(e.pointerId); $("#ph").style.display = "none"; };
+  cv.onpointermove = e => { if (!on) return; const [nx, ny] = pos(e); x.beginPath(); x.moveTo(lx, ly); x.lineTo(nx, ny); x.stroke(); drawn += Math.hypot(nx - lx, ny - ly); lx = nx; ly = ny; };
+  cv.onpointerup = cv.onpointercancel = () => { on = false; };
+  $("#clr").onclick = () => { x.clearRect(0, 0, cv.width, cv.height); drawn = 0; $("#ph").style.display = ""; };
+}
+async function submit() {
+  const err = $("#err"), b = $("#send"); err.textContent = "";
+  if (drawn < 60) { err.textContent = "Please draw your signature in the box."; return; }
+  const sig = $("#cv").toDataURL("image/png");
+  let body;
+  if (ADMIN) { if (!$("#who").value) { err.textContent = "Please choose your name."; return; } body = {action:"signAdmin", c: CID, key: KEY, name: $("#who").value, sig}; }
+  else { if ($("#nm").value.trim().length < 3) { err.textContent = "Please type your full name."; return; } if (!$("#ag").checked) { err.textContent = "Please tick the box to agree."; return; }
+    body = {action:"signClient", c: CID, t: TOKEN, name: $("#nm").value.trim(), agree: true, sig}; }
+  b.disabled = true; b.textContent = "Signing…";
+  try { const r = await post(body); if (r.ok) { window.scrollTo(0, 0); load(); } else { err.textContent = r.error || "Please try again."; b.disabled = false; b.textContent = ADMIN ? "Countersign & send to client" : "Sign agreement"; } }
+  catch (e) { err.textContent = "Couldn't connect. Please try again."; b.disabled = false; }
+}
+load();
+</script><script>window.PWA_BAR={"id":"skip"};</script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+</body></html>

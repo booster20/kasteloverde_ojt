@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imang Aping's House of Ube · Café Josefina</title>
+<meta name="description" content="Before there was a café, there was her ube. The story of Imang Aping's ube halaya and the House of Ube collection at Café Josefina, Kastelo Verde, Capas, Tarlac.">
+<meta property="og:title" content="Imang Aping's House of Ube">
+<meta property="og:description" content="Before there was a café, there was her ube.">
+<meta property="og:image" content="assets/ube/imang-aping.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Homemade+Apple&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* A family album left open on the kitchen table: aged paper, taped photographs, recipe cards, a home movie. */
+:root{
+  --paper:#F1E6D2; --paper-2:#E8D9BE; --card:#FBF5E9; --ink:#2E2228; --muted:#6F5E5A;
+  --ube:#5B3A6E; --ube-deep:#2A1631; --ube-mist:#B9A2C9; --rust:#9C5B3B; --gold:#B48A4E;
+  --display:"DM Serif Display",Georgia,"Times New Roman",serif; --hand:"Homemade Apple","Bradley Hand","Segoe Script",cursive; --body:"Lora",Georgia,serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  color-scheme:light;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.75;background:var(--paper) var(--grain);}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(70,40,20,.16));}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--ube-deep);margin:0;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,58px)}
+p{margin:0 0 16px;max-width:62ch}
+.hand{font-family:var(--hand);font-weight:400;line-height:1.5}
+.chapter{display:flex;align-items:center;gap:14px;font-family:var(--body);font-style:italic;color:var(--rust);font-size:16px;letter-spacing:.06em;margin-bottom:12px}
+.chapter::after{content:"";height:1px;width:80px;background:currentColor;opacity:.5}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 24px;font:600 15px/1 var(--body);text-decoration:none;border:1.5px solid var(--ube-deep);color:var(--ube-deep);background:transparent;cursor:pointer}
+.btn.solid{background:var(--ube-deep);color:var(--paper)}
+.btn svg{width:16px;height:16px}
+
+/* top */
+.top{position:sticky;top:0;z-index:20;background:rgba(241,230,210,.9);backdrop-filter:blur(8px);border-bottom:1px solid rgba(46,34,40,.12)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.top .mark{font-family:var(--display);font-size:22px;text-decoration:none;color:var(--ube-deep)}
+.top .mark i{font-family:var(--hand);font-style:normal;font-size:14px;color:var(--rust);margin-left:8px}
+.top nav{display:flex;gap:22px;align-items:center;font-size:15px}
+.top nav a{text-decoration:none;color:var(--muted)}.top nav a:hover{color:var(--ube-deep)}
+.top nav .btn{padding:8px 16px;font-size:14px}
+
+/* photos */
+.photo{background:var(--card);padding:12px 12px 46px;box-shadow:0 1px 1px rgba(0,0,0,.08),0 14px 30px rgba(60,35,20,.22);position:relative;margin:0}
+.photo img{width:100%;height:auto;object-fit:cover;filter:sepia(.22) saturate(.85) contrast(1.02)}
+.photo figcaption{position:absolute;left:12px;right:12px;bottom:10px;text-align:center;font-family:var(--hand);font-size:15px;color:var(--ink)}
+.tape{position:absolute;width:110px;height:30px;background:rgba(222,205,170,.75);box-shadow:0 1px 2px rgba(0,0,0,.08);top:-14px;left:50%;margin-left:-55px;transform:rotate(-4deg);z-index:2}
+.corner{position:absolute;width:26px;height:26px;border:2px solid rgba(46,34,40,.55);z-index:2}
+.corner.tl{top:6px;left:6px;border-right:0;border-bottom:0}.corner.br{bottom:40px;right:6px;border-left:0;border-top:0}
+
+/* hero */
+.hero{padding:70px 0 90px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .pre{font-family:var(--hand);color:var(--rust);font-size:20px;margin-bottom:8px}
+.hero h1{font-size:clamp(50px,7.2vw,96px);letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--ube)}
+.hero .lede{font-size:20px;color:var(--muted);margin:22px 0 30px;font-style:italic}
+.stack{position:relative;min-height:560px}
+.stack .p1{position:absolute;right:4%;top:0;width:min(400px,80%);transform:rotate(3deg);z-index:2}
+.stack .p1 img{aspect-ratio:3/4}
+.stack .p2{position:absolute;left:0;bottom:6px;width:min(220px,46%);transform:rotate(-7deg);z-index:3;padding:9px 9px 34px}
+.stack .p2 img{aspect-ratio:1/1;filter:sepia(.1) saturate(.9)}
+.stack .note{position:absolute;right:-2%;bottom:18px;width:220px;transform:rotate(-4deg);z-index:4!important;background:#FFFBEF;padding:16px 18px;box-shadow:0 8px 20px rgba(60,35,20,.18);font-family:var(--hand);font-size:15px;color:#3b2e3a;z-index:1;background-image:repeating-linear-gradient(transparent 0 25px,rgba(91,58,110,.18) 25px 26px)}
+.stack .note b{display:block;font-weight:400;color:var(--rust)}
+
+/* dedication */
+.dedication{padding:20px 0 100px}
+.letter{max-width:820px;margin:0 auto;background:var(--card) var(--grain);padding:56px clamp(24px,6vw,72px);box-shadow:0 20px 50px rgba(60,35,20,.18);position:relative;transform:rotate(-.4deg)}
+.letter::before{content:"";position:absolute;inset:12px;border:1px solid rgba(180,138,78,.45);pointer-events:none}
+.letter .big{font-family:var(--display);font-size:clamp(32px,4.4vw,48px);color:var(--ube-deep);line-height:1.15;margin:0 0 24px;max-width:none}
+.letter .big em{color:var(--ube)}
+.letter .sig{font-family:var(--hand);color:var(--rust);font-size:18px;margin-top:10px}
+
+/* story */
+.story{background:var(--paper-2) var(--grain);padding:100px 0;border-top:1px solid rgba(46,34,40,.1);border-bottom:1px solid rgba(46,34,40,.1)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:44px}
+.rcard{background:#FFFBF1;padding:22px 22px 26px;position:relative;box-shadow:0 10px 24px rgba(60,35,20,.16);background-image:linear-gradient(transparent 52px,rgba(156,91,59,.45) 52px 53px,transparent 53px),repeating-linear-gradient(transparent 0 27px,rgba(91,58,110,.13) 27px 28px);background-position:0 0,0 60px}
+.rcard:nth-child(odd){transform:rotate(-1.2deg)}.rcard:nth-child(even){transform:rotate(1deg);margin-top:18px}
+.rcard .ico{width:34px;height:34px;color:var(--rust);margin-bottom:10px}
+.rcard small{display:block;font-family:var(--hand);color:var(--rust);font-size:14px;margin-bottom:6px}
+.rcard h3{font-size:26px;margin-bottom:8px}
+.rcard p{font-size:15.5px;color:var(--muted);margin:0}
+
+/* film / video */
+.film{background:var(--ube-deep);color:#EADFEF;padding:100px 0;position:relative;overflow:hidden}
+.film::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.9;pointer-events:none}
+.film .wrap{position:relative}
+.film h2{color:#F6EEDF}.film .chapter{color:#D9B98A}
+.film .intro{color:#CDBBD8;font-size:18px;font-style:italic;margin-top:12px}
+.reel{margin-top:40px;position:relative;background:#140A17;padding:30px 46px;border-radius:6px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.reel::before,.reel::after{content:"";position:absolute;top:0;bottom:0;width:30px;background:repeating-linear-gradient(#140A17 0 10px,#F1E6D2 10px 22px,#140A17 22px 34px);background-size:14px 34px;background-repeat:repeat-y;background-position:center}
+.reel::before{left:8px}.reel::after{right:8px}
+.screen{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:2px}
+.screen video{width:100%;height:100%;display:block;background:#000;object-fit:contain}
+.poster{position:absolute;inset:0;border:0;padding:0;cursor:pointer;background:#000;display:block;width:100%}
+.poster img{width:100%;height:100%;object-fit:cover;filter:sepia(.35) saturate(.75) brightness(.72) contrast(1.05)}
+.poster .shade{position:absolute;inset:0;background:radial-gradient(80% 80% at 50% 50%,transparent 40%,rgba(0,0,0,.55))}
+.poster .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:14px;color:#F6EEDF}
+.poster .play span{width:86px;height:86px;border-radius:50%;border:1.5px solid rgba(246,238,223,.8);display:grid;place-items:center;background:rgba(42,22,49,.45);backdrop-filter:blur(2px);transition:transform .25s}
+.poster .play span svg{width:30px;height:30px;margin-left:5px}
+.poster:hover .play span{transform:scale(1.07)}
+.poster .play b{font-family:var(--hand);font-weight:400;font-size:20px}
+.poster .dur{position:absolute;right:16px;bottom:14px;font:600 13px/1 var(--body);color:#F6EEDF;background:rgba(0,0,0,.5);padding:6px 10px;border-radius:999px}
+.poster .lbl{position:absolute;left:18px;top:16px;font-family:var(--hand);color:#F6EEDF;font-size:15px;opacity:.9}
+.film-foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;font-size:15px;color:#CDBBD8}
+.film-foot a,.film-foot button{color:#F6EEDF;background:none;border:0;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0}
+
+/* collection */
+.collection{padding:110px 0 90px}
+.menu-head{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;margin-bottom:46px}
+.menu-head p{color:var(--muted);font-style:italic}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 34px}
+.dish{position:relative}
+.dish .photo{padding:10px 10px 12px}
+.dish .photo img{aspect-ratio:4/3.2}
+.dish:nth-child(3n+1) .photo{transform:rotate(-1.6deg)}.dish:nth-child(3n+2) .photo{transform:rotate(1.2deg)}.dish:nth-child(3n) .photo{transform:rotate(-.6deg)}
+.dish .no{position:absolute;top:-16px;right:-6px;z-index:3;width:46px;height:46px;border-radius:50%;background:var(--ube-deep);color:var(--paper);display:grid;place-items:center;font-family:var(--display);font-size:18px;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.dish .tag{font-family:var(--hand);color:var(--rust);font-size:14.5px;margin-top:18px}
+.dish h3{font-size:25px;margin:4px 0 6px}
+.dish p{font-size:15.5px;color:var(--muted);margin:0}
+.dish.original{grid-column:1/-1;display:grid;grid-template-columns:1.05fr 1fr;gap:46px;align-items:center;background:var(--card) var(--grain);padding:34px;box-shadow:0 18px 44px rgba(60,35,20,.16);margin-bottom:10px}
+.dish.original .photo{transform:rotate(-2deg)}
+.dish.original h3{font-size:clamp(34px,4vw,46px)}
+.dish.original .tag{font-size:18px;margin-top:0}
+.dish.original p{font-size:17px}
+.dish.original .no{left:18px;right:auto;top:18px}
+.stamp{display:inline-block;margin-top:16px;border:2px solid var(--rust);color:var(--rust);font:600 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;padding:8px 12px;transform:rotate(-3deg)}
+.soon .ph{aspect-ratio:4/3.2;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#EEE2CB 0 14px,#E6D6BA 14px 28px);color:var(--ube-deep);text-align:center}
+.soon .ph div{background:rgba(251,245,233,.92);padding:16px 18px;border:1.5px dashed var(--ube);transform:rotate(-3deg)}
+.soon .ph b{display:block;font-family:var(--display);font-size:22px;font-weight:400}.soon .ph span{font-family:var(--hand);font-size:14px;color:var(--rust)}
+.soon .new{position:absolute;top:-12px;left:-8px;z-index:3;background:var(--rust);color:#fff;font:600 11.5px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:7px 10px;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.18)}
+
+/* album */
+.album{background:#3A2A2E;padding:100px 0;position:relative}
+.album::before{content:"";position:absolute;inset:0;background:var(--grain);opacity:.7;pointer-events:none}
+.album .wrap{position:relative}
+.album h2{color:#F3E8D6}.album .chapter{color:#D9B98A}
+.page{margin-top:40px;background:#1E1416;padding:46px 40px;display:grid;grid-template-columns:repeat(12,1fr);gap:26px;box-shadow:inset 0 0 60px rgba(0,0,0,.5)}
+.page .photo{background:#F4ECDD}
+.page .a{grid-column:span 4;transform:rotate(-2.5deg)}.page .b{grid-column:span 4;transform:rotate(1.8deg);margin-top:36px}.page .c{grid-column:span 4;transform:rotate(-1deg)}
+.page .d{grid-column:2/span 5;transform:rotate(1.4deg)}.page .e{grid-column:span 5;transform:rotate(-1.6deg);margin-top:26px}
+.page .a img{aspect-ratio:3/4}.page .b img,.page .c img{aspect-ratio:1/1}.page .d img,.page .e img{aspect-ratio:4/3}
+
+/* legacy & closing */
+.legacy{padding:110px 0 40px}
+.legacy .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.pull{font-family:var(--display);font-style:italic;font-size:clamp(30px,3.6vw,44px);line-height:1.2;color:var(--ube);border-left:3px solid var(--gold);padding-left:28px;margin:0}
+.closing{padding:60px 0 100px}
+.closing .letter{transform:rotate(.5deg);text-align:left}
+.closing .letter p{font-size:18px}
+.closing .sig{font-size:24px;color:var(--ube-deep);margin-top:26px}
+.visit{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;background:var(--ube-deep);color:#EADFEF;padding:38px;border-radius:4px;margin-bottom:80px;box-shadow:0 20px 50px rgba(42,22,49,.3)}
+.visit h3{color:#F6EEDF;font-size:34px}.visit p{color:#CDBBD8;margin:6px 0 0}
+.visit .btn{border-color:#F6EEDF;color:#F6EEDF}.visit .btn.solid{background:#F6EEDF;color:var(--ube-deep)}
+footer{border-top:1px solid rgba(46,34,40,.15);padding:26px 0 40px;font-size:14.5px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:960px){
+  .hero .wrap,.legacy .wrap{grid-template-columns:1fr}
+  .stack{min-height:520px;max-width:520px;margin:0 auto;width:100%}
+  .cards{grid-template-columns:1fr 1fr}
+  .board{grid-template-columns:1fr 1fr}.dish.original{grid-template-columns:1fr;padding:24px}
+  .page{grid-template-columns:1fr 1fr;padding:26px 18px}.page .a,.page .b,.page .c,.page .d,.page .e{grid-column:auto;margin-top:0}
+  .visit{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .top nav .opt{display:none}
+  .top .mark i{display:none}.top nav .btn{white-space:nowrap}
+  .chapter::after{display:none}
+  .stamp{font-size:10.5px;letter-spacing:.12em}
+  .stack{min-height:440px}.stack .note{width:160px;font-size:12.5px;right:0;bottom:0}
+  .cards,.board{grid-template-columns:1fr}.rcard:nth-child(even){margin-top:0}
+  .reel{padding:14px 30px}.reel::before{left:4px;width:20px}.reel::after{right:4px;width:20px}
+  .poster .play span{width:64px;height:64px}
+  .menu-head{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.poster .play span{transition:none}}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<meta name="theme-color" content="#2A1631">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spoon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8.5" rx="5" ry="6.5"/><path d="M16 15v14"/></symbol>
+  <symbol id="i-star" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M16 3l3.2 8.6L28 12l-6.9 5.6L23.4 27 16 21.8 8.6 27l2.3-9.4L4 12l8.8-.4z"/><path d="M16 21.8V30"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h17v8a7 7 0 01-7 7h-3a7 7 0 01-7-7z"/><path d="M23 14h2.5a3 3 0 010 6H23M11 4c-1 2 1 3 0 5M16 4c-1 2 1 3 0 5"/></symbol>
+  <symbol id="i-house" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15L16 5l11 10M8 13v14h16V13"/><path d="M16 25s-5-3-5-6.2A2.6 2.6 0 0116 17a2.6 2.6 0 015 1.8C21 22 16 25 16 25z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top">House of Ube<i>since her kitchen</i></a>
+  <nav aria-label="Sections"><a class="opt" href="#story">Her story</a><a class="opt" href="#film">Watch</a><a class="opt" href="#collection">The collection</a><a class="btn" href="index.html">Kastelo Verde</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+  <div>
+    <p class="pre hand">from Café Josefina's family to yours</p>
+    <h1 id="h1">Imang Aping's<br><em>House of Ube</em></h1>
+    <p class="lede">An archive of flavor, family, and heritage.</p>
+    <div class="btns"><a class="btn solid" href="#film"><svg aria-hidden="true"><use href="#i-play"/></svg>Watch her story</a><a class="btn" href="#collection">See the collection</a></div>
+  </div>
+  <div class="stack" aria-hidden="false">
+    <div class="note">Before there was a café, there was her ube.<b>— the family</b></div>
+    <figure class="photo p1"><span class="tape" aria-hidden="true"></span><img src="assets/ube/imang-aping.jpg" alt="Imang Aping smiling, seated outdoors in a floral blouse" width="1100" height="1467"><figcaption>Imang Aping</figcaption></figure>
+    <figure class="photo p2"><span class="corner tl" aria-hidden="true"></span><img src="assets/ube/ale-ube-label.jpg" alt="Imang Aping's Ale Ube label, Tarlac made" width="500" height="500"><figcaption>her Ale Ube</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="dedication" aria-labelledby="h-ded"><div class="wrap">
+  <div class="letter">
+    <div class="chapter">Chapter one · The dedication</div>
+    <h2 id="h-ded" class="big">Before there was a café, <em>there was her ube.</em></h2>
+    <p>A recipe lovingly prepared. A tradition shared around the family table. A familiar taste that became part of countless memories.</p>
+    <p>What began in Imang Aping's kitchen has grown into something greater than we could have imagined. Today, her treasured ube halaya continues to inspire a collection of creations at Café Josefina, each one carrying a little of the love, patience, and tradition that started it all.</p>
+    <p>This is more than a collection of ube delicacies. This is our tribute to the woman who started it all.</p>
+    <p class="sig">with love, from our family</p>
+  </div>
+</div></section>
+
+<section class="story" id="story" aria-labelledby="h-story"><div class="wrap">
+  <div class="chapter">Chapter two · Her story</div>
+  <h2 id="h-story">From her kitchen to our table</h2>
+  <div class="cards">
+    <article class="rcard"><svg class="ico" aria-hidden="true"><use href="#i-spoon"/></svg><small>where it began</small><h3>Her ube halaya</h3><p>Stirred slowly, with patience, the way only she could make it. The original Ale Ube.</p></article>
+    <article class="rcard"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><small>every Christmas</small><h3>A family tradition</h3><p>Her ube became part of every Noche Buena, the taste the whole family waited for at the table.</p></article>
+    <article class="rcard"><svg class="ico" aria-hidden="true"><use href="#i-cup"/></svg><small>2021</small><h3>Café Josefina opens</h3><p>Her recipe found a new home, and a new generation of guests, at Café Josefina in Kastelo Verde.</p></article>
+    <article class="rcard"><svg class="ico" aria-hidden="true"><use href="#i-house"/></svg><small>today</small><h3>The House of Ube</h3><p>One recipe has grown into a family of creations, each one carrying her taste forward.</p></article>
+  </div>
+</div></section>
+
+<section class="film" id="film" aria-labelledby="h-film"><div class="wrap">
+  <div class="chapter">Chapter three · In her own words</div>
+  <h2 id="h-film">Imang Aping, on the recipe that started it all</h2>
+  <p class="intro">Sit with her for a few minutes, the way the family always has.</p>
+  <div class="reel">
+    <div class="screen" id="screen">
+      <video id="vid" controls playsinline webkit-playsinline preload="metadata" poster="assets/ube/story-poster-vintage.jpg" width="1280" height="720" aria-label="Imang Aping tells her story, 2 minutes 47 seconds">
+        <source src="assets/ube/her-story.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+  <div class="film-foot"><span>Tap play on the video. 2:47 · turn your sound on.</span><span><button type="button" id="fs">Watch full screen</button> · <a href="https://www.facebook.com/share/v/19nx87TCW5/?mibextid=wwXIfr" target="_blank" rel="noopener">Also on Facebook</a></span></div>
+</div></section>
+
+<section class="collection" id="collection" aria-labelledby="h-col"><div class="wrap">
+  <div class="menu-head"><div><div class="chapter">Chapter four · The House of Ube</div><h2 id="h-col">One recipe, many stories</h2></div><p>Every creation is made at Café Josefina<br>with Imang Aping's Ale Ube.</p></div>
+  <div class="board" id="board"></div>
+</div></section>
+
+<section class="album" id="album" aria-labelledby="h-album"><div class="wrap">
+  <div class="chapter">Chapter five · The family album</div>
+  <h2 id="h-album">Pages we keep close</h2>
+  <div class="page">
+    <figure class="photo a"><span class="tape" aria-hidden="true"></span><img src="assets/ube/imang-aping.jpg" alt="Imang Aping"><figcaption>Imang Aping</figcaption></figure>
+    <figure class="photo b"><span class="corner tl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span><img src="assets/ube/story-poster.jpg" alt="Imang Aping telling her story"><figcaption>telling her story</figcaption></figure>
+    <figure class="photo c"><span class="tape" aria-hidden="true" style="transform:rotate(5deg)"></span><img src="assets/ube/ale-ube-label.jpg" alt="Imang Aping's Ale Ube label"><figcaption>her name on every jar</figcaption></figure>
+    <figure class="photo d"><span class="tape" aria-hidden="true"></span><img src="assets/cafe-deck.jpg" alt="Café Josefina's deck at Kastelo Verde"><figcaption>Café Josefina, est. 2021</figcaption></figure>
+    <figure class="photo e"><span class="corner tl" aria-hidden="true"></span><img src="assets/cafe-josefina.jpg" alt="Café Josefina"><figcaption>where her ube is served today</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="legacy" aria-labelledby="h-leg"><div class="wrap">
+  <div>
+    <div class="chapter">Chapter six · A living legacy</div>
+    <h2 id="h-leg" style="margin-bottom:20px">Her recipe, kept.<br>Her ube, reimagined.</h2>
+    <p>We keep her recipe the way she made it: the same patience, the same care, the same taste the family grew up with.</p>
+    <p>And we let it grow. In a champorado, a pizza, a cheesecake, a latte. New forms for new generations, each one still tasting like home.</p>
+  </div>
+  <blockquote class="pull">What she once prepared for the people closest to her now finds its way to tables beyond our own.</blockquote>
+</div></section>
+
+<section class="closing" aria-labelledby="h-close"><div class="wrap">
+  <div class="letter">
+    <div class="chapter">For Imang Aping</div>
+    <h2 id="h-close" class="big" style="font-size:clamp(28px,3.6vw,40px)">Some legacies are written in books.</h2>
+    <p>Others are built through extraordinary achievements. Hers began with something simple: a recipe, a kitchen, and the love she poured into everything she made.</p>
+    <p>What she once prepared for the people closest to her now finds its way to tables beyond our own. Her ube has taken on new forms, new flavors, and new stories, but its heart remains the same.</p>
+    <p>Through every creation, we hope to preserve not only her recipe, but also the warmth, generosity, and love that made it special. And as our House of Ube continues to grow, we carry with us the very reason it began.</p>
+    <p><i>For the woman behind the recipe. For the memories she gave us. For the legacy we hope to keep alive.</i></p>
+    <p class="sig hand">With love, from our family</p>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="visit">
+  <div><h3>Taste the House of Ube</h3><p>Café Josefina, inside Kastelo Verde · McArthur Highway, Brgy. Talaga, Capas, Tarlac</p></div>
+  <div class="btns"><a class="btn solid" href="cafe.html">Reserve a table</a><a class="btn" href="https://canva.link/ai8rvutsb7pghny" target="_blank" rel="noopener">View the menu</a></div>
+</div></div>
+</main>
+
+<footer><div class="wrap"><span>Imang Aping's House of Ube · Café Josefina · Kastelo Verde</span><span><a href="index.html">Kastelo Verde</a> · <a href="cafe.html">Café Josefina</a> · <a href="https://thecraftcentralph.netlify.app/">The Craft Central</a></span></div></footer>
+
+<script>
+const ITEMS = [
+  {n: "01", tag: "The Original", name: "Imang Aping's Ale Ube", note: "The recipe that started it all. A treasured family tradition, prepared with patience and passed down with love.", img: "01-ale-ube.jpg", original: true},
+  {n: "02", tag: "The Comforting Reinvention", name: "Imang Aping's Ale Ube Champorado", note: "A familiar Filipino comfort dish reimagined with the richness of ube.", img: "02-champorado.jpg"},
+  {n: "03", tag: "The Unexpected Creation", name: "Imang Aping's Ale Ube Pizza", note: "A playful expression of ube, bringing a beloved Filipino flavor into an unexpected form.", img: "03-pizza.jpg"},
+  {n: "04", tag: "The Contemporary Classic", name: "Ube Basque Cheesecake", note: "A meeting of Filipino flavor and a contemporary dessert, showcasing ube's versatility.", img: "04-basque.jpg"},
+  {n: "05", tag: "The East Asian Fusion", name: "Ube Cloud Matcha Latte", note: "The earthy character of Japanese matcha meets the familiar sweetness of Filipino ube.", img: "05-matcha.jpg"},
+  {n: "06", tag: "The Café Interpretation", name: "Iced Ale Ube Latte Infused", note: "A beloved family flavor brought into the everyday ritual of enjoying a café drink.", img: "06-iced-latte.jpg"},
+  {n: "07", tag: "The Indulgent Favorite", name: "Aping's Ale Ube Frappe", note: "A chilled, creamy celebration of ube, inspired by the flavor that began our story.", img: "07-frappe.jpg"},
+  {n: "08", tag: "The Sweet and Savory Balance", name: "Seasalt Ube Latte", note: "The comforting sweetness of ube complemented by a delicate sea salt cream.", img: "08-seasalt.jpg"},
+  {n: "09", tag: "The Newest Jar", name: "Imang Aping's Ube Jam", note: "Her ube, made spreadable: for pandesal in the morning, toast at merienda, and gifts for the people you love.", soon: true}
+];
+const esc = s => String(s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+document.getElementById("board").innerHTML = ITEMS.map(x => x.original
+  ? `<article class="dish original"><figure class="photo"><span class="tape" aria-hidden="true"></span><img src="assets/ube/${x.img}" alt="${esc(x.name)}"></figure>
+     <div><div class="tag">${esc(x.tag)}</div><h3>${esc(x.name)}</h3><p>${esc(x.note)}</p><span class="stamp">Tarlac made · since her kitchen</span></div><span class="no">${x.n}</span></article>`
+  : x.soon
+  ? `<article class="dish soon"><span class="new">Coming soon</span><figure class="photo"><div class="ph"><div><b>Photo coming soon</b><span>being jarred with love</span></div></div></figure>
+     <div class="tag">${esc(x.tag)}</div><h3>${esc(x.name)}</h3><p>${esc(x.note)}</p><span class="no">${x.n}</span></article>`
+  : `<article class="dish"><figure class="photo"><img src="assets/ube/${x.img}" alt="${esc(x.name)}"></figure>
+     <div class="tag">${esc(x.tag)}</div><h3>${esc(x.name)}</h3><p>${esc(x.note)}</p><span class="no">${x.n}</span></article>`).join("");
+
+// video: the browser's own player plays in place; full screen only when asked
+const vid = document.getElementById("vid");
+document.getElementById("fs").addEventListener("click", () => {
+  const p = vid.play(); if (p && p.catch) p.catch(() => {});
+  const f = vid.requestFullscreen || vid.webkitRequestFullscreen || vid.webkitEnterFullscreen; if (f) try { f.call(vid); } catch (e) {}
+});
+vid.addEventListener("ended", () => { try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {} });
+</script>
+<script>window.PWA_BAR={"id":"skip"};</script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How was your event? · Kastelo Verde</title><meta name="robots" content="noindex">
+<script src="config.js"></script>
+<style>
+:root{--dk:#0B2B26;--lt:#E9D9A6;--bg:#FAF7F0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#222;line-height:1.5}
+header{background:var(--dk);color:var(--lt);padding:22px 20px;text-align:center;font-family:Georgia,serif;font-size:24px;letter-spacing:.02em}
+main{max-width:560px;margin:-14px auto 40px;padding:0 14px}
+.card{background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,.08);padding:24px 22px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:26px;margin:0 0 6px}p.sub{color:#666;margin:0 0 18px}
+.q{margin:18px 0}.q b{display:block;margin-bottom:6px}.st{display:flex;gap:6px}.st button{flex:1;border:1px solid #ddd;background:#fff;border-radius:12px;font-size:24px;padding:8px 0;cursor:pointer;color:#ccc;transition:.15s}
+.st button.on{color:#D4A017;border-color:#E9CF85;background:#FFF8E3}.big .st button{font-size:32px;padding:10px 0}
+.seg{display:flex;gap:8px}.seg button{flex:1;border:1px solid #ddd;background:#fff;border-radius:999px;padding:10px;font:inherit;cursor:pointer}.seg button.on{background:var(--dk);color:#fff;border-color:var(--dk)}
+textarea{width:100%;min-height:90px;border:1px solid #ddd;border-radius:12px;padding:11px;font:inherit;resize:vertical}
+label.ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#444;margin-top:14px}label.ck input{margin-top:4px}
+.go{width:100%;margin-top:20px;background:var(--dk);color:#fff;border:0;border-radius:999px;padding:15px;font:inherit;font-weight:700;font-size:16px;cursor:pointer}.go:disabled{opacity:.6}
+.err{color:#A33;font-size:14px;margin-top:10px;min-height:1em}.done{text-align:center;padding:20px 0}.done .ic{font-size:48px}
+</style><link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/app/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1D21">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kastelo Verde">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head><body>
+<header>Kastelo Verde</header>
+<main><div class="card" id="box"><p class="sub">Loading…</p></div></main>
+<script>
+const API = (window.KV || {}).API_URL, P = new URLSearchParams(location.search), R = P.get("r") || "", T = P.get("t") || "";
+const box = document.getElementById("box"), esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const post = b => fetch(API, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify(b)}).then(r => r.json());
+const A = {rating: 0, service: 0, food: 0, venue: 0, value: 0, recommend: ""};
+const thanks = () => box.innerHTML = `<div class="done"><div class="ic">💛</div><h1>Thank you!</h1><p class="sub">Your feedback went straight to our team. We hope to celebrate with you again.</p></div>`;
+const stars = (k, big) => `<div class="${big ? "big" : ""}"><div class="st" data-k="${k}">${[1,2,3,4,5].map(n => `<button type="button" data-n="${n}" aria-label="${n} star${n > 1 ? "s" : ""}">★</button>`).join("")}</div></div>`;
+async function start() {
+  if (!R || !T || !API) { box.innerHTML = `<p class="sub">This feedback link is incomplete. Please open it again from your email.</p>`; return; }
+  let j; try { j = await post({action: "feedbackInfo", r: R, t: T}); } catch (e) { j = {ok: false, error: "We couldn't connect. Please check your internet and try again."}; }
+  if (!j.ok) { box.innerHTML = `<p class="sub">${esc(j.error)}</p>`; return; }
+  if (j.done) return thanks();
+  box.innerHTML = `<h1>Hi ${esc(j.first || "there")}, how was your event?</h1><p class="sub">${esc(j.eventType || "Your event")}${j.date ? " · " + esc(j.date) : ""}. It takes about a minute.</p>
+    <div class="q"><b>Overall, how happy were you?</b>${stars("rating", 1)}</div>
+    <div class="q"><b>Our staff &amp; service</b>${stars("service")}</div>
+    <div class="q"><b>Food &amp; catering</b>${stars("food")}</div>
+    <div class="q"><b>Venue, setup &amp; cleanliness</b>${stars("venue")}</div>
+    <div class="q"><b>Value for money</b>${stars("value")}</div>
+    <div class="q"><b>Would you recommend us to a friend?</b><div class="seg" data-seg>${["yes","maybe","no"].map(v => `<button type="button" data-v="${v}">${v[0].toUpperCase() + v.slice(1)}</button>`).join("")}</div></div>
+    <div class="q"><b>What did you love?</b><textarea id="liked" maxlength="2000" placeholder="Tell us what stood out"></textarea></div>
+    <div class="q"><b>What could we do better?</b><textarea id="improve" maxlength="2000" placeholder="Be honest, it helps us improve"></textarea></div>
+    <label class="ck"><input type="checkbox" id="tm"> You may share my comments as a testimonial (first name only).</label>
+    <button class="go" id="go">Send feedback</button><div class="err" id="err"></div>`;
+  box.addEventListener("click", e => {
+    const s = e.target.closest(".st button"); if (s) { const k = s.parentNode.dataset.k, n = +s.dataset.n; A[k] = n; s.parentNode.querySelectorAll("button").forEach(b => b.classList.toggle("on", +b.dataset.n <= n)); return; }
+    const g = e.target.closest("[data-seg] button"); if (g) { A.recommend = g.dataset.v; g.parentNode.querySelectorAll("button").forEach(b => b.classList.toggle("on", b === g)); }
+  });
+  document.getElementById("go").onclick = async () => {
+    const err = document.getElementById("err"), go = document.getElementById("go");
+    if (!A.rating) { err.textContent = "Please choose an overall rating (the first row of stars)."; return; }
+    go.disabled = true; go.textContent = "Sending…"; err.textContent = "";
+    let j; try { j = await post(Object.assign({action: "feedback", r: R, t: T, liked: document.getElementById("liked").value, improve: document.getElementById("improve").value, testimonial: document.getElementById("tm").checked}, A)); } catch (e) { j = {ok: false, error: "We couldn't connect. Please try again."}; }
+    if (j.ok) thanks(); else { go.disabled = false; go.textContent = "Send feedback"; err.textContent = j.error || "Something went wrong."; }
+  };
+}
+start();
+</script><script>window.PWA_BAR={"id":"skip"};</script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+</body></html>
